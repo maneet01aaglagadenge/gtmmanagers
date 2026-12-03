@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>New signup | GTM Managers</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+@media only screen and (max-width:620px){
+ .card{width:100% !important}
+ .px{padding-left:22px !important;padding-right:22px !important}
+ .h1{font-size:32px !important}
+ .lab,.val{display:block !important;width:100% !important;box-sizing:border-box !important}
+ .lab{padding-bottom:2px !important;border-bottom:0 !important}
+ .val{padding-top:0 !important}
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background:#F6F6F3;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">New call request from {{name}}, {{company}} ({{market}}).</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F6F6F3">
+<tr><td align="center" style="padding:32px 12px;">
+<table role="presentation" class="card" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="width:600px;max-width:600px;background:#FFFFFF;border:1px solid #E7E8EA;border-radius:18px;">
+<tr><td class="px" style="padding:26px 40px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:19px;color:#0D1117;letter-spacing:-0.3px;">
+<b style="font-weight:600;">GTM</b> <span style="color:#525C6B;">Managers</span><span style="color:#FF6A1A;font-weight:700;">&nbsp;&#9679;</span>
+</td></tr>
+<tr><td class="px" style="padding:36px 40px 0;">
+<span style="display:inline-block;background:#FFF1E8;color:#9A3412;border-radius:999px;padding:6px 13px;font-family:Geist,Helvetica,Arial,sans-serif;font-size:12.5px;font-weight:500;">New signup</span>
+<h1 class="h1" style="margin:18px 0 0;font-family:Geist,Helvetica,Arial,sans-serif;font-size:38px;line-height:1.1;font-weight:500;letter-spacing:-1.2px;color:#0D1117;">{{name}} from {{company}} wants a <span style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:#FF6A1A;">call.</span></h1>
+<p style="margin:16px 0 0;font-family:Geist,Helvetica,Arial,sans-serif;font-size:16px;line-height:26px;color:#525C6B;">Submitted through the &ldquo;Book a GTM call&rdquo; form on {{submitted_at}}.</p>
+</td></tr>
+<tr><td class="px" style="padding:28px 40px 0;"><p style="margin:0 0 12px;font-family:Geist,Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;color:#0D1117;">Lead details</p><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #E7E8EA;border-radius:14px;border-collapse:separate;"><tr>
+<td class="lab" width="130" valign="top" style="width:130px;padding:13px 18px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:13px;line-height:22px;color:#6B7280;">Name</td>
+<td class="val" valign="top" style="padding:13px 18px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#0D1117;word-break:break-word;">{{name}}</td>
+</tr><tr>
+<td class="lab" width="130" valign="top" style="width:130px;padding:13px 18px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:13px;line-height:22px;color:#6B7280;">Work email</td>
+<td class="val" valign="top" style="padding:13px 18px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#0D1117;word-break:break-word;"><a href="mailto:{{email}}" style="color:#C2410C;text-decoration:underline;">{{email}}</a></td>
+</tr><tr>
+<td class="lab" width="130" valign="top" style="width:130px;padding:13px 18px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:13px;line-height:22px;color:#6B7280;">Company</td>
+<td class="val" valign="top" style="padding:13px 18px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#0D1117;word-break:break-word;">{{company}}</td>
+</tr><tr>
+<td class="lab" width="130" valign="top" style="width:130px;padding:13px 18px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:13px;line-height:22px;color:#6B7280;">Target market</td>
+<td class="val" valign="top" style="padding:13px 18px;border-bottom:1px solid #EEEFF1;font-family:Geist,Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#0D1117;word-break:break-word;"><b style="font-weight:600;">{{market}}</b></td>
+</tr><tr>
+<td class="lab" width="130" valign="top" style="width:130px;padding:13px 18px;font-family:Geist,Helvetica,Arial,sans-serif;font-size:13px;line-height:22px;color:#6B7280;">Submitted</td>
+<td class="val" valign="top" style="padding:13px 18px;font-family:Geist,Helvetica,Arial,sans-serif;font-size:15px;line-height:22px;color:#0D1117;word-break:break-word;">{{submitted_at}}</td>
+</tr></table></td></tr>
+<tr><td class="px" style="padding:24px 40px 0;"><p style="margin:0 0 12px;font-family:Geist,Helvetica,Arial,sans-serif;font-size:14px;font-weight:600;color:#0D1117;">What they sell, and to whom</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-left:3px solid #FF6A1A;background:#FAFAF8;padding:16px 18px;font-family:Geist,Helvetica,Arial,sans-serif;font-size:15px;line-height:24px;color:#1F2937;word-break:break-word;">{{message}}</td></tr></table></td></tr>
+<tr><td class="px" style="padding:28px 40px 36px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td bgcolor="#FF6A1A" style="border-radius:999px;">
+<a href="mailto:{{email}}?subject=Your%20GTM%20call" style="display:inline-block;padding:16px 28px;font-family:Geist,Helvetica,Arial,sans-serif;font-size:15px;font-weight:600;line-height:18px;color:#07090D;text-decoration:none;border-radius:999px;">Reply to this lead &rarr;</a>
+</td></tr></table></td></tr>
+</table>
+<table role="presentation" class="card" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;">
+<tr><td class="px" align="center" style="padding:22px 40px 0;font-family:Geist,Helvetica,Arial,sans-serif;font-size:12.5px;line-height:19px;color:#6B7280;">Internal notification from the GTM Managers website. Please do not forward.</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
