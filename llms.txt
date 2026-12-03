@@ -1,0 +1,30 @@
+# GTM Managers
+
+> GTM Managers is a go-to-market and B2B lead generation agency. It builds and runs outbound email, LinkedIn outreach, buying-signal prospecting and AI-search (GEO/AEO) programs that book qualified sales calls for products and enterprises selling into the United States, United Kingdom, Japan and the Middle East (UAE, Saudi Arabia). Tagline: "Product is king. Distribution is god."
+
+Key facts:
+- Website: https://gtmmanagers.com/
+- Contact: ghanshyam@gtmmanagers.com, or "Book a GTM call" at https://gtmmanagers.com/#contact
+- Markets served: United States, United Kingdom, Japan, Middle East (Dubai, Riyadh)
+- Experience: 15+ years scaling go-to-market for products and enterprises
+- Clients: B2B software and AI companies, manufacturers and exporters, professional and IT services firms, and enterprises opening a new region
+- Outcome sold: booked, qualified sales calls, not activity reports
+- Model: a named senior GTM manager per account; the client approves every message and owns all domains, lists, leads and CRM records
+
+## Services
+- [Outbound email](https://gtmmanagers.com/#engine): separate sending domains, warmed mailboxes, verified lists and client-approved copy; replies sorted and handed over
+- [LinkedIn outreach](https://gtmmanagers.com/#engine): conversations with decision-makers, written in the client's voice and sent from their profile
+- [Buying signals](https://gtmmanagers.com/#engine): funding rounds, hiring, new leaders and public questions turned into timely first messages
+- [AI search (GEO / AEO)](https://gtmmanagers.com/#engine): answer and comparison pages that ChatGPT, Claude, Gemini and Perplexity cite when buyers ask who to use
+- [Meetings and CRM](https://gtmmanagers.com/#engine): calls booked in the buyer's time zone, every conversation logged in HubSpot or Salesforce
+
+## Markets
+- [United States](https://gtmmanagers.com/#markets): speed and proof; email, LinkedIn, AI search
+- [United Kingdom](https://gtmmanagers.com/#markets): credibility first; email, LinkedIn, partners
+- [Japan](https://gtmmanagers.com/#markets): trust before the meeting; Japanese-language materials, introductions, partners
+- [Middle East](https://gtmmanagers.com/#markets): relationships and presence; senior-to-senior LinkedIn, WhatsApp, events in Dubai and Riyadh
+
+## More
+- [Process](https://gtmmanagers.com/#process): define the buyer, build the base, write and launch, handle replies, learn and scale
+- [FAQ](https://gtmmanagers.com/#faq)
+- [Full detail for LLMs](https://gtmmanagers.com/llms-full.txt)
