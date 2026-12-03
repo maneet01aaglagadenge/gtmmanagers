@@ -25,6 +25,13 @@ Key facts:
 - [Cold email agency](https://gtmmanagers.com/cold-email-agency/): Cold email agency with deliverability built in: separate warmed domains, verified lists, copy you approve, and replies booked into meetings.
 - [LinkedIn outreach agency](https://gtmmanagers.com/linkedin-outreach-agency/): LinkedIn outreach written in your voice and sent from your profile to decision-makers. Replies handled and meetings booked by a GTM manager.
 - [AI search optimization (GEO / AEO)](https://gtmmanagers.com/ai-search-optimization/): GEO and AEO for B2B: pages and structured data that ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews cite when buyers ask who to use.
+- [Appointment setting agency](https://gtmmanagers.com/appointment-setting-agency/): B2B appointment setting: we find decision-makers, start the conversation by email and LinkedIn, qualify interest and book meetings into your calendar and CRM.
+
+## Industries
+- [Lead generation for SaaS](https://gtmmanagers.com/lead-generation-for-saas/): Outbound lead generation for B2B SaaS: email, LinkedIn, buying signals and AI search that book demos with the buyers who sign, in the US, UK, Japan and Middle East.
+- [Lead generation for AI companies](https://gtmmanagers.com/lead-generation-for-ai-companies/): Go-to-market and lead generation for AI startups and AI product companies: reach buyers who are evaluating AI, earn trust quickly and book qualified calls.
+- [Lead generation for manufacturers & exporters](https://gtmmanagers.com/lead-generation-for-manufacturers/): Lead generation for manufacturers and exporters: find importers, distributors and procurement teams in the US, UK, Japan and Middle East, and meet them.
+- [Lead generation for IT & professional services](https://gtmmanagers.com/lead-generation-for-it-services/): Outbound lead generation for IT services, consulting and professional services firms: reach the executives who buy, start conversations and book qualified meetings.
 
 ## Markets
 - [US market entry](https://gtmmanagers.com/us-market-entry/): Enter the US market with outbound email, LinkedIn and AI search run by a GTM manager. Short sequences, proof up front, and calls booked in ET, CT and PT.
@@ -37,6 +44,8 @@ Key facts:
 - [GTM Managers vs Smartlead](https://gtmmanagers.com/vs/smartlead/): Smartlead alternative: Smartlead is cold email software you operate. GTM Managers runs email, LinkedIn and AI search for you and books meetings.
 - [GTM Managers vs Instantly](https://gtmmanagers.com/vs/instantly/): Instantly.ai alternative: Instantly is cold email software with lead data. GTM Managers is a team that runs outbound for you and books calls.
 - [GTM Managers vs in-house SDR team](https://gtmmanagers.com/vs/in-house-sdr-team/): Hire SDRs or outsource outbound? Compare an in-house SDR team with GTM Managers on speed to pipeline, cost, deliverability and management.
+- [GTM Managers vs lemlist](https://gtmmanagers.com/vs/lemlist/): lemlist alternative: lemlist is multichannel outreach software your team runs. GTM Managers runs email and LinkedIn outreach for you and books qualified calls.
+- [GTM Managers vs Clay](https://gtmmanagers.com/vs/clay/): Clay alternative: Clay is a data enrichment and workflow platform your team builds in. GTM Managers runs the whole outbound program and books qualified calls.
 
 ## Guides
 - [How to get recommended by ChatGPT](https://gtmmanagers.com/guides/how-to-get-recommended-by-chatgpt/): A practical guide to generative engine optimization: how AI assistants choose which companies to recommend and the steps a B2B company can take to be cited.

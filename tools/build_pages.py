@@ -408,6 +408,119 @@ page(
     service="Generative engine optimization (GEO)",
 )
 
+# ---------- More services ----------
+page(
+    slug="appointment-setting-agency", group="Services", nav="Appointment setting agency",
+    title="B2B Appointment Setting Agency | Qualified Sales Meetings",
+    desc="B2B appointment setting: we find decision-makers, start the conversation by email and LinkedIn, qualify interest and book meetings into your calendar and CRM.",
+    keywords="B2B appointment setting agency, appointment setting service, sales meeting booking, outsourced appointment setting, meeting setting agency, book sales meetings",
+    eyebrow="Appointment setting",
+    h1='Qualified meetings, booked into <span class="serif">your calendar.</span>',
+    answer="GTM Managers is a B2B appointment setting agency. We define your ideal buyer with you, reach decision-makers through outbound email and LinkedIn, qualify interest against criteria you set, and book meetings in the buyer's time zone directly into your calendar and CRM. A meeting only counts if the right person has agreed to talk.",
+    sections=[
+        ("What a booked meeting includes", ul([
+            "A decision-maker who matches the role, company and market you defined.",
+            "A reply showing real interest, not an auto-response or a polite no.",
+            "A calendar invite in the buyer's time zone.",
+            "A short brief: who they are, what they said, and the full thread.",
+            "The record logged in HubSpot or Salesforce.",
+        ])),
+        ("How we fill the calendar", ENGINE),
+        ("How it runs", PROCESS),
+        ("You keep control", OWNERSHIP),
+    ],
+    faq=[
+        ("What is B2B appointment setting?", "B2B appointment setting is the work of contacting potential buyers, qualifying their interest and booking sales meetings for a company's sales team. GTM Managers does this through outbound email, LinkedIn and buying signals."),
+        ("How do you qualify a meeting?", "Before launch we agree the role, company profile and market that count, and the prospect must reply with interest and agree to talk. Opens and clicks never count."),
+        ("Which time zones do you book in?", "The buyer's: US (ET, CT, MT, PT), UK (GMT/BST), Japan (JST) and the Middle East (GST/AST)."),
+    ],
+    service="B2B appointment setting",
+)
+
+# ---------- Industries ----------
+def industry(slug, nav, title, desc, keywords, h1, answer, buyers, angles, faq):
+    page(slug=slug, group="Industries", nav=nav, title=title, desc=desc, keywords=keywords,
+         eyebrow="Industry", h1=h1, answer=answer,
+         sections=[
+             ("Who we help you reach", ul(buyers)),
+             ("What works in this industry", ul(angles)),
+             ("The engine we run", ENGINE),
+             ("How it runs", PROCESS),
+         ], faq=faq, service=nav)
+
+industry("lead-generation-for-saas", "Lead generation for SaaS",
+         "SaaS Lead Generation Agency | Outbound for B2B Software",
+         "Outbound lead generation for B2B SaaS: email, LinkedIn, buying signals and AI search that book demos with the buyers who sign, in the US, UK, Japan and Middle East.",
+         "SaaS lead generation agency, B2B SaaS outbound, SaaS demo booking, SaaS appointment setting, SaaS go-to-market agency, SaaS cold email",
+         'More demos with the buyers <span class="serif">who sign.</span>',
+         "GTM Managers runs outbound lead generation for B2B SaaS companies. We target the roles that buy your software, use buying signals such as funding, hiring and new leaders to time outreach, run email and LinkedIn sequences you approve, build AI-search comparison pages buyers check, and book qualified demos into your team's calendar.",
+         ["Heads of sales, revenue, operations, finance, IT and product, depending on what you sell.", "Companies that match your best customers by size, stack and stage.", "Buyers in the US, UK, Japan and the Middle East."],
+         ["Buying signals: new funding, hiring for the role your product supports, a new leader in the seat.", "Short, outcome-first sequences with a clear next step.", "Comparison and alternatives pages, because SaaS buyers shortlist with Google and AI assistants.", "Separate sending domains so your product's domain stays clean for transactional email."],
+         [("How do B2B SaaS companies generate leads?", "Most combine targeted outbound (email and LinkedIn), buying-signal timing, and content buyers find while researching, such as comparison pages. GTM Managers runs these as one system and books qualified demos."),
+          ("Can you book demos for a product-led SaaS?", "Yes. Outbound works well alongside product-led growth for reaching larger accounts and the decision-makers who approve paid plans.")])
+
+industry("lead-generation-for-ai-companies", "Lead generation for AI companies",
+         "Lead Generation for AI Companies | Go-to-Market for AI Startups",
+         "Go-to-market and lead generation for AI startups and AI product companies: reach buyers who are evaluating AI, earn trust quickly and book qualified calls.",
+         "lead generation for AI companies, AI startup go-to-market, AI product marketing agency, sell AI software to enterprises, AI SaaS lead generation",
+         'Your AI product deserves <span class="serif">an audience.</span>',
+         "GTM Managers helps AI companies turn a working product into pipeline. We target the business leaders evaluating AI for a specific problem, write outreach that leads with an outcome rather than the model, run email and LinkedIn in the markets you choose, make sure AI assistants describe you accurately, and book qualified calls.",
+         ["Business owners of the problem you solve, not only technical teams.", "Innovation, data and IT leaders running AI evaluations.", "Enterprises and mid-market companies in the US, UK, Japan and the Middle East."],
+         ["Lead with the business outcome and proof, not the model or architecture.", "Address security, data handling and procurement questions early.", "Be visible where buyers research AI vendors, including ChatGPT, Claude, Gemini and Perplexity.", "Move fast: AI features are copied quickly, so distribution is the lasting advantage."],
+         [("How do AI startups find their first enterprise customers?", "By narrowing to one problem and one buyer, proving value with outbound and warm introductions, and publishing clear pages that answer the buyer's evaluation questions. GTM Managers runs this end to end."),
+          ("Do you work with early-stage AI companies?", "Yes, if the product works and you can describe who buys it. We help find and prove the first repeatable channel.")])
+
+industry("lead-generation-for-manufacturers", "Lead generation for manufacturers & exporters",
+         "Lead Generation for Manufacturers & Exporters",
+         "Lead generation for manufacturers and exporters: find importers, distributors and procurement teams in the US, UK, Japan and Middle East, and meet them.",
+         "lead generation for manufacturers, export lead generation, find overseas buyers, find distributors abroad, B2B export marketing, manufacturer outbound, international buyer outreach",
+         'Find buyers and distributors <span class="serif">abroad.</span>',
+         "GTM Managers helps manufacturers and exporters find and meet buyers in new countries. We identify importers, distributors and procurement teams in the US, UK, Japan and the Middle East, reach them by email, LinkedIn and introductions in a way that fits each market, and book meetings with the people who place orders.",
+         ["Importers, distributors and wholesalers in your category.", "Procurement and sourcing managers at end-user companies.", "Channel partners who can represent you locally."],
+         ["Lead with certifications, capacity, lead times and reference customers.", "Adapt to each market: introductions and partners in Japan, senior relationships in the Middle East, credibility in the UK, speed in the US.", "Book meetings around trade shows and visits.", "Keep every contact and conversation in your CRM."],
+         [("How can a manufacturer find buyers in another country?", "Define the buyer type (importer, distributor or end user), build a verified list in the target market, and reach them with market-specific outreach and introductions. GTM Managers runs this and books meetings."),
+          ("Do you help find distributors?", "Yes. Distributor and partner search is part of our playbook, especially for Japan and the Middle East.")])
+
+industry("lead-generation-for-it-services", "Lead generation for IT & professional services",
+         "Lead Generation for IT Services & Consulting Firms",
+         "Outbound lead generation for IT services, consulting and professional services firms: reach the executives who buy, start conversations and book qualified meetings.",
+         "lead generation for IT services, IT services outbound, consulting firm lead generation, professional services lead generation, MSP lead generation, B2B services appointment setting",
+         'Win more clients without <span class="serif">more referrals.</span>',
+         "GTM Managers runs outbound lead generation for IT services, consulting and professional services firms. We target the executives who buy your services, use signals such as new leaders, funding and hiring to time outreach, run email and LinkedIn in your voice, and book qualified meetings so growth no longer depends only on referrals.",
+         ["CIOs, CTOs, CFOs, COOs and heads of the function you serve.", "Companies at the trigger moments that create demand: new leadership, funding, expansion, migrations.", "Buyers in the US, UK, Japan and the Middle East."],
+         ["Specific, credible case framing beats generic capability lists.", "Senior-to-senior messaging from partners' or founders' profiles.", "Signals-based timing: reach companies when the need is new.", "AI-search pages so you appear when buyers ask assistants for a shortlist of providers."],
+         [("How do IT services firms get new clients beyond referrals?", "By running a consistent outbound program to well-defined buyers, timed by buying signals, and by being visible where buyers research providers. GTM Managers runs this and books qualified meetings."),
+          ("Can outreach go out from our partners' profiles?", "Yes. LinkedIn outreach is written in your voice and sent from your profiles, with your approval.")])
+
+# ---------- More comparisons ----------
+versus("lemlist", "lemlist", "GTM Managers vs lemlist",
+       "lemlist Alternative: GTM Managers vs lemlist | Done-for-You",
+       "lemlist alternative: lemlist is multichannel outreach software your team runs. GTM Managers runs email and LinkedIn outreach for you and books qualified calls.",
+       "lemlist alternative, lemlist vs agency, lemlist competitor, done-for-you multichannel outreach, outsourced lemlist",
+       "lemlist is outreach software for running personalized email and LinkedIn sequences, which your team sets up and operates. GTM Managers is a done-for-you go-to-market service: we choose the market, build the list, write and send the outreach, handle replies and book qualified calls. Choose lemlist to run outreach yourself; choose GTM Managers to get the meetings.",
+       "lemlist is a sales engagement platform focused on personalized, multichannel outreach, combining email and LinkedIn steps in one sequence, with personalization features, deliverability tools and a lead database. It is self-serve software operated by your team.",
+       rows_for("lemlist", {"What it is": "Multichannel outreach software (email + LinkedIn)",
+                            "Deliverability set-up": "Warmup and deliverability tools; domains configured by you",
+                            "Channels": "Email and LinkedIn sequences"}),
+       ["You have someone who enjoys building and running sequences.", "You want a self-serve multichannel tool.", "Your list, offer and copy already work."],
+       ["You want booked meetings rather than another tool.", "You need strategy, lists and copy written for each market.", "You want buying signals and AI search alongside email and LinkedIn.", "You do not want to hire and manage SDRs."],
+       [("Is GTM Managers an alternative to lemlist?", "Yes, for companies that want outcomes rather than software. lemlist is a tool your team runs; GTM Managers runs the program and books qualified calls."),
+        ("Can GTM Managers work with our lemlist account?", "Often, yes. Accounts stay in your name and we use the stack that fits the campaign.")])
+
+versus("clay", "Clay", "GTM Managers vs Clay",
+       "Clay Alternative: GTM Managers vs Clay | Done-for-You Outbound",
+       "Clay alternative: Clay is a data enrichment and workflow platform your team builds in. GTM Managers runs the whole outbound program and books qualified calls.",
+       "Clay alternative, Clay vs agency, Clay competitor, Clay agency, done-for-you Clay outbound, GTM engineering agency",
+       "Clay is a data enrichment and workflow platform that pulls from many data providers and AI research steps so your team can build targeted lists and personalized messaging. GTM Managers is a done-for-you go-to-market service that uses data like this and then runs the rest: copy, sending, LinkedIn, reply handling and booked calls. Choose Clay if you have a GTM engineer; choose GTM Managers to get the meetings.",
+       "Clay is a data enrichment and automation platform. It aggregates many data sources, lets teams build enrichment workflows in a spreadsheet-like interface and use AI to research accounts and draft personalization. It is powerful but requires someone skilled to build and maintain the workflows, and it does not send or handle replies on its own.",
+       rows_for("Clay", {"What it is": "Data enrichment and GTM workflow platform",
+                         "Deliverability set-up": "Not a sending tool; pairs with separate sending software",
+                         "Channels": "Data and enrichment; sending via connected tools"}),
+       ["You have a GTM engineer or RevOps person to build workflows.", "Your main gap is data and enrichment.", "You already run sending and reply handling well."],
+       ["You want the full program run, from list to booked meeting.", "You do not have a GTM engineer.", "You need market-specific messaging for the US, UK, Japan or the Middle East.", "You want results measured in qualified calls."],
+       [("Is GTM Managers an alternative to Clay?", "For companies that want outcomes, yes. Clay is a data and workflow tool; GTM Managers is a team that builds the list, runs the outreach and books qualified calls."),
+        ("Is GTM Managers a Clay agency?", "We use whatever data and enrichment stack fits the campaign. The deliverable is qualified meetings, not a Clay table.")])
+
 # ---------- Hub ----------
 page(
     slug="resources", group="Guides", nav="All resources",
@@ -423,7 +536,7 @@ page(
 # Rendering
 # --------------------------------------------------------------------------------------
 CSS_HREF = "/assets/pages.css"
-GROUP_ORDER = ["Services", "Markets", "Compare", "Guides"]
+GROUP_ORDER = ["Services", "Industries", "Markets", "Compare", "Guides"]
 
 def url(p):
     return f"{SITE}/{p['slug']}/"
@@ -566,7 +679,7 @@ def build():
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8", newline="\n") as f:
             f.write(render(p))
     # sitemap
-    urls = [(SITE + "/", "1.0", "weekly")] + [(url(p), "0.9" if p["group"] in ("Services", "Compare") else "0.8", "monthly") for p in PAGES]
+    urls = [(SITE + "/", "1.0", "weekly")] + [(url(p), "0.9" if p["group"] in ("Services", "Compare", "Industries") else "0.8", "monthly") for p in PAGES]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{TODAY}</lastmod>\n    <changefreq>{c}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n" for u, pr, c in urls) + "</urlset>\n"
     open(os.path.join(root, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write(sm)
