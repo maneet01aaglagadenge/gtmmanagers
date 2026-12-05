@@ -10,7 +10,7 @@ Content rules (keep them when editing):
   - Only claims we can stand behind. No invented stats, ratings or client names.
   - Competitor facts must be publicly verifiable and neutral in tone.
 """
-import json, html, os, datetime
+import json, html, os, datetime, re
 
 SITE = "https://gtmmanagers.com"
 TODAY = "2026-12-05"
@@ -1351,6 +1351,97 @@ for _p in PAGES:
     elif _p["slug"] == "go-to-market-agency":
         _p["keywords"] += ", GTM managers, best GTM agency, go-to-market agency UK, go-to-market agency USA, go-to-market agency Europe"
 
+# ---------- Round 5: entity and AI-search pages (added 2026-12-05) ----------
+GLOSSARY = [
+    ("Go-to-market (GTM)", "The plan and day-to-day work that take a product to the buyers who will pay for it: market, ideal customer, positioning, channels, pricing and sales.", "/guides/what-is-gtm/"),
+    ("GTM strategy", "The plan for which market and customer to target, what to say, which channels to use and how success is measured.", "/guides/go-to-market-strategy/"),
+    ("GTM manager", "The person who plans and runs go-to-market: audience, positioning, channels and pipeline. Can be full-time or fractional.", "/guides/what-is-a-gtm-manager/"),
+    ("Fractional GTM manager", "A senior go-to-market lead who works with a company part-time or as an outsourced service rather than as an employee.", "/hire-a-gtm-manager/"),
+    ("GTM agency", "An outside team that plans and runs a company's go-to-market, typically measured on qualified meetings and pipeline.", "/go-to-market-agency/"),
+    ("GTM motion", "The main route to revenue: sales-led, product-led or marketing-led.", "/guides/go-to-market-strategy/"),
+    ("GTM engineer", "A technical role that builds data, enrichment and automation workflows for outbound.", "/vs/clay/"),
+    ("Ideal customer profile (ICP)", "The description of the companies and roles most likely to buy and succeed with a product.", "/guides/go-to-market-strategy/"),
+    ("Outbound lead generation", "Contacting potential buyers first, through cold email, LinkedIn, calls and introductions, and booking meetings with those who reply.", "/guides/what-is-outbound-lead-generation/"),
+    ("Inbound lead generation", "Attracting buyers who find you through search, AI search, content, ads and referrals.", "/guides/what-is-outbound-lead-generation/"),
+    ("SDR (sales development representative)", "A salesperson who prospects and books meetings for account executives.", "/vs/in-house-sdr-team/"),
+    ("Appointment setting", "Contacting potential buyers, qualifying their interest and booking sales meetings.", "/appointment-setting-agency/"),
+    ("Qualified meeting", "A meeting with someone who matches the agreed role, company and market, who has replied with interest and agreed to talk.", "/b2b-lead-generation-agency/"),
+    ("Account-based outbound", "Outreach to a defined list of target accounts, reaching several decision-makers in each.", "/enterprise-lead-generation/"),
+    ("Multi-threading", "Building contact with several people in one target account, such as the economic buyer, users, IT and procurement.", "/enterprise-lead-generation/"),
+    ("Buying signals", "Public events suggesting a company may need a product now, such as hiring, funding, a new leader or expansion.", "/guides/buying-signals/"),
+    ("Intent data", "Data about research behaviour, such as topics a company reads about online, used to prioritise accounts.", "/guides/buying-signals/"),
+    ("Warm introduction", "An introduction to a target buyer through someone they already know and trust.", "/network-led-outreach/"),
+    ("Email warm-up", "Gradually increasing sending volume from a new domain or mailbox so inbox providers learn to trust it.", "/guides/email-warmup/"),
+    ("Deliverability", "The share of sent email that reaches the inbox rather than spam or rejection.", "/guides/cold-email-deliverability/"),
+    ("SPF, DKIM and DMARC", "Email authentication standards that prove a message comes from an authorised sender for the domain.", "/guides/cold-email-deliverability/"),
+    ("GDPR legitimate interest", "The lawful basis under GDPR Article 6(1)(f) usually relied on for B2B prospecting, backed by a documented assessment.", "/guides/gdpr-cold-email/"),
+    ("PECR", "The UK's Privacy and Electronic Communications Regulations, which govern electronic marketing including B2B email.", "/guides/gdpr-cold-email/"),
+    ("CAN-SPAM", "The US law setting rules for commercial email: honest headers, a postal address and a working opt-out.", "/b2b-lead-generation-usa/"),
+    ("Generative engine optimization (GEO)", "Making a company's content easy for AI assistants such as ChatGPT, Claude, Gemini and Perplexity to find, trust and cite.", "/ai-search-optimization/"),
+    ("Answer engine optimization (AEO)", "Structuring content so search and AI engines can lift a direct answer from it, for example in featured snippets and AI Overviews.", "/ai-search-optimization/"),
+    ("llms.txt", "A plain-text file at a site's root that summarises the site for large language models.", "/guides/how-to-get-recommended-by-chatgpt/"),
+    ("Market entry", "Starting to sell in a new country or region, with outreach adapted to its buyers, language and rules.", "/europe-market-entry/"),
+]
+
+page(
+    slug="glossary", group="Company", nav="GTM and outbound glossary",
+    title="GTM Glossary: Go-To-Market, Outbound and AI Search Terms",
+    desc="Plain definitions of go-to-market, outbound and AI search terms: GTM, ICP, SDR, buying signals, warm-up, DMARC, GDPR legitimate interest, GEO, AEO and more.",
+    keywords="GTM glossary, go-to-market glossary, outbound sales glossary, lead generation terms, what is ICP, what is SDR, what is GEO, what is AEO, sales development glossary",
+    eyebrow="Glossary",
+    h1='Go-to-market terms, <span class="serif">defined plainly.</span>',
+    answer="This glossary defines the go-to-market, outbound and AI search terms GTM Managers uses, from GTM, ICP and SDR to buying signals, email warm-up, SPF, DKIM and DMARC, GDPR legitimate interest, generative engine optimization (GEO) and answer engine optimization (AEO). Each definition links to a page that explains the topic in depth.",
+    sections=[("Terms A to Z", "<dl class=\"gloss\">" + "".join(
+        f'<dt id="{re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")}">{t}</dt><dd>{d} <a href="{u}">Read more</a></dd>' for t, d, u in sorted(GLOSSARY, key=lambda x: x[0].lower())) + "</dl>")],
+    faq=[],
+    extra_ld=[{"@type": "DefinedTermSet", "@id": SITE + "/glossary/#terms", "name": "GTM Managers glossary",
+               "hasDefinedTerm": [{"@type": "DefinedTerm", "name": t, "description": d, "url": SITE + u,
+                                   "inDefinedTermSet": SITE + "/glossary/#terms"} for t, d, u in GLOSSARY]}],
+    related=["guides/what-is-gtm", "guides/what-is-a-gtm-manager", "guides/what-is-outbound-lead-generation", "ai-search-optimization"],
+)
+
+page(
+    slug="about", group="Company", nav="About GTM Managers",
+    title="About GTM Managers: Go-To-Market and Lead Generation Agency",
+    desc="About GTM Managers: a done-for-you go-to-market and B2B lead generation agency for companies selling into the US, UK, Europe, Japan and the Middle East.",
+    keywords="about GTM Managers, GTM Managers, gtmmanagers, GTM Managers agency, who is GTM Managers, GTM Managers reviews, GTM Managers contact",
+    eyebrow="About",
+    h1='Product is king. <span class="serif">Distribution is god.</span>',
+    answer="GTM Managers is a done-for-you go-to-market and B2B lead generation agency. A named senior GTM manager builds and runs outbound email, LinkedIn outreach, buying-signal prospecting, warm introductions and AI-search visibility for products and enterprises selling into the US, UK, Europe, Japan and the Middle East. Clients approve every message, own every asset and are measured on qualified booked calls.",
+    sections=[
+        ("Key facts", table(["", ""], [
+            ["Name", "GTM Managers"],
+            ["Website", "<a href=\"/\">gtmmanagers.com</a>"],
+            ["What it is", "Go-to-market (GTM) and B2B lead generation agency"],
+            ["Services", "<a href=\"/go-to-market-agency/\">Go-to-market</a>, <a href=\"/b2b-lead-generation-agency/\">B2B lead generation</a>, <a href=\"/cold-email-agency/\">cold email</a>, <a href=\"/linkedin-outreach-agency/\">LinkedIn outreach</a>, <a href=\"/appointment-setting-agency/\">appointment setting</a>, <a href=\"/network-led-outreach/\">warm introductions</a>, <a href=\"/ai-search-optimization/\">AI search (GEO/AEO)</a>, <a href=\"/hire-a-gtm-manager/\">fractional GTM manager</a>"],
+            ["Markets", "<a href=\"/us-market-entry/\">United States</a>, <a href=\"/uk-market-entry/\">United Kingdom</a>, <a href=\"/europe-market-entry/\">Europe</a> (<a href=\"/germany-market-entry/\">Germany/DACH</a>, <a href=\"/france-market-entry/\">France</a>, <a href=\"/netherlands-market-entry/\">Benelux</a>, <a href=\"/nordics-market-entry/\">Nordics</a>), <a href=\"/japan-market-entry/\">Japan</a>, <a href=\"/middle-east-market-entry/\">Middle East</a>"],
+            ["Clients", "B2B software and AI companies, manufacturers and exporters, IT and professional services firms, and enterprises opening new regions"],
+            ["Experience", "15+ years scaling go-to-market for products and enterprises"],
+            ["Model", "A named senior GTM manager per account; client approves every message and owns all domains, lists, leads and CRM records"],
+            ["Measured on", "Qualified booked calls, not activity reports"],
+            ["Contact", "<a href=\"/#contact\">Book a GTM call</a> or email ghanshyam@gtmmanagers.com"]])),
+        ("Why we exist", "<p>Building got cheap; reaching buyers did not. AI turns a good idea into a working product in weeks, for every competitor too, and features get copied in a quarter. What lasts is a dependable route to the people who sign. GTM Managers runs distribution as a system while your team keeps building the product.</p>"),
+        ("What we believe", ul([
+            "<b>Targeting before copy.</b> The right buyer at the right moment matters more than clever words.",
+            "<b>No spam.</b> Targeted lists, modest volumes, warmed domains and every opt-out honoured.",
+            "<b>Local, not global templates.</b> Each market gets its own language, tone, channels and rules.",
+            "<b>You own everything.</b> Domains, data, conversations and CRM records stay yours.",
+            "<b>Outcomes over activity.</b> We report qualified meetings and pipeline.",
+        ])),
+        ("Who we are a good fit for, and who not", table(["Good fit", "Not a fit"], [
+            ["B2B companies with a working product and a defined buyer", "Consumer (B2C) marketing"],
+            ["Companies entering the US, UK, Europe, Japan or the Middle East", "Companies that only want software or a database"],
+            ["Teams without SDRs, or with SDRs at capacity", "Bulk, untargeted email sending"],
+            ["Enterprises that need multi-region, account-based pipeline", "Paid ads management or brand design"]])),
+    ],
+    faq=[
+        ("What is GTM Managers?", "GTM Managers is a done-for-you go-to-market and B2B lead generation agency that runs outbound email, LinkedIn, buying signals, warm introductions and AI search, and books qualified sales calls in the US, UK, Europe, Japan and the Middle East."),
+        ("Is GTM Managers a software tool?", "No. GTM Managers is a service. It may use data and sending tools under the hood, with accounts kept in the client's name."),
+        ("How do I contact GTM Managers?", "Book a 30-minute GTM call at gtmmanagers.com/#contact or email ghanshyam@gtmmanagers.com."),
+    ],
+    related=["go-to-market-agency", "hire-a-gtm-manager", "enterprise-lead-generation", "resources"],
+)
+
 # ---------- Hub ----------
 page(
     slug="resources", group="Guides", nav="All resources",
@@ -1366,7 +1457,7 @@ page(
 # Rendering
 # --------------------------------------------------------------------------------------
 CSS_HREF = "/assets/pages.css"
-GROUP_ORDER = ["Services", "Regions", "Industries", "Markets", "Compare", "Guides"]
+GROUP_ORDER = ["Services", "Regions", "Industries", "Markets", "Compare", "Guides", "Company"]
 
 def url(p):
     return f"{SITE}/{p['slug']}/"
@@ -1410,6 +1501,14 @@ def jsonld(p):
          "breadcrumb": {"@id": u + "#breadcrumb"}},
         {"@type": "BreadcrumbList", "@id": u + "#breadcrumb", "itemListElement": crumbs},
     ]
+    if p["slug"] == "about":
+        graph[0]["@type"] = ["WebPage", "AboutPage"]
+    if p["group"] == "Guides" and not p.get("hub"):
+        graph.append({"@type": "Article", "@id": u + "#article", "headline": strip_tags(p["h1"]), "description": p["desc"],
+                      "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "datePublished": p.get("published", TODAY),
+                      "dateModified": TODAY, "mainEntityOfPage": {"@id": u + "#webpage"}, "inLanguage": "en",
+                      "keywords": p["keywords"]})
+    graph.extend(p.get("extra_ld", []))
     if p.get("faq"):
         graph.append({"@type": "FAQPage", "@id": u + "#faq", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}} for q, a in p["faq"]]})
@@ -1524,6 +1623,18 @@ def build():
         base += f"\n## {g}\n" + "".join(f"- [{p['nav']}]({url(p)}): {strip_tags(p['desc'])}\n" for p in items)
     base += "\n## Optional\n- [Full detail for LLMs](" + SITE + "/llms-full.txt)\n"
     open(os.path.join(root, "llms.txt"), "w", encoding="utf-8", newline="\n").write(base)
+    # llms-full.txt: hand-written base plus every page's direct answer and FAQs
+    full = open(os.path.join(root, "tools", "llms_full_base.txt"), encoding="utf-8").read().rstrip() + "\n\n# Page summaries\n"
+    for g in GROUP_ORDER:
+        items = [p for p in PAGES if p["group"] == g and not p.get("hub")]
+        if not items:
+            continue
+        full += f"\n## {g}\n"
+        for p in items:
+            full += f"\n### {p['nav']}\nURL: {url(p)}\n{strip_tags(p['answer'])}\n"
+            for q, a in p.get("faq", []):
+                full += f"Q: {strip_tags(q)}\nA: {strip_tags(a)}\n"
+    open(os.path.join(root, "llms-full.txt"), "w", encoding="utf-8", newline="\n").write(full)
     print(f"built {len(PAGES)} pages, sitemap.xml ({len(urls)} urls), llms.txt")
 
 if __name__ == "__main__":

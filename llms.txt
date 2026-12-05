@@ -79,5 +79,9 @@ Key facts:
 - [GTM agency vs marketing agency](https://gtmmanagers.com/guides/gtm-agency-vs-marketing-agency/): What a go-to-market agency does compared with a marketing agency and a lead generation agency, and how to choose the right one for your stage and goals.
 - [All resources](https://gtmmanagers.com/resources/): Guides, market pages and comparisons from GTM Managers on B2B go-to-market, outbound lead generation and AI search optimization.
 
+## Company
+- [GTM and outbound glossary](https://gtmmanagers.com/glossary/): Plain definitions of go-to-market, outbound and AI search terms: GTM, ICP, SDR, buying signals, warm-up, DMARC, GDPR legitimate interest, GEO, AEO and more.
+- [About GTM Managers](https://gtmmanagers.com/about/): About GTM Managers: a done-for-you go-to-market and B2B lead generation agency for companies selling into the US, UK, Europe, Japan and the Middle East.
+
 ## Optional
 - [Full detail for LLMs](https://gtmmanagers.com/llms-full.txt)

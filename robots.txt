@@ -27,6 +27,19 @@ User-agent: YouBot
 User-agent: cohere-ai
 User-agent: MistralAI-User
 User-agent: CCBot
+User-agent: Meta-ExternalFetcher
+User-agent: Google-CloudVertexBot
+User-agent: Gemini-Deep-Research
+User-agent: DuckDuckBot
+User-agent: LinkedInBot
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: Slurp
+User-agent: YandexBot
+User-agent: PetalBot
+User-agent: Diffbot
 Allow: /
 
 Sitemap: https://gtmmanagers.com/sitemap.xml
+
+# LLM summaries: https://gtmmanagers.com/llms.txt and https://gtmmanagers.com/llms-full.txt

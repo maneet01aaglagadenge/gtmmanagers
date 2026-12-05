@@ -52,3 +52,4 @@ details p{padding:0 0 16px}
 @media (max-width:620px){.top nav a:not(.btn){display:none}main{padding-top:24px}.cta{padding:30px 22px}}
 
 blockquote{margin:1em 0;padding:14px 18px;border-left:3px solid var(--acc);background:#fff;border-radius:6px}blockquote p{margin:.4em 0}
+.gloss dt{font-weight:600;margin-top:1.1em}.gloss dd{margin:.2em 0 0;color:var(--muted)}
