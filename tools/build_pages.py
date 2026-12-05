@@ -1200,6 +1200,157 @@ for _p in PAGES:
     elif _p["slug"] == "linkedin-outreach-agency":
         _p["related"] = ["network-led-outreach", "guides/cold-email-copywriting", "cold-email-agency", "enterprise-lead-generation"]
 
+# ---------- Round 4: winnable long-tail searches (added 2026-12-05) ----------
+region("b2b-lead-generation-netherlands", "B2B lead generation agency Netherlands",
+       "B2B Lead Generation & GTM Agency Netherlands | GTM Managers",
+       "B2B lead generation for Dutch companies: LinkedIn, warm introductions and compliant outbound that book qualified calls in the Netherlands, UK, US and wider Europe.",
+       "B2B lead generation agency Netherlands, leadgeneratie B2B, lead generation bureau, GTM agency Netherlands, go-to-market agency Netherlands, outbound agency Netherlands, appointment setting Netherlands, Amsterdam lead generation",
+       'Dutch companies, more pipeline <span class="serif">at home and abroad.</span>',
+       "GTM Managers runs B2B lead generation and go-to-market for Dutch companies. A senior GTM manager builds your buyer list, leads with LinkedIn and warm introductions within Dutch email rules, runs compliant outbound into the UK, US and the rest of Europe, handles replies and books qualified calls. You approve every message and own every lead.",
+       ["Netherlands", "Belgium", "United Kingdom", "United States", "Germany", "Europe"],
+       [("What we run for Dutch companies", ENGINE),
+        ("Within Dutch rules, and every market you sell to", ul([
+            "<b>Netherlands</b>: the opt-in rule for commercial email also covers businesses, so we lead with LinkedIn, introductions and events.",
+            "<b>United Kingdom</b>: B2B email to corporate subscribers on an opt-out basis, plus LinkedIn. See <a href=\"/b2b-lead-generation-uk/\">UK</a>.",
+            "<b>United States</b>: short, outcome-first email and LinkedIn under CAN-SPAM. See <a href=\"/b2b-lead-generation-usa/\">USA</a>.",
+            "<b>Germany</b>: German-language LinkedIn, partners and trade fairs. See <a href=\"/germany-market-entry/\">Germany</a>.",
+        ]) + "<p class=\"note\">" + LEGAL_NOTE + "</p>"),
+        ("Why Dutch companies outsource outbound", ul([
+            "Pipeline this quarter instead of after recruiting and ramping SDRs.",
+            "One GTM manager who knows how buyers in each export market decide.",
+            "Warm introductions layered over outreach. See <a href=\"/network-led-outreach/\">network-led outreach</a>.",
+        ])),
+        ("How it runs", PROCESS),
+        ("You keep control", OWNERSHIP)],
+       [("Is cold email allowed in the Netherlands?", "Dutch law applies its opt-in rule for commercial email to businesses as well as consumers, with limited exceptions, so we lead with LinkedIn, introductions and events in the Netherlands and use email where the target country's rules allow it."),
+        ("Can you help a Dutch company sell into the UK, US or Germany?", "Yes. Most Dutch clients sell abroad. We run each market with its own playbook, language and rules from one engagement."),
+        ("Do you work in English or Dutch?", "We work with clients in English. Outreach is written in the language that fits each market: English for the UK, US, Netherlands and Nordics, German for DACH, French for France."),
+        ("What does a lead generation agency do for a Dutch B2B company?", "It finds the right buyers, reaches them through LinkedIn, email and introductions, handles replies and books sales meetings. GTM Managers is measured on qualified booked calls.")],
+       ["netherlands-market-entry", "b2b-lead-generation-europe", "germany-market-entry", "network-led-outreach"])
+
+page(
+    slug="guides/what-is-outbound-lead-generation", group="Guides", nav="What is outbound lead generation?",
+    title="What Is Outbound Lead Generation? B2B Definition and How It Works",
+    desc="Outbound lead generation explained: what it is, how it differs from inbound, the channels it uses, how to measure it and when to run it yourself or outsource it.",
+    keywords="what is outbound lead generation, outbound lead generation, outbound vs inbound, outbound sales, B2B outbound, outbound prospecting, outbound marketing, outbound strategy",
+    eyebrow="Guide",
+    h1='What is outbound lead <span class="serif">generation?</span>',
+    answer="Outbound lead generation is when a company contacts potential buyers first, rather than waiting for them to find it. In B2B it usually means targeted cold email, LinkedIn outreach, calls and introductions to a defined list of decision-makers, followed by handling replies and booking meetings. It is the fastest way to start conversations in a new market.",
+    sections=[
+        ("Outbound vs inbound", table(["", "Outbound", "Inbound"], [
+            ["Who starts", "You contact the buyer", "The buyer finds you"],
+            ["Channels", "Cold email, LinkedIn, calls, introductions", "Search, AI search, content, ads, referrals"],
+            ["Speed", "Conversations within weeks", "Builds over months"],
+            ["Control", "You choose exactly who to reach", "You attract whoever searches"],
+            ["Best for", "New markets, enterprise accounts, defined buyers", "Categories buyers already search for"]])
+            + "<p>The strongest programs run both: outbound to chosen accounts, and <a href=\"/ai-search-optimization/\">search and AI-search pages</a> those buyers find when they check you out.</p>"),
+        ("How outbound works", PROCESS),
+        ("What to measure", ul([
+            "Positive reply rate from the right people.",
+            "Qualified meetings booked.",
+            "Opportunities and pipeline created.",
+            "Closed revenue, traced back to the campaign.",
+        ]) + "<p>Opens and clicks are unreliable and should not be the goal.</p>"),
+        ("Do it yourself or outsource?", "<p>Running outbound in-house needs data, sending infrastructure, copywriting, reply handling and management. An <a href=\"/b2b-lead-generation-agency/\">outbound agency</a> supplies all of it; see <a href=\"/vs/in-house-sdr-team/\">outsourced vs in-house SDR</a>.</p>"),
+    ],
+    faq=[
+        ("What is an example of outbound lead generation?", "A software company identifies operations leaders at logistics firms that are hiring, sends each a short personalised email and LinkedIn message about a likely problem, and books meetings with those who reply with interest."),
+        ("Is outbound lead generation still effective?", "Yes, when it is targeted, relevant, compliant and technically sound. Generic bulk sending is what no longer works."),
+        ("What is the difference between outbound sales and outbound lead generation?", "Outbound lead generation creates the first conversations and qualified meetings; outbound sales also covers running those meetings and closing deals."),
+    ],
+    service="Outbound lead generation",
+    related=["guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/cold-email-copywriting", "guides/lead-generation-agency-pricing"],
+)
+
+page(
+    slug="guides/lead-generation-agency-pricing", group="Guides", nav="How lead generation agencies charge",
+    title="How Much Does a B2B Lead Generation Agency Cost? Pricing Models",
+    desc="How B2B lead generation and outbound agencies price their work (retainer, pay-per-meeting, hybrid), what is usually included, and how to compare quotes fairly.",
+    keywords="lead generation agency cost, lead generation agency pricing, how much does lead generation cost, appointment setting pricing, pay per meeting lead generation, outbound agency retainer, cost of outsourced SDR",
+    eyebrow="Guide",
+    h1='How lead generation agencies <span class="serif">charge.</span>',
+    answer="B2B lead generation agencies usually charge a monthly retainer, a fee per qualified meeting, or a hybrid of the two, often with a set-up fee for domains, data and copy. The right comparison is not the monthly price but cost per qualified meeting and pipeline created, including what is included: strategy, data, infrastructure, copy, reply handling and reporting.",
+    sections=[
+        ("The common pricing models", table(["Model", "How it works", "Watch out for"], [
+            ["Monthly retainer", "Fixed fee for a defined program and team", "Clear deliverables and reporting"],
+            ["Pay per meeting", "A fee for each meeting booked", "How 'qualified' is defined; meetings with the wrong people"],
+            ["Hybrid", "Lower retainer plus a per-meeting or performance fee", "Both of the above"],
+            ["Set-up fee", "One-off cost for domains, warm-up, data and copy", "Who owns the domains and data afterwards"]])),
+        ("What should be included", ul([
+            "Strategy: market, ideal customer profile and qualification criteria.",
+            "Data: verified contact lists.",
+            "Infrastructure: separate warmed sending domains and mailboxes, in your name.",
+            "Copy written per audience and market, approved by you.",
+            "Sending, reply handling and meeting booking.",
+            "CRM logging and weekly reporting on meetings and pipeline.",
+        ])),
+        ("How to compare quotes", ol([
+            "Agree what a qualified meeting is before comparing prices.",
+            "Ask who owns the domains, lists and CRM records.",
+            "Compare against the full cost of an in-house SDR: salary, recruiting, tools, data and management. See <a href=\"/vs/in-house-sdr-team/\">in-house vs outsourced</a>.",
+            "Look at cost per qualified meeting and pipeline, not cost per month.",
+        ])),
+        ("GTM Managers pricing", "<p>We scope each engagement to the markets, channels and goals involved. <a href=\"/#contact\">Book a 30-minute call</a> and we will outline the first campaign and what it would cost.</p>"),
+    ],
+    faq=[
+        ("Is pay-per-meeting lead generation worth it?", "It can be, if 'qualified' is defined strictly. Otherwise it can reward booking meetings with the wrong people. Agree the role, company and market criteria first."),
+        ("Is an agency cheaper than hiring an SDR?", "Often, once recruiting, ramp time, tools, data, deliverability set-up and management are counted. It is also faster to start and easier to change."),
+        ("Who should own the domains and data?", "You should. Make sure domains, mailboxes, contact lists and CRM records are in your company's name from day one."),
+    ],
+    service="B2B lead generation",
+    related=["b2b-lead-generation-agency", "vs/in-house-sdr-team", "guides/what-is-outbound-lead-generation", "hire-a-gtm-manager"],
+)
+
+page(
+    slug="guides/gtm-agency-vs-marketing-agency", group="Guides", nav="GTM agency vs marketing agency",
+    title="GTM Agency vs Marketing Agency vs Lead Gen Agency: Differences",
+    desc="What a go-to-market agency does compared with a marketing agency and a lead generation agency, and how to choose the right one for your stage and goals.",
+    keywords="GTM agency vs marketing agency, go-to-market agency vs marketing agency, what does a GTM agency do, GTM agency, lead generation agency vs marketing agency, best GTM agency, choose a GTM agency",
+    eyebrow="Guide",
+    h1='GTM agency vs marketing agency: <span class="serif">which one?</span>',
+    answer="A marketing agency builds awareness through brand, content, ads and social. A lead generation agency books meetings, usually through outbound. A go-to-market (GTM) agency covers the whole route to revenue: market and buyer choice, positioning, channels, outreach and booked meetings. Choose by the outcome you need: attention, meetings, or a working route to buyers in a market.",
+    sections=[
+        ("Side by side", table(["", "Marketing agency", "Lead generation agency", "GTM agency"], [
+            ["Main outcome", "Awareness and inbound demand", "Booked meetings", "A working route to revenue in a market"],
+            ["Typical work", "Brand, content, ads, social, SEO", "Lists, cold email, LinkedIn, calls", "Market and ICP choice, positioning, outbound, AI search, meetings"],
+            ["Measured on", "Traffic, leads, cost per lead", "Meetings booked", "Qualified meetings and pipeline"],
+            ["Best when", "Buyers already search for the category", "The offer and market are proven", "Entering a new market or finding the first repeatable channel"]])),
+        ("How to choose", ul([
+            "Need people to know you exist? A marketing agency.",
+            "Know exactly who buys and need more meetings? A lead generation agency.",
+            "Need to decide where and how to sell, then get the meetings? A <a href=\"/go-to-market-agency/\">GTM agency</a>.",
+        ])),
+        ("Questions to ask any agency", ol([
+            "What exactly counts as a result, and how is it measured?",
+            "Who will work on the account, and how senior are they?",
+            "Who owns the domains, data and accounts?",
+            "Do you have playbooks for the markets we sell into?",
+            "Does anything send without our approval?",
+        ])),
+    ],
+    faq=[
+        ("What does a GTM agency do?", "A GTM agency plans and runs how a product reaches its buyers: choosing the market and ideal customer, shaping positioning, running channels such as outbound email, LinkedIn and AI search, and booking qualified meetings."),
+        ("Is a GTM agency the same as a lead generation agency?", "They overlap. A lead generation agency focuses on booking meetings; a GTM agency also owns the market, buyer and positioning decisions that make those meetings worth having."),
+        ("Can I use a GTM agency and a marketing agency together?", "Yes. Many companies use a marketing agency for brand and inbound and a GTM agency for outbound and market entry."),
+    ],
+    service="Go-to-market agency services",
+    related=["go-to-market-agency", "hire-a-gtm-manager", "guides/go-to-market-strategy", "guides/what-is-gtm"],
+)
+
+# Broaden region page titles to also catch "GTM agency" searches
+for _p in PAGES:
+    if _p["slug"] == "b2b-lead-generation-uk":
+        _p["title"] = "B2B Lead Generation & GTM Agency UK | GTM Managers"
+        _p["keywords"] += ", GTM agency UK, go-to-market agency UK, GTM agency London"
+    elif _p["slug"] == "b2b-lead-generation-usa":
+        _p["title"] = "B2B Lead Generation & GTM Agency USA | GTM Managers"
+        _p["keywords"] += ", GTM agency USA, go-to-market agency USA, GTM agency New York"
+    elif _p["slug"] == "b2b-lead-generation-europe":
+        _p["title"] = "B2B Lead Generation & GTM Agency Europe | GDPR-Compliant"
+        _p["keywords"] += ", GTM agency Europe, go-to-market agency Europe"
+    elif _p["slug"] == "go-to-market-agency":
+        _p["keywords"] += ", GTM managers, best GTM agency, go-to-market agency UK, go-to-market agency USA, go-to-market agency Europe"
+
 # ---------- Hub ----------
 page(
     slug="resources", group="Guides", nav="All resources",
