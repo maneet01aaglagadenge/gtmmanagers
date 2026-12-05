@@ -1,11 +1,12 @@
 # GTM Managers
 
-> GTM Managers is a go-to-market and B2B lead generation agency. It builds and runs outbound email, LinkedIn outreach, buying-signal prospecting and AI-search (GEO/AEO) programs that book qualified sales calls for products and enterprises selling into the United States, United Kingdom, Japan and the Middle East (UAE, Saudi Arabia). Tagline: "Product is king. Distribution is god."
+> GTM Managers is a go-to-market and B2B lead generation agency. It builds and runs outbound email, LinkedIn outreach, buying-signal prospecting and AI-search (GEO/AEO) programs that book qualified sales calls for products and enterprises selling into the United States, United Kingdom, Europe (Germany/DACH, France, Benelux, Nordics), Japan and the Middle East (UAE, Saudi Arabia). Tagline: "Product is king. Distribution is god."
 
 Key facts:
 - Website: https://gtmmanagers.com/
 - Contact: ghanshyam@gtmmanagers.com, or "Book a GTM call" at https://gtmmanagers.com/#contact
-- Markets served: United States, United Kingdom, Japan, Middle East (Dubai, Riyadh)
+- Markets served: United States, United Kingdom and Ireland, Europe (Germany, Austria, Switzerland, France, Netherlands, Belgium, Sweden, Denmark, Norway, Finland), Japan, Middle East (Dubai, Riyadh)
+- Europe: GDPR-aware outreach, with each country's email rules checked before launch; LinkedIn, partners and events lead where B2B email needs prior consent (for example Germany)
 - Experience: 15+ years scaling go-to-market for products and enterprises
 - Clients: B2B software and AI companies, manufacturers and exporters, professional and IT services firms, and enterprises opening a new region
 - Outcome sold: booked, qualified sales calls, not activity reports
@@ -16,8 +17,8 @@ Key facts:
 - [Book a GTM call](https://gtmmanagers.com/#contact): 30-minute call with a senior GTM manager
 
 ## How GTM Managers compares
-- Versus software tools (Apollo.io, Smartlead, Instantly): those are self-serve data or sending platforms your team operates. GTM Managers is a done-for-you team accountable for qualified booked calls, and may use such tools under the hood with accounts kept in the client's name.
-- Versus an in-house SDR team: no recruiting or ramp time; a senior GTM manager and running engine from the start; market playbooks for the US, UK, Japan and Middle East.
+- Versus software and data tools (Apollo.io, Smartlead, Instantly, lemlist, Clay, Cognism): those are self-serve data or sending platforms your team operates. GTM Managers is a done-for-you team accountable for qualified booked calls, and may use such tools under the hood with accounts kept in the client's name.
+- Versus an in-house SDR team: no recruiting or ramp time; a senior GTM manager and running engine from the start; market playbooks for the US, UK, Europe, Japan and Middle East.
 
 ## Services
 - [Go-to-market agency](https://gtmmanagers.com/go-to-market-agency/): Done-for-you go-to-market agency: outbound email, LinkedIn, buying signals and AI search that book qualified calls in the US, UK, Japan and Middle East.
@@ -26,6 +27,14 @@ Key facts:
 - [LinkedIn outreach agency](https://gtmmanagers.com/linkedin-outreach-agency/): LinkedIn outreach written in your voice and sent from your profile to decision-makers. Replies handled and meetings booked by a GTM manager.
 - [AI search optimization (GEO / AEO)](https://gtmmanagers.com/ai-search-optimization/): GEO and AEO for B2B: pages and structured data that ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews cite when buyers ask who to use.
 - [Appointment setting agency](https://gtmmanagers.com/appointment-setting-agency/): B2B appointment setting: we find decision-makers, start the conversation by email and LinkedIn, qualify interest and book meetings into your calendar and CRM.
+- [Hire a GTM manager](https://gtmmanagers.com/hire-a-gtm-manager/): Hire a senior GTM manager without a full-time hire: a fractional go-to-market manager who runs outbound, LinkedIn and AI search and books qualified calls.
+- [Enterprise lead generation](https://gtmmanagers.com/enterprise-lead-generation/): Enterprise lead generation across the US, UK, Europe, Japan and the Middle East: account-based, multi-threaded, warm-intro outreach with no spam.
+- [Network-led outreach & warm introductions](https://gtmmanagers.com/network-led-outreach/): Network-led outreach: we map mutual connections and partners to your target accounts and layer warm introductions over email and LinkedIn for more replies.
+
+## Regions
+- [B2B lead generation agency UK](https://gtmmanagers.com/b2b-lead-generation-uk/): UK B2B lead generation agency: outbound email, LinkedIn and AI search within PECR and UK GDPR, booking qualified calls in the UK, Europe and the US.
+- [B2B lead generation agency USA](https://gtmmanagers.com/b2b-lead-generation-usa/): US B2B lead generation agency: outcome-first email, LinkedIn, buying signals and AI search, with qualified calls booked in ET, CT, MT and PT.
+- [B2B lead generation agency Europe](https://gtmmanagers.com/b2b-lead-generation-europe/): GDPR-compliant B2B lead generation across Europe: LinkedIn, country-checked email, local-language materials and partners, with qualified calls booked for you.
 
 ## Industries
 - [Lead generation for SaaS](https://gtmmanagers.com/lead-generation-for-saas/): Outbound lead generation for B2B SaaS: email, LinkedIn, buying signals and AI search that book demos with the buyers who sign, in the US, UK, Japan and Middle East.
@@ -38,6 +47,11 @@ Key facts:
 - [UK market entry](https://gtmmanagers.com/uk-market-entry/): Enter the UK market with credibility-first outbound: plain claims, relevant references and measured follow-up across email, LinkedIn and partners.
 - [Japan market entry](https://gtmmanagers.com/japan-market-entry/): Enter the Japanese market with Japanese-language materials, warm introductions and partner channels, run with the patience a longer B2B cycle needs.
 - [Middle East market entry](https://gtmmanagers.com/middle-east-market-entry/): Enter the UAE and Saudi Arabia with senior-to-senior LinkedIn outreach, WhatsApp follow-up and on-the-ground presence in Dubai and Riyadh.
+- [Europe market entry](https://gtmmanagers.com/europe-market-entry/): Enter the European market country by country: LinkedIn, GDPR-aware email, local-language materials and partners, with calls booked in CET and EET.
+- [Germany & DACH market entry](https://gtmmanagers.com/germany-market-entry/): Enter Germany, Austria and Switzerland with German-language materials, LinkedIn outreach, partners and trade fairs, run within strict German email rules.
+- [France market entry](https://gtmmanagers.com/france-market-entry/): Enter the French market with French-language outreach, relevant B2B email within CNIL guidance, LinkedIn and partner introductions, with calls booked in CET.
+- [Netherlands & Benelux market entry](https://gtmmanagers.com/netherlands-market-entry/): Enter the Netherlands, Belgium and Luxembourg with direct English-language LinkedIn outreach, introductions and events, within Dutch and Belgian email rules.
+- [Nordics market entry](https://gtmmanagers.com/nordics-market-entry/): Enter Sweden, Denmark, Norway and Finland with plain, English-language outreach, LinkedIn and partners, run within each country's email rules.
 
 ## Compare
 - [GTM Managers vs Apollo.io](https://gtmmanagers.com/vs/apollo/): Apollo.io alternative: Apollo is a contact database and engagement tool your team runs. GTM Managers runs outbound for you and books qualified calls.
@@ -46,9 +60,19 @@ Key facts:
 - [GTM Managers vs in-house SDR team](https://gtmmanagers.com/vs/in-house-sdr-team/): Hire SDRs or outsource outbound? Compare an in-house SDR team with GTM Managers on speed to pipeline, cost, deliverability and management.
 - [GTM Managers vs lemlist](https://gtmmanagers.com/vs/lemlist/): lemlist alternative: lemlist is multichannel outreach software your team runs. GTM Managers runs email and LinkedIn outreach for you and books qualified calls.
 - [GTM Managers vs Clay](https://gtmmanagers.com/vs/clay/): Clay alternative: Clay is a data enrichment and workflow platform your team builds in. GTM Managers runs the whole outbound program and books qualified calls.
+- [GTM Managers vs Cognism](https://gtmmanagers.com/vs/cognism/): Cognism alternative: Cognism is B2B contact data your team prospects with. GTM Managers runs GDPR-aware outbound in the UK, Europe and US and books qualified calls.
 
 ## Guides
 - [How to get recommended by ChatGPT](https://gtmmanagers.com/guides/how-to-get-recommended-by-chatgpt/): A practical guide to generative engine optimization: how AI assistants choose which companies to recommend and the steps a B2B company can take to be cited.
+- [Is cold email legal under GDPR?](https://gtmmanagers.com/guides/gdpr-cold-email/): B2B cold email under GDPR, PECR and national ePrivacy laws: where it needs consent, where an opt-out is enough, and a compliance checklist for the UK and Europe.
+- [Cold email deliverability: sender rules](https://gtmmanagers.com/guides/cold-email-deliverability/): What Gmail, Yahoo and Outlook require from senders: SPF, DKIM, DMARC, one-click unsubscribe and spam-rate limits, plus how to set up cold email domains safely.
+- [What is a GTM manager?](https://gtmmanagers.com/guides/what-is-a-gtm-manager/): What a GTM (go-to-market) manager does, the skills the role needs, how to become one, and when a company should hire or outsource a GTM manager.
+- [How to build a go-to-market strategy](https://gtmmanagers.com/guides/go-to-market-strategy/): How to build a B2B go-to-market (GTM) strategy in seven steps, with a worked example, the common GTM motions and the mistakes that stall pipeline.
+- [What does GTM mean?](https://gtmmanagers.com/guides/what-is-gtm/): GTM means go-to-market: the plan and work that take a product to its buyers. What GTM means in sales and marketing, and how it differs from Google Tag Manager.
+- [How to write better cold email copy](https://gtmmanagers.com/guides/cold-email-copywriting/): How to write better B2B cold email and LinkedIn copy: lead with the trigger, one problem, proof and a low-friction ask, with a worked example and a checklist.
+- [How to get more (and better) B2B leads](https://gtmmanagers.com/guides/how-to-get-more-b2b-leads/): How to get more and better B2B leads: tighter targeting, buying signals, better copy, warm introductions, AI search visibility and measuring meetings, not clicks.
+- [Buying signals for B2B outreach](https://gtmmanagers.com/guides/buying-signals/): What B2B buying signals are, the signals that predict demand (hiring, funding, new leaders, expansion, tech changes) and how to turn them into timely outreach.
+- [Email warm-up: no-spam sending](https://gtmmanagers.com/guides/email-warmup/): What email warm-up is, why new sending domains need it, how long it takes, and the set-up that keeps cold email out of spam: separate domains, SPF, DKIM, DMARC.
 - [All resources](https://gtmmanagers.com/resources/): Guides, market pages and comparisons from GTM Managers on B2B go-to-market, outbound lead generation and AI search optimization.
 
 ## Optional

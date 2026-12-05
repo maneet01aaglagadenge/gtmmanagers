@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cold Email Deliverability 2026: Google, Yahoo &amp; Microsoft Rules</title>
+<meta name="description" content="What Gmail, Yahoo and Outlook require from senders: SPF, DKIM, DMARC, one-click unsubscribe and spam-rate limits, plus how to set up cold email domains safely.">
+<meta name="keywords" content="cold email deliverability, Gmail sender requirements, Yahoo sender requirements, Microsoft Outlook sender requirements, SPF DKIM DMARC cold email, cold email domain setup, email warmup, spam rate 0.3%">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://gtmmanagers.com/guides/cold-email-deliverability/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GTM Managers">
+<meta property="og:title" content="Cold Email Deliverability 2026: Google, Yahoo &amp; Microsoft Rules">
+<meta property="og:description" content="What Gmail, Yahoo and Outlook require from senders: SPF, DKIM, DMARC, one-click unsubscribe and spam-rate limits, plus how to set up cold email domains safely.">
+<meta property="og:url" content="https://gtmmanagers.com/guides/cold-email-deliverability/">
+<meta property="og:image" content="https://gtmmanagers.com/favicon-512x512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cold Email Deliverability 2026: Google, Yahoo &amp; Microsoft Rules">
+<meta name="twitter:description" content="What Gmail, Yahoo and Outlook require from senders: SPF, DKIM, DMARC, one-click unsubscribe and spam-rate limits, plus how to set up cold email domains safely.">
+<meta name="theme-color" content="#07090D">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://gtmmanagers.com/guides/cold-email-deliverability/#webpage",
+   "url": "https://gtmmanagers.com/guides/cold-email-deliverability/",
+   "name": "Cold Email Deliverability 2026: Google, Yahoo & Microsoft Rules",
+   "description": "What Gmail, Yahoo and Outlook require from senders: SPF, DKIM, DMARC, one-click unsubscribe and spam-rate limits, plus how to set up cold email domains safely.",
+   "inLanguage": "en",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://gtmmanagers.com/#website",
+    "url": "https://gtmmanagers.com/",
+    "name": "GTM Managers"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://gtmmanagers.com/#org",
+    "name": "GTM Managers",
+    "url": "https://gtmmanagers.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://gtmmanagers.com/favicon-512x512.png"
+    }
+   },
+   "about": {
+    "@id": "https://gtmmanagers.com/#org"
+   },
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     "h1",
+     ".answer"
+    ]
+   },
+   "breadcrumb": {
+    "@id": "https://gtmmanagers.com/guides/cold-email-deliverability/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://gtmmanagers.com/guides/cold-email-deliverability/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://gtmmanagers.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://gtmmanagers.com/resources/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cold email deliverability: sender rules",
+     "item": "https://gtmmanagers.com/guides/cold-email-deliverability/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://gtmmanagers.com/guides/cold-email-deliverability/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the spam rate limit for Gmail?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google asks senders to keep the spam rate reported in Postmaster Tools below 0.3%, and recommends staying under 0.1%."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need DMARC for cold email?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google, Yahoo and Microsoft require DMARC for bulk senders, and it is good practice for every sending domain. A policy of p=none is the minimum."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I send cold email from my main domain?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Use separate domains created and warmed for outreach, so your primary domain's reputation, and your transactional and team email, are never at risk."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many cold emails can I send per day?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no single safe number. Keep volume per mailbox modest, spread sending across warmed mailboxes and domains, and watch complaint and bounce rates closely."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://gtmmanagers.com/guides/cold-email-deliverability/#service",
+   "name": "Cold email deliverability",
+   "serviceType": "Cold email deliverability",
+   "description": "To reach the inbox in 2026, authenticate every sending domain with SPF, DKIM and DMARC, keep spam complaints below Google's 0.3% limit, honour unsubscribes quickly, and send modest volumes from separate, warmed domains. Google and Yahoo have enforced these rules for bulk senders since 2024, and Microsoft Outlook since 2025.",
+   "provider": {
+    "@id": "https://gtmmanagers.com/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "United States"
+    },
+    {
+     "@type": "Place",
+     "name": "United Kingdom"
+    },
+    {
+     "@type": "Place",
+     "name": "Europe"
+    },
+    {
+     "@type": "Place",
+     "name": "Germany"
+    },
+    {
+     "@type": "Place",
+     "name": "France"
+    },
+    {
+     "@type": "Place",
+     "name": "Netherlands"
+    },
+    {
+     "@type": "Place",
+     "name": "Ireland"
+    },
+    {
+     "@type": "Place",
+     "name": "Nordic countries"
+    },
+    {
+     "@type": "Place",
+     "name": "Japan"
+    },
+    {
+     "@type": "Place",
+     "name": "United Arab Emirates"
+    },
+    {
+     "@type": "Place",
+     "name": "Saudi Arabia"
+    }
+   ],
+   "url": "https://gtmmanagers.com/guides/cold-email-deliverability/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a class="brand" href="/"><b>GTM</b> <i>Managers</i><em aria-hidden="true">&#9679;</em></a>
+ <nav aria-label="Main"><a href="/go-to-market-agency/">Services</a><a href="/resources/">Resources</a><a class="btn" href="/#contact">Book a GTM call &rarr;</a></nav>
+</div></header>
+<main class="wrap">
+ <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/resources/">Guides</a> / <span>Cold email deliverability: sender rules</span></nav>
+ <p class="eyebrow">Guide</p>
+ <h1>Cold email deliverability: the rules <span class="serif">inboxes enforce.</span></h1>
+ <p class="answer">To reach the inbox in 2026, authenticate every sending domain with SPF, DKIM and DMARC, keep spam complaints below Google's 0.3% limit, honour unsubscribes quickly, and send modest volumes from separate, warmed domains. Google and Yahoo have enforced these rules for bulk senders since 2024, and Microsoft Outlook since 2025.</p>
+ <p class="cta-row"><a class="btn" href="/#contact">Book a 30-minute GTM call &rarr;</a> <span>Updated 5 December 2026</span></p>
+ <section><h2>What the big inbox providers require</h2><div class="tbl"><table><thead><tr><th scope="col">Provider</th><th scope="col">Applies from</th><th scope="col">Key requirements</th></tr></thead><tbody><tr><th scope="row">Google (Gmail)</th><td>February 2024</td><td>All senders: SPF or DKIM, valid reverse DNS, TLS, spam rate under 0.3%. Bulk senders (5,000+ messages a day to Gmail): SPF and DKIM, DMARC, aligned From domain, one-click unsubscribe for marketing mail.</td></tr><tr><th scope="row">Yahoo</th><td>February 2024</td><td>Similar to Google: authentication, DMARC for bulk senders, low complaint rates and easy unsubscribe.</td></tr><tr><th scope="row">Microsoft (Outlook.com, Hotmail, Live)</th><td>May 2025</td><td>High-volume senders (5,000+ messages a day): SPF, DKIM and DMARC (at least p=none, aligned); non-compliant mail is filtered and can be rejected.</td></tr></tbody></table></div><p>Cold email programs rarely hit bulk volumes from a single domain, but meeting the bulk rules anyway is the safest standard.</p></section><section><h2>How we set up cold email infrastructure</h2><ol><li>Buy separate sending domains so your primary domain never sends cold email.</li><li>Configure SPF, DKIM and DMARC on each, plus a custom tracking domain if tracking is used.</li><li>Warm mailboxes gradually before any campaign.</li><li>Verify every contact to keep bounces low.</li><li>Keep daily volume per mailbox modest and send in the recipient's working hours.</li><li>Write plain, relevant messages: complaints, not keywords, are what hurt deliverability.</li><li>Process opt-outs and bounces on every campaign.</li></ol></section><section><h2>Rules are not only technical</h2><p>Inbox rules sit alongside the law: CAN-SPAM in the US, and PECR, GDPR and national ePrivacy laws in the UK and Europe. See <a href="/guides/gdpr-cold-email/">Is cold email legal under GDPR?</a></p></section><section><h2>Want it run for you?</h2><p>Deliverability is built into our <a href="/cold-email-agency/">cold email service</a>, for the <a href="/b2b-lead-generation-usa/">US</a>, <a href="/b2b-lead-generation-uk/">UK</a> and <a href="/b2b-lead-generation-europe/">Europe</a>.</p></section>
+ <section id="faq"><h2>Frequently asked questions</h2><details><summary>What is the spam rate limit for Gmail?</summary><p>Google asks senders to keep the spam rate reported in Postmaster Tools below 0.3%, and recommends staying under 0.1%.</p></details><details><summary>Do I need DMARC for cold email?</summary><p>Google, Yahoo and Microsoft require DMARC for bulk senders, and it is good practice for every sending domain. A policy of p=none is the minimum.</p></details><details><summary>Should I send cold email from my main domain?</summary><p>No. Use separate domains created and warmed for outreach, so your primary domain's reputation, and your transactional and team email, are never at risk.</p></details><details><summary>How many cold emails can I send per day?</summary><p>There is no single safe number. Keep volume per mailbox modest, spread sending across warmed mailboxes and domains, and watch complaint and bounce rates closely.</p></details></section>
+ <section class="cta">
+  <h2>Your product deserves <span class="serif">an audience.</span></h2>
+  <p>A 30-minute call with a senior GTM manager: which market and channel we would start with, and what your first campaign and first month would look like.</p>
+  <a class="btn" href="/#contact">Book a GTM call &rarr;</a>
+ </section>
+ <section><h2>Related</h2><div class="cards"><a class="card" href="/cold-email-agency/"><b>Cold email agency</b><span>Cold email agency with deliverability built in: separate warmed domains, verified lists, copy you approve, and replies booked into meetings.</span></a><a class="card" href="/guides/gdpr-cold-email/"><b>Is cold email legal under GDPR?</b><span>B2B cold email under GDPR, PECR and national ePrivacy laws: where it needs consent, where an opt-out is enough, and a compliance checklist for the UK and Europe.</span></a><a class="card" href="/b2b-lead-generation-usa/"><b>B2B lead generation agency USA</b><span>US B2B lead generation agency: outcome-first email, LinkedIn, buying signals and AI search, with qualified calls booked in ET, CT, MT and PT.</span></a><a class="card" href="/vs/smartlead/"><b>GTM Managers vs Smartlead</b><span>Smartlead alternative: Smartlead is cold email software you operate. GTM Managers runs email, LinkedIn and AI search for you and books meetings.</span></a></div></section>
+ 
+</main>
+<footer class="foot"><div class="wrap">
+ <div class="foot-top"><a class="brand" href="/"><b>GTM</b> <i>Managers</i><em aria-hidden="true">&#9679;</em></a><p>Go-to-market and lead generation for products and enterprises selling into the US, UK, Europe, Japan and the Middle East.</p></div>
+ <div class="foot-cols"><div><span>Services</span><a href="/go-to-market-agency/">Go-to-market agency</a><a href="/b2b-lead-generation-agency/">B2B lead generation agency</a><a href="/cold-email-agency/">Cold email agency</a><a href="/linkedin-outreach-agency/">LinkedIn outreach agency</a><a href="/ai-search-optimization/">AI search optimization (GEO / AEO)</a><a href="/appointment-setting-agency/">Appointment setting agency</a><a href="/hire-a-gtm-manager/">Hire a GTM manager</a><a href="/enterprise-lead-generation/">Enterprise lead generation</a><a href="/network-led-outreach/">Network-led outreach & warm introductions</a></div><div><span>Regions</span><a href="/b2b-lead-generation-uk/">B2B lead generation agency UK</a><a href="/b2b-lead-generation-usa/">B2B lead generation agency USA</a><a href="/b2b-lead-generation-europe/">B2B lead generation agency Europe</a></div><div><span>Industries</span><a href="/lead-generation-for-saas/">Lead generation for SaaS</a><a href="/lead-generation-for-ai-companies/">Lead generation for AI companies</a><a href="/lead-generation-for-manufacturers/">Lead generation for manufacturers & exporters</a><a href="/lead-generation-for-it-services/">Lead generation for IT & professional services</a></div><div><span>Markets</span><a href="/us-market-entry/">US market entry</a><a href="/uk-market-entry/">UK market entry</a><a href="/japan-market-entry/">Japan market entry</a><a href="/middle-east-market-entry/">Middle East market entry</a><a href="/europe-market-entry/">Europe market entry</a><a href="/germany-market-entry/">Germany & DACH market entry</a><a href="/france-market-entry/">France market entry</a><a href="/netherlands-market-entry/">Netherlands & Benelux market entry</a><a href="/nordics-market-entry/">Nordics market entry</a></div><div><span>Compare</span><a href="/vs/apollo/">GTM Managers vs Apollo.io</a><a href="/vs/smartlead/">GTM Managers vs Smartlead</a><a href="/vs/instantly/">GTM Managers vs Instantly</a><a href="/vs/in-house-sdr-team/">GTM Managers vs in-house SDR team</a><a href="/vs/lemlist/">GTM Managers vs lemlist</a><a href="/vs/clay/">GTM Managers vs Clay</a><a href="/vs/cognism/">GTM Managers vs Cognism</a></div><div><span>Guides</span><a href="/guides/how-to-get-recommended-by-chatgpt/">How to get recommended by ChatGPT</a><a href="/guides/gdpr-cold-email/">Is cold email legal under GDPR?</a><a href="/guides/cold-email-deliverability/">Cold email deliverability: sender rules</a><a href="/guides/what-is-a-gtm-manager/">What is a GTM manager?</a><a href="/guides/go-to-market-strategy/">How to build a go-to-market strategy</a><a href="/guides/what-is-gtm/">What does GTM mean?</a><a href="/guides/cold-email-copywriting/">How to write better cold email copy</a><a href="/guides/how-to-get-more-b2b-leads/">How to get more (and better) B2B leads</a><a href="/guides/buying-signals/">Buying signals for B2B outreach</a><a href="/guides/email-warmup/">Email warm-up: no-spam sending</a><a href="/resources/">All resources</a></div></div>
+ <p class="copy">&copy; 2026 GTM Managers &middot; Product is king. Distribution is god.</p>
+</div></footer>
+</body>
+</html>

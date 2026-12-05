@@ -50,3 +50,5 @@ details p{padding:0 0 16px}
 .foot-cols a{color:#D7DCE3;text-decoration:none}.foot-cols a:hover{color:#fff}
 .copy{margin-top:32px;color:#6B7280}
 @media (max-width:620px){.top nav a:not(.btn){display:none}main{padding-top:24px}.cta{padding:30px 22px}}
+
+blockquote{margin:1em 0;padding:14px 18px;border-left:3px solid var(--acc);background:#fff;border-radius:6px}blockquote p{margin:.4em 0}

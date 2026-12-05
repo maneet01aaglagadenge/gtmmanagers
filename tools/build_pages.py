@@ -13,7 +13,7 @@ Content rules (keep them when editing):
 import json, html, os, datetime
 
 SITE = "https://gtmmanagers.com"
-TODAY = "2026-12-03"
+TODAY = "2026-12-05"
 BRAND = "GTM Managers"
 CONTACT = "/#contact"
 ORG_ID = SITE + "/#org"
@@ -77,13 +77,13 @@ page(
         ("The five parts of the lead engine", ENGINE + "<p>We start with the one or two parts most likely to reach your buyer, prove them, then switch on the next.</p>"),
         ("How an engagement runs", PROCESS),
         ("You keep control", OWNERSHIP),
-        ("Who it is for", "<p>B2B software and AI companies, manufacturers and exporters, professional and IT services firms, and enterprises opening a new region in the <a href=\"/us-market-entry/\">United States</a>, <a href=\"/uk-market-entry/\">United Kingdom</a>, <a href=\"/japan-market-entry/\">Japan</a> or the <a href=\"/middle-east-market-entry/\">Middle East</a>.</p>"),
+        ("Who it is for", "<p>B2B software and AI companies, manufacturers and exporters, professional and IT services firms, and enterprises opening a new region in the <a href=\"/us-market-entry/\">United States</a>, <a href=\"/uk-market-entry/\">United Kingdom</a>, <a href=\"/europe-market-entry/\">Europe</a>, <a href=\"/japan-market-entry/\">Japan</a> or the <a href=\"/middle-east-market-entry/\">Middle East</a>.</p>"),
     ],
     faq=[
         ("What is a go-to-market agency?", "A go-to-market agency plans and runs the work that puts a product in front of qualified buyers: market and buyer definition, outbound channels, messaging, reply handling and meeting booking. GTM Managers runs this end to end and measures success in booked, qualified calls."),
         ("How is a GTM agency different from a lead generation tool?", "A tool such as Apollo, Smartlead or Instantly gives you data or sending software that your team must operate. A GTM agency supplies the people and process: strategy, copy, infrastructure, daily sending, reply handling and booking, with results reported as meetings."),
         ("Do you replace our sales team?", "No. We fill the top of your pipeline with conversations from the right people. Your team, or you, take it from the first call."),
-        ("Which markets do you cover?", "The United States, United Kingdom, Japan and the Middle East, including the UAE (Dubai) and Saudi Arabia (Riyadh). Each market gets its own channel mix, cadence and tone."),
+        ("Which markets do you cover?", "The United States, the United Kingdom, Europe (including Germany, Austria and Switzerland, France, the Netherlands and Belgium, and the Nordics), Japan and the Middle East, including the UAE (Dubai) and Saudi Arabia (Riyadh). Each market gets its own channel mix, cadence, language and tone."),
     ],
     service="Go-to-market agency services",
 )
@@ -134,7 +134,7 @@ page(
             "<b>Sensible volumes per mailbox</b> and sending in the recipient's time zone.",
             "<b>Bounces and opt-outs closed</b> on every campaign.",
         ])),
-        ("Copy written for the market", "<p>A message that books meetings in Austin can stall in Osaka. US buyers respond to a concrete outcome in the first line; UK buyers to plain claims and relevant references; Japanese buyers to introductions and Japanese-language materials; Middle East buyers to senior-to-senior relationships. See our pages on <a href=\"/us-market-entry/\">US</a>, <a href=\"/uk-market-entry/\">UK</a>, <a href=\"/japan-market-entry/\">Japan</a> and <a href=\"/middle-east-market-entry/\">Middle East</a> go-to-market.</p>"),
+        ("Copy written for the market", "<p>A message that books meetings in Austin can stall in Osaka. US buyers respond to a concrete outcome in the first line; UK buyers to plain claims and relevant references; German buyers to detail and local-language materials; Japanese buyers to introductions and Japanese-language materials; Middle East buyers to senior-to-senior relationships. In much of Europe, national law also decides whether B2B email needs prior consent; see our <a href=\"/guides/gdpr-cold-email/\">GDPR cold email guide</a>. See our pages on <a href=\"/us-market-entry/\">US</a>, <a href=\"/uk-market-entry/\">UK</a>, <a href=\"/europe-market-entry/\">Europe</a>, <a href=\"/japan-market-entry/\">Japan</a> and <a href=\"/middle-east-market-entry/\">Middle East</a> go-to-market.</p>"),
         ("Cold email agency vs. cold email software", "<p>Platforms such as <a href=\"/vs/smartlead/\">Smartlead</a> and <a href=\"/vs/instantly/\">Instantly</a> are good sending software. They do not choose your market, write your copy, answer your replies or book your meetings. A cold email agency does. Many agencies, including ours, use sending platforms like these under the hood; the difference is who is accountable for the result.</p>"),
         ("How it runs", PROCESS),
     ],
@@ -208,16 +208,17 @@ page(
 )
 
 # ---------- Markets ----------
-def market(slug, nav, title, desc, keywords, h1, answer, tz, approach, channels, notes, faq):
+def market(slug, nav, title, desc, keywords, h1, answer, tz, approach, channels, notes, faq, related=None, extra=None):
     page(slug=slug, group="Markets", nav=nav, title=title, desc=desc, keywords=keywords,
          eyebrow="Market entry", h1=h1, answer=answer,
          sections=[
              ("How buyers in this market decide", f"<p>{approach}</p>"),
              ("Channel mix we use", ul(channels)),
              ("What we adapt", ul(notes)),
+         ] + (extra or []) + [
              ("How it runs", PROCESS),
              ("You keep control", OWNERSHIP),
-         ], faq=faq, service=nav + " lead generation", area=tz)
+         ], faq=faq, service=nav + " lead generation", area=tz, related=related)
 
 market("us-market-entry", "US market entry",
        "US Market Entry for B2B Companies | GTM Managers",
@@ -298,7 +299,7 @@ COMMON_ROWS = lambda name: [
     ["Deliverability set-up", "Separate warmed domains set up for you", None],
     ["Reply handling and booking", "Included", "Your team"],
     ["Channels", "Email, LinkedIn, buying signals, AI search, CRM", None],
-    ["Markets", "US, UK, Japan, Middle East playbooks", "Market-agnostic software"],
+    ["Markets", "US, UK, Europe, Japan and Middle East playbooks", "Market-agnostic software"],
     ["You pay for", "Qualified conversations and a running engine", "Software seats, credits or mailboxes"],
 ]
 
@@ -368,7 +369,7 @@ page(
             ["Who manages it", "A named senior GTM manager", "Your sales leader"],
             ["Tools and data", "Chosen and run for you, in your name", "You buy and administer"],
             ["Deliverability", "Separate warmed domains included", "You build it"],
-            ["Market expertise", "US, UK, Japan, Middle East playbooks", "Depends on hires"],
+            ["Market expertise", "US, UK, Europe, Japan and Middle East playbooks", "Depends on hires"],
             ["Flexibility", "Add or change markets and channels", "Fixed headcount"],
             ["Measured on", "Qualified booked calls", "Activity and quota"]])),
         ("When to hire in-house", ul(["You have proven the market and the message.", "You have a sales leader with time to manage SDRs.", "You need outbound tightly blended with account management."])),
@@ -432,7 +433,7 @@ page(
     faq=[
         ("What is B2B appointment setting?", "B2B appointment setting is the work of contacting potential buyers, qualifying their interest and booking sales meetings for a company's sales team. GTM Managers does this through outbound email, LinkedIn and buying signals."),
         ("How do you qualify a meeting?", "Before launch we agree the role, company profile and market that count, and the prospect must reply with interest and agree to talk. Opens and clicks never count."),
-        ("Which time zones do you book in?", "The buyer's: US (ET, CT, MT, PT), UK (GMT/BST), Japan (JST) and the Middle East (GST/AST)."),
+        ("Which time zones do you book in?", "The buyer's: US (ET, CT, MT, PT), UK and Ireland (GMT/BST), continental Europe (CET/CEST and EET), Japan (JST) and the Middle East (GST/AST)."),
     ],
     service="B2B appointment setting",
 )
@@ -521,6 +522,684 @@ versus("clay", "Clay", "GTM Managers vs Clay",
        [("Is GTM Managers an alternative to Clay?", "For companies that want outcomes, yes. Clay is a data and workflow tool; GTM Managers is a team that builds the list, runs the outreach and books qualified calls."),
         ("Is GTM Managers a Clay agency?", "We use whatever data and enrichment stack fits the campaign. The deliverable is qualified meetings, not a Clay table.")])
 
+# ---------- Europe markets (added 2026-12-05) ----------
+LEGAL_NOTE = "This page summarises how we approach outreach rules and is not legal advice. Rules change and differ by country; check current guidance from the national regulator or take legal advice for your situation."
+
+EU_RULES_TABLE = table(
+    ["Country", "B2B cold email to a named business contact", "What we lead with"],
+    [["United Kingdom", "Allowed to corporate subscribers on an opt-out basis (PECR); sole traders and some partnerships need consent", "Email + LinkedIn"],
+     ["France", "Allowed without prior consent when the message is relevant to the recipient's job, with clear identification and an opt-out (CNIL guidance)", "Email in French + LinkedIn"],
+     ["Germany", "Advertising email needs prior express consent, including to businesses (UWG)", "LinkedIn, partners, events, AI search"],
+     ["Austria", "Prior consent generally required for advertising email, including to businesses", "LinkedIn, partners, events"],
+     ["Netherlands", "The opt-in rule for commercial email also covers businesses, with limited exceptions", "LinkedIn, introductions, events"],
+     ["Denmark", "Prior consent generally required for marketing email, including to businesses", "LinkedIn, partners, events"],
+     ["United States (for comparison)", "Allowed without consent under CAN-SPAM, with honest headers, a postal address and a working opt-out", "Email + LinkedIn"]])
+
+EU_COMPLIANCE = ul([
+    "<b>A documented lawful basis</b>: for B2B prospecting this is usually legitimate interest under GDPR Article 6(1)(f), backed by a written legitimate-interest assessment.",
+    "<b>Country check before launch</b>: national ePrivacy rules decide whether email needs prior consent. Where it does, we lead with LinkedIn, introductions, partners and events instead.",
+    "<b>Relevant, role-based targeting</b> and only the data needed to contact someone about their job.",
+    "<b>Clear identification and privacy information</b> in the first message, as GDPR Article 14 requires when data was not collected from the person.",
+    "<b>Every objection honoured</b>: one reply removes a contact from all campaigns, permanently.",
+])
+
+market("europe-market-entry", "Europe market entry",
+       "Europe Market Entry for B2B Companies | GTM Managers",
+       "Enter the European market country by country: LinkedIn, GDPR-aware email, local-language materials and partners, with calls booked in CET and EET.",
+       "Europe market entry, B2B lead generation Europe, enter European market, EU go-to-market, European expansion for SaaS, GDPR compliant lead generation, EMEA go-to-market",
+       'Europe is many markets. <span class="serif">We plan for each.</span>',
+       "GTM Managers helps B2B companies enter Europe one country at a time. We choose the first countries with you, prepare English or local-language materials, run LinkedIn outreach, GDPR-aware email where national rules allow it, partner introductions and events, and book qualified calls in CET/CEST and EET. You approve every message and own every lead.",
+       ["Europe", "European Union", "Germany", "Austria", "Switzerland", "France", "Netherlands", "Belgium", "Ireland", "Sweden", "Denmark", "Norway", "Finland", "Spain"],
+       "Europe is not one market. The EU alone has 27 member states and 24 official languages, and the UK, Switzerland and Norway sit alongside it. Dutch and Nordic buyers are direct and comfortable in English; German buyers expect detail, references and German-language materials; French buyers prefer French. The rules for B2B email also change at every border, so the channel mix has to change with them.",
+       ["LinkedIn outreach to decision-makers in each country", "Outbound email where national rules permit B2B email on an opt-out basis (for example the UK and France)", "Partner, reseller and distributor introductions", "Trade fairs and events, with meetings booked around them", "AI search: country and comparison pages European buyers and assistants find"],
+       ["Country order: we start where your product fits and the rules suit outbound, then expand", "English, or local-language materials where buyers expect them (German, French)", "Formality and tone per country", "Calls booked in GMT, CET/CEST or EET"],
+       [("How should a B2B company enter the European market?", "Pick one or two first countries rather than 'Europe', based on where your product fits, the language and the outreach rules. Prove demand there with LinkedIn, compliant email and partner introductions, then expand. GTM Managers plans the order and books the first qualified calls."),
+        ("Is cold email legal in Europe?", "It depends on the country. GDPR allows B2B prospecting on a legitimate-interest basis, but national ePrivacy laws decide whether email needs prior consent: the UK and France allow relevant B2B email with an opt-out, while Germany, Austria, the Netherlands and Denmark generally require consent. See our <a href=\"/guides/gdpr-cold-email/\">GDPR cold email guide</a>."),
+        ("Which European countries do you cover?", "The UK and Ireland, Germany, Austria and Switzerland, France, the Netherlands and Belgium, the Nordics, and other EU markets on request. Each gets its own channel mix and tone."),
+        ("Do we need a European entity before we start?", "Not to start conversations. Many companies validate demand with outreach first and set up locally once deals are in motion.")],
+       related=["germany-market-entry", "france-market-entry", "netherlands-market-entry", "nordics-market-entry"],
+       extra=[("Outreach rules at a glance", EU_RULES_TABLE + "<p class=\"note\">" + LEGAL_NOTE + "</p>"),
+              ("How we stay GDPR-compliant", EU_COMPLIANCE)])
+
+market("germany-market-entry", "Germany & DACH market entry",
+       "Germany Market Entry (DACH) for B2B Companies | GTM Managers",
+       "Enter Germany, Austria and Switzerland with German-language materials, LinkedIn outreach, partners and trade fairs, run within strict German email rules.",
+       "Germany market entry, DACH market entry, B2B lead generation Germany, enter German market, German go-to-market, B2B Leadgenerierung, Austria market entry, Switzerland market entry",
+       'In Germany, detail wins <span class="serif">the meeting.</span>',
+       "GTM Managers helps B2B companies enter Germany, Austria and Switzerland (DACH). Because German law requires prior consent for advertising email, even to businesses, we lead with LinkedIn outreach, German-language materials, partner and reseller introductions, trade fairs and AI-search pages, and book qualified calls in CET. You approve every message and own every lead.",
+       ["Germany", "Austria", "Switzerland"],
+       "German-speaking buyers are thorough. They expect detail, formal address (Sie), German-language materials, certifications, references and a clear answer on data protection before they commit. Decisions often involve several people and take longer, but relationships, once built, last.",
+       ["LinkedIn outreach in German or English, depending on the buyer", "Partner, reseller and system-integrator introductions", "Trade fairs and industry events, with meetings booked around them", "Email for consent-based and reply-led follow-up, not cold advertising", "AI search: German-market answer and comparison pages"],
+       ["German-language materials and formal tone", "Data-protection answers ready before the first call", "References and certifications up front", "Meetings booked in CET/CEST"],
+       [("Is cold email allowed in Germany?", "For advertising, generally no. Germany's Act Against Unfair Competition (UWG) treats advertising email sent without prior express consent as an unreasonable nuisance, and courts apply this to business recipients too. We therefore lead with LinkedIn, introductions, partners, events and inbound pages. Take legal advice for your own campaigns."),
+        ("How do foreign companies win B2B customers in Germany?", "With German-language materials, credible references, patience for a multi-person decision, and channels that fit German rules: LinkedIn, partners, trade fairs and introductions. GTM Managers runs this and books the first meetings."),
+        ("Do you cover Austria and Switzerland?", "Yes. We treat DACH as related but separate markets, each with its own rules and buyers.")],
+       related=["europe-market-entry", "france-market-entry", "netherlands-market-entry", "nordics-market-entry"],
+       extra=[("Working within German rules", "<p>We do not send cold advertising email into Germany. Outreach starts on LinkedIn, through partners or at events; email follows once a contact has replied or agreed to hear more. Every message identifies the sender clearly and every objection is honoured. See the <a href=\"/guides/gdpr-cold-email/\">GDPR cold email guide</a> for how rules differ across Europe.</p><p class=\"note\">" + LEGAL_NOTE + "</p>")])
+
+market("france-market-entry", "France market entry",
+       "France Market Entry for B2B Companies | GTM Managers",
+       "Enter the French market with French-language outreach, relevant B2B email within CNIL guidance, LinkedIn and partner introductions, with calls booked in CET.",
+       "France market entry, B2B lead generation France, enter French market, French go-to-market, prospection B2B, Paris B2B sales, generation de leads B2B",
+       'In France, speak French and <span class="serif">make the case.</span>',
+       "GTM Managers helps B2B companies enter France. We prepare French-language materials, send B2B email relevant to each recipient's job within CNIL guidance, run LinkedIn outreach and partner introductions, and book qualified calls in CET with buyers in Paris and across France. You approve every message and own every lead.",
+       ["France"],
+       "French buyers expect to be addressed in French, formally (vous), with a well-structured argument. Credentials, references and a sense of the relationship matter, and decisions usually involve senior sign-off.",
+       ["French-language B2B email relevant to the recipient's role", "LinkedIn outreach", "Partner and reseller introductions", "Events and trade fairs in Paris and the regions"],
+       ["French-language materials and formal tone", "Clear sender identification and opt-out in every email, as CNIL expects", "References relevant to French buyers", "Meetings booked in CET/CEST"],
+       [("Is B2B cold email legal in France?", "Yes, within limits. CNIL guidance allows B2B prospecting email without prior consent when the message relates to the recipient's professional role, the sender is clearly identified and the recipient can opt out easily. GDPR obligations such as informing people and honouring objections still apply."),
+        ("Do we need French-language materials?", "For most French buyers, yes. English may work with international teams, but French materials earn more replies and more trust."),
+        ("Do you cover only Paris?", "No. We target buyers across France, with calls booked in French time.")],
+       related=["europe-market-entry", "germany-market-entry", "netherlands-market-entry", "uk-market-entry"])
+
+market("netherlands-market-entry", "Netherlands & Benelux market entry",
+       "Netherlands & Benelux Market Entry for B2B | GTM Managers",
+       "Enter the Netherlands, Belgium and Luxembourg with direct English-language LinkedIn outreach, introductions and events, within Dutch and Belgian email rules.",
+       "Netherlands market entry, Benelux market entry, B2B lead generation Netherlands, enter Dutch market, Amsterdam B2B sales, Belgium market entry, Dutch go-to-market",
+       'Dutch buyers are direct. <span class="serif">So are we.</span>',
+       "GTM Managers helps B2B companies enter the Netherlands, Belgium and Luxembourg. We run direct, English-language LinkedIn outreach, introductions and event-led meetings, use email within Dutch and Belgian rules, and book qualified calls in CET. Benelux is often the first stop in continental Europe because English is widely used in business. You approve every message and own every lead.",
+       ["Netherlands", "Belgium", "Luxembourg"],
+       "Dutch buyers are direct, quick to say no and quick to say yes when the value is clear. English is widely spoken in business, so many companies test continental Europe here first. Decisions are often made by consensus, so we reach more than one person in an account. Belgium adds Dutch- and French-speaking regions with their own tone.",
+       ["LinkedIn outreach in English (Dutch or French where useful)", "Introductions through partners and networks", "Events and meetups in Amsterdam, Rotterdam, Brussels and Antwerp", "Email follow-up within Dutch and Belgian rules"],
+       ["Direct, no-hype copy", "Multi-threading into consensus-led buying groups", "Dutch- or French-language materials for Belgium where needed", "Meetings booked in CET/CEST"],
+       [("Is cold email allowed in the Netherlands?", "Dutch law applies its opt-in rule for commercial email to businesses as well as consumers, with limited exceptions. We therefore start on LinkedIn, through introductions and at events, and use email once a contact has engaged. Take legal advice for your own campaigns."),
+        ("Can we sell in English in the Netherlands?", "Usually, yes. English is widely used in Dutch business, which is one reason Benelux is a common first market in continental Europe."),
+        ("Do you cover Belgium too?", "Yes, including Flanders, Brussels and Wallonia, with tone and language adapted to each.")],
+       related=["europe-market-entry", "germany-market-entry", "france-market-entry", "nordics-market-entry"])
+
+market("nordics-market-entry", "Nordics market entry",
+       "Nordics Market Entry: Sweden, Denmark, Norway, Finland",
+       "Enter Sweden, Denmark, Norway and Finland with plain, English-language outreach, LinkedIn and partners, run within each country's email rules.",
+       "Nordics market entry, Scandinavia market entry, B2B lead generation Sweden, B2B lead generation Denmark, Norway market entry, Finland market entry, Nordic go-to-market, Stockholm B2B sales",
+       'In the Nordics, plain beats <span class="serif">polished.</span>',
+       "GTM Managers helps B2B companies enter Sweden, Denmark, Norway and Finland. We write plain, honest outreach in English, run LinkedIn and partner introductions, use email only where each country's rules allow it, and book qualified calls in CET and EET. You approve every message and own every lead.",
+       ["Sweden", "Denmark", "Norway", "Finland"],
+       "Nordic buyers work in flat organisations, decide by consensus and have little patience for hype. English is widely used in business. Plain claims, transparency on price and data, and respect for people's time earn replies; aggressive follow-up loses them.",
+       ["LinkedIn outreach in English", "Partner and reseller introductions", "Email where national rules permit B2B email with an opt-out", "Events in Stockholm, Copenhagen, Oslo and Helsinki"],
+       ["Plain, low-hype copy and light follow-up", "Country-by-country email rules (Denmark is among the strictest)", "Multi-threading into consensus decisions", "Meetings booked in CET/CEST and EET"],
+       [("How do you enter the Nordic B2B market?", "Start with one country, usually Sweden or Denmark, with plain English-language outreach on LinkedIn and through partners, then expand. GTM Managers plans the order and books the first calls."),
+        ("Is cold email allowed in the Nordics?", "It varies by country. Denmark generally requires prior consent for marketing email, including to businesses, while other Nordic countries are more permissive for relevant B2B email with an opt-out. We check each country before launch and lead with LinkedIn where email is restricted."),
+        ("Do we need Swedish, Danish, Norwegian or Finnish materials?", "Often not to start, because English is widely used in business. Local-language materials help with some sectors and the public sector.")],
+       related=["europe-market-entry", "germany-market-entry", "netherlands-market-entry", "uk-market-entry"])
+
+# ---------- Lead generation by region ----------
+def region(slug, nav, title, desc, keywords, h1, answer, areas, sections, faq, related):
+    page(slug=slug, group="Regions", nav=nav, title=title, desc=desc, keywords=keywords,
+         eyebrow="B2B lead generation", h1=h1, answer=answer, sections=sections, faq=faq,
+         service=nav, area=areas, related=related)
+
+region("b2b-lead-generation-uk", "B2B lead generation agency UK",
+       "B2B Lead Generation Agency UK | Outbound & Appointment Setting",
+       "UK B2B lead generation agency: outbound email, LinkedIn and AI search within PECR and UK GDPR, booking qualified calls in the UK, Europe and the US.",
+       "B2B lead generation agency UK, lead generation agency London, UK appointment setting, outbound agency UK, cold email agency UK, LinkedIn lead generation UK, outsourced SDR UK",
+       'UK B2B lead generation, measured in <span class="serif">booked calls.</span>',
+       "GTM Managers is a B2B lead generation agency for companies selling to UK buyers, and for UK companies expanding into Europe and the US. A senior GTM manager runs outbound email, LinkedIn, buying signals and AI search within PECR and UK GDPR, handles replies and books qualified meetings into your calendar. You approve every message and own every lead.",
+       ["United Kingdom", "Ireland", "Europe", "United States"],
+       [("What we run for UK companies", ENGINE),
+        ("Built for UK rules", ul([
+            "<b>PECR</b>: email to corporate subscribers (limited companies, LLPs, public bodies) on an opt-out basis; no cold email to sole traders or partnerships that are individual subscribers without consent.",
+            "<b>UK GDPR</b>: a documented legitimate-interest assessment, role-relevant targeting, privacy information and every objection honoured.",
+            "<b>Separate sending domains</b>, so your main domain is never exposed.",
+        ]) + "<p class=\"note\">" + LEGAL_NOTE + "</p>"),
+        ("UK first, then Europe and the US", "<p>Most UK clients start with UK buyers, then add the markets they are expanding into: <a href=\"/us-market-entry/\">the US</a>, where buyers want speed and proof; <a href=\"/europe-market-entry/\">Europe</a>, where rules and language change at each border; or <a href=\"/middle-east-market-entry/\">the Middle East</a>. One GTM manager runs every market, so learning carries across.</p>"),
+        ("How it runs", PROCESS),
+        ("You keep control", OWNERSHIP)],
+       [("How do UK companies generate B2B leads?", "Most combine targeted outbound email to corporate contacts, LinkedIn outreach, buying-signal timing and content buyers find while researching, including AI assistants. GTM Managers runs these as one system and books qualified meetings."),
+        ("Is B2B cold email legal in the UK?", "Yes, to corporate subscribers such as limited companies and LLPs, provided you identify yourself, give a simple way to opt out and comply with UK GDPR. Sole traders and some partnerships count as individual subscribers and need prior consent under PECR."),
+        ("Do you work with UK companies selling to the US or Europe?", "Yes. Many UK companies need to open the US or continental Europe; we adapt messaging, language, rules and time zones for each."),
+        ("Are you an outsourced SDR provider?", "In effect, yes: we replace hiring and managing SDRs for top-of-funnel outreach and hand qualified conversations to your team. See <a href=\"/vs/in-house-sdr-team/\">outsourced vs in-house SDR</a>.")],
+       ["uk-market-entry", "b2b-lead-generation-europe", "b2b-lead-generation-usa", "guides/gdpr-cold-email"])
+
+region("b2b-lead-generation-usa", "B2B lead generation agency USA",
+       "B2B Lead Generation Agency USA | Outbound & Appointment Setting",
+       "US B2B lead generation agency: outcome-first email, LinkedIn, buying signals and AI search, with qualified calls booked in ET, CT, MT and PT.",
+       "B2B lead generation agency USA, lead generation agency United States, US appointment setting, outbound agency USA, cold email agency USA, outsourced SDR USA, New York lead generation",
+       'US pipeline, built on speed <span class="serif">and proof.</span>',
+       "GTM Managers is a B2B lead generation agency for companies selling to US buyers, whether you are US-based or entering from abroad. A senior GTM manager runs short, outcome-first email sequences, LinkedIn outreach, buying-signal timing and AI-search pages, handles replies and books qualified calls in ET, CT, MT and PT. You approve every message and own every lead.",
+       ["United States", "United Kingdom", "Europe"],
+       [("What we run for US pipeline", ENGINE),
+        ("What works with US buyers", ul([
+            "A concrete outcome in the first line and a short sequence.",
+            "Proof up front: numbers you can stand behind, a relevant customer type, a clear next step.",
+            "Buying signals such as funding, hiring and new leaders, because US companies change fast.",
+            "Comparison and alternatives pages, because US buyers shortlist with Google and AI assistants before they reply.",
+        ])),
+        ("Built for US rules and inboxes", ul([
+            "<b>CAN-SPAM</b>: honest headers and subject lines, your postal address, and opt-outs honoured promptly.",
+            "<b>Google, Yahoo and Microsoft sender requirements</b>: SPF, DKIM and DMARC on separate sending domains, low complaint rates. See our <a href=\"/guides/cold-email-deliverability/\">deliverability guide</a>.",
+            "<b>Sending in each recipient's time zone</b>, coast to coast.",
+        ])),
+        ("US first, then the UK and Europe", "<p>US companies expanding abroad usually go to the <a href=\"/uk-market-entry/\">UK</a> next, then <a href=\"/europe-market-entry/\">continental Europe</a>. We adapt tone, language and the much stricter European email rules so the same engine works there.</p>"),
+        ("How it runs", PROCESS)],
+       [("How do B2B companies generate leads in the US?", "Through targeted outbound email and LinkedIn to a well-defined buyer, timed by buying signals, plus comparison and answer pages buyers and AI assistants find. GTM Managers runs these together and books qualified calls."),
+        ("Is cold email legal in the US?", "Yes. CAN-SPAM does not require prior consent for B2B email, but it requires accurate headers and subject lines, a valid postal address and a working opt-out that is honoured within 10 business days."),
+        ("Can a non-US company use you to sell into the US?", "Yes. Companies from the UK, Europe, Japan, the Middle East and elsewhere use us to open the US. See <a href=\"/us-market-entry/\">US market entry</a>."),
+        ("Which US time zones do you book in?", "All of them: ET, CT, MT and PT, in the buyer's working hours.")],
+       ["us-market-entry", "b2b-lead-generation-uk", "b2b-lead-generation-europe", "guides/cold-email-deliverability"])
+
+region("b2b-lead-generation-europe", "B2B lead generation agency Europe",
+       "B2B Lead Generation Agency Europe | GDPR-Compliant Outbound",
+       "GDPR-compliant B2B lead generation across Europe: LinkedIn, country-checked email, local-language materials and partners, with qualified calls booked for you.",
+       "B2B lead generation agency Europe, GDPR compliant lead generation, European lead generation agency, EMEA appointment setting, B2B lead generation Germany, B2B lead generation France, outbound agency Europe",
+       'Pan-European pipeline, <span class="serif">country by country.</span>',
+       "GTM Managers runs GDPR-compliant B2B lead generation across Europe. A senior GTM manager checks each country's outreach rules, leads with LinkedIn where email needs consent, sends relevant B2B email where it is allowed, prepares local-language materials where buyers expect them, handles replies and books qualified calls in GMT, CET and EET. You approve every message and own every lead.",
+       ["Europe", "European Union", "United Kingdom", "Ireland", "Germany", "Austria", "Switzerland", "France", "Netherlands", "Belgium", "Sweden", "Denmark", "Norway", "Finland", "Spain"],
+       [("Why Europe needs a different engine", "<p>A US-style volume email program breaks in Europe. GDPR applies everywhere, but national ePrivacy laws decide whether B2B email needs prior consent, and buyers expect their own language and tone. We plan the channel mix per country.</p>" + EU_RULES_TABLE + "<p class=\"note\">" + LEGAL_NOTE + "</p>"),
+        ("How we stay GDPR-compliant", EU_COMPLIANCE),
+        ("Country playbooks", ul([
+            "<a href=\"/uk-market-entry/\">United Kingdom</a>: credibility first, email and LinkedIn.",
+            "<a href=\"/germany-market-entry/\">Germany, Austria, Switzerland</a>: German-language materials, LinkedIn, partners and trade fairs.",
+            "<a href=\"/france-market-entry/\">France</a>: French-language email and LinkedIn within CNIL guidance.",
+            "<a href=\"/netherlands-market-entry/\">Netherlands and Benelux</a>: direct English-language outreach and introductions.",
+            "<a href=\"/nordics-market-entry/\">Nordics</a>: plain, low-hype outreach in English.",
+        ])),
+        ("What we run", ENGINE),
+        ("How it runs", PROCESS)],
+       [("Is B2B lead generation GDPR-compliant?", "It can be. Prospecting business contacts is usually done on the legitimate-interest basis under GDPR Article 6(1)(f), with a documented assessment, role-relevant targeting, privacy information and objections honoured. Whether email needs prior consent is a separate question decided by each country's ePrivacy law."),
+        ("Which European countries allow B2B cold email?", "The UK (to corporate subscribers) and France (when relevant to the recipient's job) allow it on an opt-out basis. Germany, Austria, the Netherlands and Denmark generally require prior consent, so we lead with LinkedIn, partners and events there. See the <a href=\"/guides/gdpr-cold-email/\">full guide</a>."),
+        ("Do you write in German, French and other languages?", "We prepare local-language materials where buyers expect them, especially German and French, and use English where it is the norm in business, such as the Netherlands and the Nordics."),
+        ("Can you run Europe alongside the US?", "Yes. One GTM manager runs every market, with separate playbooks for the US and each European country.")],
+       ["europe-market-entry", "guides/gdpr-cold-email", "b2b-lead-generation-uk", "germany-market-entry"])
+
+# ---------- Comparison: Cognism ----------
+versus("cognism", "Cognism", "GTM Managers vs Cognism",
+       "Cognism Alternative: GTM Managers vs Cognism | Done-for-You",
+       "Cognism alternative: Cognism is B2B contact data your team prospects with. GTM Managers runs GDPR-aware outbound in the UK, Europe and US and books qualified calls.",
+       "Cognism alternative, Cognism vs agency, Cognism competitor, GDPR compliant B2B data alternative, done-for-you outbound Europe, Cognism UK",
+       "Cognism is a B2B sales intelligence platform that supplies company and contact data, including phone-verified mobile numbers, with a strong focus on Europe and GDPR. Your team uses it to prospect. GTM Managers is a done-for-you service that turns data like this into booked meetings: market choice, copy, email, LinkedIn, reply handling and qualified calls. Choose Cognism for data; choose GTM Managers for the meetings.",
+       "Cognism is a B2B sales intelligence and contact data platform headquartered in London. It provides company and contact data, including phone-verified mobile numbers it markets as Diamond Data, intent signals and integrations with CRMs and sales tools, and emphasises GDPR compliance and European coverage. It is data your sales team uses; it does not run outreach for you.",
+       rows_for("Cognism", {"What it is": "B2B contact data and sales intelligence platform",
+                            "Deliverability set-up": "Not a sending tool; pairs with your sending software",
+                            "Channels": "Data, phone numbers and intent signals; outreach run by your team"}),
+       ["You have SDRs who need accurate European contact and mobile data.", "Phone prospecting is central to your motion.", "Your sequencing, copy and reply handling already work."],
+       ["You want booked meetings, not another data subscription.", "You have no SDR team, or it is at capacity.", "You need country-by-country rules and messaging for the UK, Europe and the US.", "You want email, LinkedIn, buying signals and AI search run as one system."],
+       [("Is GTM Managers an alternative to Cognism?", "For companies that want outcomes rather than data, yes. Cognism supplies contact data your team uses; GTM Managers runs the outreach and books qualified calls."),
+        ("Can GTM Managers use Cognism data?", "Yes. If you already license Cognism, we can work from it. Accounts and data stay in your company's name."),
+        ("Which is better for GDPR-compliant prospecting in Europe?", "They solve different parts of it. Cognism focuses on compliant data; GTM Managers handles the outreach itself, checking each country's email rules and leading with LinkedIn where consent is required.")])
+
+# ---------- Guides ----------
+page(
+    slug="guides/gdpr-cold-email", group="Guides", nav="Is cold email legal under GDPR?",
+    title="Is Cold Email Legal Under GDPR? B2B Rules in the EU & UK",
+    desc="B2B cold email under GDPR, PECR and national ePrivacy laws: where it needs consent, where an opt-out is enough, and a compliance checklist for the UK and Europe.",
+    keywords="is cold email legal GDPR, GDPR cold email, B2B cold email Europe, cold email legal UK, PECR B2B email, legitimate interest cold email, cold email Germany UWG, CNIL B2B prospecting",
+    eyebrow="Guide",
+    h1='Is cold email legal under <span class="serif">GDPR?</span>',
+    answer="B2B cold email can be lawful under GDPR, usually on the legitimate-interest basis, but GDPR is only half the answer. National ePrivacy laws decide whether email needs prior consent. The UK and France allow relevant B2B email with an opt-out; Germany, Austria, the Netherlands and Denmark generally require consent, even for businesses. Check the country before you send.",
+    sections=[
+        ("Two sets of rules, not one", "<p><b>GDPR</b> (and UK GDPR) governs processing personal data, including a named business contact's email address. <b>ePrivacy rules</b>, implemented separately in each country (PECR in the UK, the UWG in Germany, the Telecommunications Act in the Netherlands, and so on), govern sending electronic marketing. A campaign must satisfy both.</p>"),
+        ("What GDPR requires for B2B prospecting", ul([
+            "<b>A lawful basis.</b> Usually legitimate interest under Article 6(1)(f); Recital 47 says direct marketing may be a legitimate interest. Record a legitimate-interest assessment.",
+            "<b>Relevance and minimisation.</b> Contact people about their job, using only the data you need.",
+            "<b>Transparency.</b> When data was not collected from the person, Article 14 requires privacy information, at the latest in the first communication.",
+            "<b>The right to object.</b> Under Article 21(3), an objection to direct marketing is absolute: stop, and suppress the contact.",
+        ])),
+        ("Country by country", EU_RULES_TABLE + "<p>Rules for other countries, including Ireland, Belgium, Spain, Italy, Sweden, Norway and Finland, differ again; check each before launch.</p>"),
+        ("A practical checklist", ol([
+            "Decide the countries first, and check each one's email rule.",
+            "Where email needs consent, lead with LinkedIn, introductions, partners and events.",
+            "Write a legitimate-interest assessment and keep it on file.",
+            "Target by role, so every message is relevant to the recipient's job.",
+            "Identify yourself clearly, link to your privacy notice and include a one-step opt-out.",
+            "Suppress every objection across all campaigns, permanently.",
+            "Send from separate, authenticated domains (see our <a href=\"/guides/cold-email-deliverability/\">deliverability guide</a>).",
+        ])),
+        ("Want it run for you?", "<p>GTM Managers runs <a href=\"/b2b-lead-generation-europe/\">GDPR-compliant lead generation across Europe</a> and the <a href=\"/b2b-lead-generation-uk/\">UK</a>, choosing the channel per country.</p>"),
+    ],
+    faq=[
+        ("Is B2B cold email legal under GDPR?", "GDPR allows it when you have a lawful basis, usually legitimate interest, contact people about their role, provide privacy information and honour objections. Separately, national ePrivacy laws decide whether email needs prior consent."),
+        ("Do I need consent to cold email businesses in the UK?", "Not for corporate subscribers such as limited companies and LLPs, under PECR, provided you identify yourself and offer an opt-out. Sole traders and some partnerships need prior consent."),
+        ("Is cold email allowed in Germany?", "For advertising, generally no. The UWG requires prior express consent for advertising email, and it applies to businesses too. Use LinkedIn, introductions, partners and events instead."),
+        ("Is B2B cold email allowed in France?", "Yes, when the message is relevant to the recipient's profession, the sender is identified and opting out is easy, according to CNIL guidance."),
+        ("Is LinkedIn outreach covered by GDPR?", "GDPR still applies to the personal data you process, but LinkedIn messages are not regulated as email marketing in the same way, which is why LinkedIn is the usual first channel in countries that require consent for email."),
+    ],
+    service="GDPR-compliant B2B outreach", area=["Europe", "European Union", "United Kingdom", "Germany", "France", "Netherlands", "Austria", "Denmark"],
+    related=["b2b-lead-generation-europe", "europe-market-entry", "germany-market-entry", "b2b-lead-generation-uk"],
+    note=LEGAL_NOTE,
+)
+
+page(
+    slug="guides/cold-email-deliverability", group="Guides", nav="Cold email deliverability: sender rules",
+    title="Cold Email Deliverability 2026: Google, Yahoo & Microsoft Rules",
+    desc="What Gmail, Yahoo and Outlook require from senders: SPF, DKIM, DMARC, one-click unsubscribe and spam-rate limits, plus how to set up cold email domains safely.",
+    keywords="cold email deliverability, Gmail sender requirements, Yahoo sender requirements, Microsoft Outlook sender requirements, SPF DKIM DMARC cold email, cold email domain setup, email warmup, spam rate 0.3%",
+    eyebrow="Guide",
+    h1='Cold email deliverability: the rules <span class="serif">inboxes enforce.</span>',
+    answer="To reach the inbox in 2026, authenticate every sending domain with SPF, DKIM and DMARC, keep spam complaints below Google's 0.3% limit, honour unsubscribes quickly, and send modest volumes from separate, warmed domains. Google and Yahoo have enforced these rules for bulk senders since 2024, and Microsoft Outlook since 2025.",
+    sections=[
+        ("What the big inbox providers require", table(["Provider", "Applies from", "Key requirements"], [
+            ["Google (Gmail)", "February 2024", "All senders: SPF or DKIM, valid reverse DNS, TLS, spam rate under 0.3%. Bulk senders (5,000+ messages a day to Gmail): SPF and DKIM, DMARC, aligned From domain, one-click unsubscribe for marketing mail."],
+            ["Yahoo", "February 2024", "Similar to Google: authentication, DMARC for bulk senders, low complaint rates and easy unsubscribe."],
+            ["Microsoft (Outlook.com, Hotmail, Live)", "May 2025", "High-volume senders (5,000+ messages a day): SPF, DKIM and DMARC (at least p=none, aligned); non-compliant mail is filtered and can be rejected."]])
+            + "<p>Cold email programs rarely hit bulk volumes from a single domain, but meeting the bulk rules anyway is the safest standard.</p>"),
+        ("How we set up cold email infrastructure", ol([
+            "Buy separate sending domains so your primary domain never sends cold email.",
+            "Configure SPF, DKIM and DMARC on each, plus a custom tracking domain if tracking is used.",
+            "Warm mailboxes gradually before any campaign.",
+            "Verify every contact to keep bounces low.",
+            "Keep daily volume per mailbox modest and send in the recipient's working hours.",
+            "Write plain, relevant messages: complaints, not keywords, are what hurt deliverability.",
+            "Process opt-outs and bounces on every campaign.",
+        ])),
+        ("Rules are not only technical", "<p>Inbox rules sit alongside the law: CAN-SPAM in the US, and PECR, GDPR and national ePrivacy laws in the UK and Europe. See <a href=\"/guides/gdpr-cold-email/\">Is cold email legal under GDPR?</a></p>"),
+        ("Want it run for you?", "<p>Deliverability is built into our <a href=\"/cold-email-agency/\">cold email service</a>, for the <a href=\"/b2b-lead-generation-usa/\">US</a>, <a href=\"/b2b-lead-generation-uk/\">UK</a> and <a href=\"/b2b-lead-generation-europe/\">Europe</a>.</p>"),
+    ],
+    faq=[
+        ("What is the spam rate limit for Gmail?", "Google asks senders to keep the spam rate reported in Postmaster Tools below 0.3%, and recommends staying under 0.1%."),
+        ("Do I need DMARC for cold email?", "Google, Yahoo and Microsoft require DMARC for bulk senders, and it is good practice for every sending domain. A policy of p=none is the minimum."),
+        ("Should I send cold email from my main domain?", "No. Use separate domains created and warmed for outreach, so your primary domain's reputation, and your transactional and team email, are never at risk."),
+        ("How many cold emails can I send per day?", "There is no single safe number. Keep volume per mailbox modest, spread sending across warmed mailboxes and domains, and watch complaint and bounce rates closely."),
+    ],
+    service="Cold email deliverability",
+    related=["cold-email-agency", "guides/gdpr-cold-email", "b2b-lead-generation-usa", "vs/smartlead"],
+)
+
+# Cross-link existing pages to the new regional pages
+for _p in PAGES:
+    if _p["slug"] == "us-market-entry":
+        _p["related"] = ["b2b-lead-generation-usa", "uk-market-entry", "europe-market-entry", "guides/cold-email-deliverability"]
+    elif _p["slug"] == "uk-market-entry":
+        _p["related"] = ["b2b-lead-generation-uk", "europe-market-entry", "us-market-entry", "guides/gdpr-cold-email"]
+    elif _p["slug"] == "cold-email-agency":
+        _p["related"] = ["guides/cold-email-deliverability", "guides/gdpr-cold-email", "linkedin-outreach-agency", "b2b-lead-generation-agency"]
+
+# ---------- "GTM manager" / "GTM strategy" intent pages (added 2026-12-05) ----------
+page(
+    slug="hire-a-gtm-manager", group="Services", nav="Hire a GTM manager",
+    title="Hire a GTM Manager: Fractional & Outsourced | GTM Managers",
+    desc="Hire a senior GTM manager without a full-time hire: a fractional go-to-market manager who runs outbound, LinkedIn and AI search and books qualified calls.",
+    keywords="hire a GTM manager, GTM manager, fractional GTM manager, outsourced GTM manager, go-to-market manager, fractional head of growth, GTM lead, interim GTM manager, GTM managers",
+    eyebrow="Hire a GTM manager",
+    h1='Hire a senior GTM manager, <span class="serif">without the hire.</span>',
+    answer="GTM Managers gives you a named senior go-to-market manager on a fractional, outsourced basis. Your GTM manager defines the buyer and market, then runs outbound email, LinkedIn, buying signals and AI search for you, handles replies and books qualified calls in the US, UK, Europe, Japan or the Middle East. You get the role's output without recruiting, ramp time or a full-time salary.",
+    sections=[
+        ("What your GTM manager does", ul([
+            "<b>Defines the ideal customer profile</b>: roles, company types, regions, buying signals and what counts as qualified.",
+            "<b>Sharpens positioning and messaging</b> for each audience and market.",
+            "<b>Chooses and runs the channels</b>: outbound email, LinkedIn, buying signals and AI search.",
+            "<b>Owns the pipeline</b>: replies routed daily, meetings booked, every conversation in your CRM.",
+            "<b>Reports and iterates</b>: a weekly pipeline review and a monthly strategy call on markets, channels and the next campaign.",
+        ])),
+        ("Fractional GTM manager vs full-time hire", table(["", "GTM Managers (fractional)", "Full-time GTM manager"], [
+            ["Time to start", "Weeks", "Recruiting plus notice period and ramp"],
+            ["What you get", "A senior manager plus a team that executes", "One person who still needs tools, data and people"],
+            ["Channels and infrastructure", "Included and run for you", "To be bought and built"],
+            ["Market playbooks", "US, UK, Europe, Japan and Middle East", "Depends on the hire"],
+            ["Commitment", "Scale up, down or change markets", "Fixed headcount"],
+            ["Measured on", "Qualified booked calls", "Usually activity and targets"]])),
+        ("Who hires a GTM manager from us", ul([
+            "Founders who have a working product and need a repeatable route to buyers.",
+            "B2B software and AI companies without a sales development team, or with one at capacity.",
+            "Companies entering a new market such as the <a href=\"/us-market-entry/\">US</a>, <a href=\"/uk-market-entry/\">UK</a> or <a href=\"/europe-market-entry/\">Europe</a>.",
+            "Manufacturers, exporters and services firms that want pipeline beyond referrals.",
+        ])),
+        ("How it runs", PROCESS),
+        ("You keep control", OWNERSHIP),
+    ],
+    faq=[
+        ("What is a fractional GTM manager?", "A fractional GTM manager is a senior go-to-market lead who works with your company part-time or as an outsourced service, rather than as a full-time employee. They define the buyer, choose channels and run the work that turns outreach into pipeline."),
+        ("How much does it cost to hire a GTM manager?", "A full-time hire means salary, recruiting, tools and data before results. A fractional GTM manager from GTM Managers includes the people, process and channels in one engagement. Book a call and we will scope it for your market and goals."),
+        ("Is GTM Managers a staffing agency?", "No. We do not place employees. We provide a named senior GTM manager and a team who run your go-to-market for you and are measured on qualified booked calls."),
+        ("When should a startup hire a GTM manager?", "Once the product works for at least a few customers and the founder can no longer be the only source of pipeline. Many companies start with a fractional GTM manager to prove the channel, then hire in-house."),
+    ],
+    service="Fractional GTM manager",
+    related=["go-to-market-agency", "guides/what-is-a-gtm-manager", "guides/go-to-market-strategy", "vs/in-house-sdr-team"],
+)
+
+page(
+    slug="guides/what-is-a-gtm-manager", group="Guides", nav="What is a GTM manager?",
+    title="What Is a GTM Manager? Role, Skills and How to Become One",
+    desc="What a GTM (go-to-market) manager does, the skills the role needs, how to become one, and when a company should hire or outsource a GTM manager.",
+    keywords="what is a GTM manager, GTM manager, GTM manager meaning, GTM manager role, go-to-market manager job description, how to become a GTM manager, GTM manager skills, what is GTM position, GTM managers",
+    eyebrow="Guide",
+    h1='What is a GTM <span class="serif">manager?</span>',
+    answer="A GTM (go-to-market) manager plans and runs how a product reaches its buyers and turns into revenue. They define the ideal customer, shape positioning, choose channels such as outbound email, LinkedIn and content, coordinate product, marketing and sales, and track pipeline. Companies hire one full-time or work with a fractional, outsourced GTM manager.",
+    sections=[
+        ("What a GTM manager does", ul([
+            "<b>Defines the audience</b>: the ideal customer profile (ICP), buyer personas and the problem the product solves.",
+            "<b>Positions the product</b>: why a buyer should care, and how it compares with the alternatives.",
+            "<b>Chooses and runs channels</b>: outbound email, LinkedIn, partnerships, events, content and AI search.",
+            "<b>Aligns teams</b>: product, marketing, sales and customer success on one plan and one message.",
+            "<b>Measures and iterates</b>: pipeline, conversion rates, customer acquisition cost and win rates.",
+        ])),
+        ("Skills the role needs", ul([
+            "Customer understanding: talking to buyers and turning what they say into messaging.",
+            "Channel execution: knowing how outbound, LinkedIn and content actually produce meetings.",
+            "Analytical thinking: reading funnel data and deciding what to change.",
+            "Communication and project management across teams.",
+            "Market knowledge, for example how buyers in the US, UK, Europe, Japan or the Middle East decide.",
+        ])),
+        ("How to become a GTM manager", ol([
+            "Start in a customer-facing role such as sales development, sales, customer success or pre-sales, to learn how buyers really decide.",
+            "Learn the building blocks: ICP, positioning, pricing, growth motions (product-led, sales-led, marketing-led) and funnel metrics.",
+            "Own a launch: a feature rollout, a campaign or a new market, from plan to measured result.",
+            "Run real outbound: build a list, write the messages, handle replies and book meetings. Few skills are more valued.",
+            "Write up what you did and what it produced; results are the portfolio.",
+        ])),
+        ("GTM manager vs product marketing manager vs sales manager", table(["Role", "Main focus", "Measured on"], [
+            ["GTM manager", "The whole route to revenue: audience, channels, launch and pipeline", "Pipeline and revenue from new markets or products"],
+            ["Product marketing manager", "Positioning, messaging, launches and sales enablement", "Adoption, win rates, launch results"],
+            ["Sales manager", "Running the sales team and closing deals", "Closed revenue and quota"]])),
+        ("Need a GTM manager rather than wanting to become one?", "<p>If you are a company that wants go-to-market done, you can <a href=\"/hire-a-gtm-manager/\">hire a fractional GTM manager</a> from GTM Managers. We run the work and book qualified calls. See also our <a href=\"/guides/go-to-market-strategy/\">go-to-market strategy guide</a>.</p>"),
+    ],
+    faq=[
+        ("What does GTM stand for?", "GTM stands for go-to-market: the plan and activity that bring a product to its buyers. In web analytics, GTM can also mean Google Tag Manager, an unrelated tracking tool."),
+        ("What is a GTM position?", "A GTM position is any role focused on taking a product to market, such as GTM manager, GTM strategist, GTM engineer or go-to-market lead. These roles sit between product, marketing and sales."),
+        ("How do I get a job in GTM?", "Most people move into GTM from sales development, sales, product marketing, growth or customer success. Owning a launch or running real outbound that produced meetings is the strongest evidence for a GTM role."),
+        ("Who is responsible for GTM strategy?", "Usually a GTM manager, head of growth or chief revenue officer, working with product, marketing and sales leaders. In startups it is often the founder until a GTM manager is hired or outsourced."),
+        ("Can I outsource the GTM manager role?", "Yes. A fractional or outsourced GTM manager, such as GTM Managers provides, runs the go-to-market work for you without a full-time hire."),
+    ],
+    service="Fractional GTM manager",
+    related=["hire-a-gtm-manager", "guides/go-to-market-strategy", "guides/what-is-gtm", "go-to-market-agency"],
+)
+
+page(
+    slug="guides/go-to-market-strategy", group="Guides", nav="How to build a go-to-market strategy",
+    title="Go-To-Market Strategy: B2B Framework, Steps and Example",
+    desc="How to build a B2B go-to-market (GTM) strategy in seven steps, with a worked example, the common GTM motions and the mistakes that stall pipeline.",
+    keywords="go-to-market strategy, GTM strategy, GTM strategy example, B2B go-to-market strategy, how to build a GTM strategy, GTM framework, go-to-market plan, what are good GTM strategies, GTM plan template",
+    eyebrow="Guide",
+    h1='How to build a go-to-market <span class="serif">strategy.</span>',
+    answer="A go-to-market (GTM) strategy is the plan for bringing a product to the buyers who will pay for it. For B2B, it means choosing a market and ideal customer, writing positioning that buyer cares about, picking one or two channels, launching, and measuring pipeline weekly. Start narrow, prove one channel in one market, then expand.",
+    sections=[
+        ("The seven steps", ol([
+            "<b>Pick the market.</b> One country or region first: the US, the UK, a European country, Japan or the Middle East. Each buys differently.",
+            "<b>Define the ideal customer profile.</b> Company type, size, roles that sign, and the buying signals that show a need now.",
+            "<b>Write the positioning.</b> The problem, the outcome, the proof, and why you rather than the alternatives.",
+            "<b>Choose the motion.</b> Sales-led, product-led or marketing-led, or a mix.",
+            "<b>Choose one or two channels.</b> For most B2B products: outbound email and LinkedIn, then AI search and partners.",
+            "<b>Launch and handle replies.</b> Book meetings, log every conversation, learn what buyers say.",
+            "<b>Measure and scale.</b> Review pipeline weekly; double down on what books qualified calls, then add the next channel or market.",
+        ])),
+        ("GTM motions compared", table(["Motion", "How buyers arrive", "Works best for"], [
+            ["Sales-led", "Outbound, meetings and demos", "Higher-value B2B deals with several decision-makers"],
+            ["Product-led", "Free trial or freemium, self-serve upgrade", "Products a single user can adopt and see value from quickly"],
+            ["Marketing-led", "Content, search, events and inbound", "Categories buyers already search for"]])
+            + "<p>Most B2B companies combine them: product-led for small accounts, sales-led outbound for larger ones.</p>"),
+        ("A worked example", "<p>A European B2B software company wants US customers. <b>Market</b>: the US. <b>ICP</b>: heads of operations at 200-2,000 person logistics companies, triggered by new leadership or hiring for operations roles. <b>Positioning</b>: one concrete outcome with proof from European customers. <b>Channels</b>: short outcome-first email from separate warmed domains, plus LinkedIn from the founder's profile. <b>Measure</b>: replies, qualified calls and pipeline each week; refine messages and lists; add AI-search comparison pages once the first calls show which questions buyers ask. See <a href=\"/us-market-entry/\">US market entry</a>.</p>"),
+        ("Common mistakes", ul([
+            "Targeting 'everyone' or 'Europe' instead of one market and buyer.",
+            "Too many channels at once, none done well.",
+            "Measuring opens and clicks instead of qualified conversations.",
+            "Sending cold email from the main company domain.",
+            "Copying one market's playbook into another; see <a href=\"/guides/gdpr-cold-email/\">European email rules</a>.",
+        ])),
+        ("Want it run for you?", "<p>GTM Managers is a <a href=\"/go-to-market-agency/\">go-to-market agency</a>: a <a href=\"/hire-a-gtm-manager/\">senior GTM manager</a> builds and runs this plan for you and books qualified calls.</p>"),
+    ],
+    faq=[
+        ("What is a GTM strategy?", "A GTM strategy is the plan for how a product reaches the buyers who will pay for it: which market, which customer, what message, which channels and how success is measured."),
+        ("What are good GTM strategies for B2B?", "Starting with one market and one well-defined buyer; leading with a concrete outcome and proof; running outbound email and LinkedIn timed by buying signals; publishing comparison and answer pages buyers and AI assistants find; and measuring qualified meetings weekly."),
+        ("What should a GTM plan include?", "Target market, ideal customer profile, positioning, pricing, GTM motion, channels, launch timeline, owners and the metrics you will review."),
+        ("How long does it take to see results from a GTM strategy?", "Outbound usually produces first conversations within weeks of launch once infrastructure is ready; search and AI-search results build over months."),
+    ],
+    service="Go-to-market strategy and execution",
+    related=["guides/what-is-a-gtm-manager", "hire-a-gtm-manager", "go-to-market-agency", "guides/what-is-gtm"],
+)
+
+page(
+    slug="guides/what-is-gtm", group="Guides", nav="What does GTM mean?",
+    title="What Does GTM Mean? Go-To-Market in Sales and Marketing",
+    desc="GTM means go-to-market: the plan and work that take a product to its buyers. What GTM means in sales and marketing, and how it differs from Google Tag Manager.",
+    keywords="what does GTM mean, GTM meaning, what is GTM in sales, GTM in marketing, GTM full form, go-to-market meaning, GTM business, GTM vs Google Tag Manager",
+    eyebrow="Guide",
+    h1='What does GTM <span class="serif">mean?</span>',
+    answer="GTM stands for go-to-market. In sales and marketing, it means the plan and day-to-day work that take a product to the people who buy it: choosing the market and customer, positioning, channels, pricing, sales and launch. A GTM strategy is that plan; a GTM manager or GTM agency runs it. In web analytics, GTM can also mean Google Tag Manager.",
+    sections=[
+        ("GTM in sales", "<p>In sales, GTM covers how deals are created: who the team targets, how prospects are reached through outbound email, LinkedIn, calls or partners, and how meetings turn into pipeline. Terms you will hear include GTM team, GTM motion and GTM engineer.</p>"),
+        ("GTM in marketing", "<p>In marketing, GTM covers positioning, messaging, launches, content and demand generation: making sure the right buyers hear about the product and understand why it matters.</p>"),
+        ("Common GTM terms", table(["Term", "Meaning"], [
+            ["GTM strategy", "The plan for reaching and winning buyers (<a href=\"/guides/go-to-market-strategy/\">guide</a>)"],
+            ["GTM manager", "The person who plans and runs it (<a href=\"/guides/what-is-a-gtm-manager/\">guide</a>)"],
+            ["GTM motion", "Sales-led, product-led or marketing-led route to revenue"],
+            ["GTM engineer", "A technical role building data and automation for outbound"],
+            ["GTM agency", "An outside team that runs go-to-market for a company (<a href=\"/go-to-market-agency/\">example</a>)"],
+            ["ICP", "Ideal customer profile: the companies and roles a GTM plan targets"]])),
+        ("GTM vs Google Tag Manager", "<p>Google Tag Manager, also abbreviated GTM, is a free Google tool for adding tracking tags to a website. It is unrelated to go-to-market. If you meant the tracking tool, see Google's own documentation.</p>"),
+    ],
+    faq=[
+        ("What is the full form of GTM?", "In business, GTM stands for go-to-market. In web analytics it can also stand for Google Tag Manager."),
+        ("What is GTM in sales?", "GTM in sales is the way a company finds, reaches and wins customers: target accounts, outreach channels, sales process and pipeline."),
+        ("What is a GTM team?", "The people responsible for taking a product to market, typically spanning marketing, sales, sales development, customer success and revenue operations."),
+    ],
+    related=["guides/what-is-a-gtm-manager", "guides/go-to-market-strategy", "hire-a-gtm-manager", "go-to-market-agency"],
+)
+
+for _p in PAGES:
+    if _p["slug"] == "go-to-market-agency":
+        _p["related"] = ["hire-a-gtm-manager", "guides/go-to-market-strategy", "guides/what-is-a-gtm-manager", "b2b-lead-generation-agency"]
+# ---------- Enterprise, networking, copy, leads, warm-up (added 2026-12-05) ----------
+page(
+    slug="enterprise-lead-generation", group="Services", nav="Enterprise lead generation",
+    title="Enterprise B2B Lead Generation Across Regions | GTM Managers",
+    desc="Enterprise lead generation across the US, UK, Europe, Japan and the Middle East: account-based, multi-threaded, warm-intro outreach with no spam.",
+    keywords="enterprise lead generation, enterprise B2B lead generation, account-based outbound, enterprise appointment setting, multi-region go-to-market, enterprise pipeline generation, ABM agency, grow enterprise revenue",
+    eyebrow="Enterprise lead generation",
+    h1='Enterprise pipeline, in every region <span class="serif">you sell to.</span>',
+    answer="GTM Managers runs account-based lead generation for enterprises selling across regions. A senior GTM manager maps target accounts and buying committees, reaches several decision-makers per account through email, LinkedIn and warm introductions, adapts the message for the US, UK, Europe, Japan and the Middle East, and books qualified meetings. No bulk sending, no spam: every message is targeted and approved by you.",
+    sections=[
+        ("Built for how enterprises buy", ul([
+            "<b>Account-based</b>: a defined list of target accounts, not a spray of contacts.",
+            "<b>Multi-threaded</b>: the economic buyer, the user lead, IT, procurement and the champion, each with a message about their concern.",
+            "<b>Warm where it counts</b>: introductions through mutual connections, partners and events layered over cold channels. See <a href=\"/network-led-outreach/\">network-led outreach</a>.",
+            "<b>Signal-timed</b>: new leaders, funding, expansion, hiring and initiatives that create a reason to talk now.",
+            "<b>Security and procurement ready</b>: the answers enterprise buyers ask for, prepared before the first call.",
+        ])),
+        ("One engine, many regions", table(["Region", "What changes", "Playbook"], [
+            ["United States", "Speed, a concrete outcome and proof up front", "<a href=\"/us-market-entry/\">US</a>"],
+            ["United Kingdom", "Plain claims and relevant references", "<a href=\"/uk-market-entry/\">UK</a>"],
+            ["Europe", "Language, formality and country email rules", "<a href=\"/europe-market-entry/\">Europe</a>"],
+            ["Japan", "Japanese materials, introductions and partners", "<a href=\"/japan-market-entry/\">Japan</a>"],
+            ["Middle East", "Senior-to-senior relationships and presence", "<a href=\"/middle-east-market-entry/\">Middle East</a>"]])
+            + "<p>A single GTM manager runs every region, so what works in one market informs the next, and reporting stays in one place.</p>"),
+        ("No spam, by design", ul([
+            "Targeted account lists, verified contacts and modest volumes per mailbox.",
+            "Separate, authenticated and warmed sending domains; your corporate domain never sends cold email.",
+            "Country rules checked before launch, including <a href=\"/guides/gdpr-cold-email/\">GDPR and national email laws</a>.",
+            "Every opt-out honoured across all campaigns.",
+        ])),
+        ("From meetings to revenue", "<p>We measure what moves revenue: qualified meetings, opportunities created and the accounts progressing. Every conversation is logged in your HubSpot or Salesforce, so pipeline can be traced from first touch to closed deal.</p>"),
+        ("How it runs", PROCESS),
+        ("You keep control", OWNERSHIP),
+    ],
+    faq=[
+        ("How is enterprise lead generation different?", "Enterprise deals involve several decision-makers, longer cycles and procurement. It needs account-based targeting, outreach to multiple people per account, warm introductions where possible, and materials that answer security and procurement questions."),
+        ("Do you work with enterprises in several regions at once?", "Yes. We run campaigns across the US, UK, Europe, Japan and the Middle East with one GTM manager, adapting language, tone, channels and rules for each region."),
+        ("Will outreach damage our corporate brand or domain?", "No. Outreach is targeted and approved by you, sent from separate warmed domains, and every opt-out is honoured. Your corporate domain never sends cold email."),
+        ("Can you work alongside our sales and marketing teams?", "Yes. We fill the top of the pipeline, hand qualified meetings to your account executives and keep everything in your CRM."),
+    ],
+    service="Enterprise account-based lead generation",
+    related=["network-led-outreach", "go-to-market-agency", "b2b-lead-generation-europe", "guides/buying-signals"],
+)
+
+page(
+    slug="network-led-outreach", group="Services", nav="Network-led outreach & warm introductions",
+    title="Warm Introductions & Network-Led Outreach | GTM Managers",
+    desc="Network-led outreach: we map mutual connections and partners to your target accounts and layer warm introductions over email and LinkedIn for more replies.",
+    keywords="warm introductions, network-led outreach, warm outreach agency, referral-based lead generation, mutual connections outreach, partner introductions, warm outbound, relationship-led selling",
+    eyebrow="Networking layer",
+    h1='Warm introductions, layered over <span class="serif">every campaign.</span>',
+    answer="GTM Managers adds a networking layer to outbound. We map the mutual connections, investors, partners, customers and communities that already link you to target accounts, ask for warm introductions where they exist, and use email and LinkedIn where they do not. Buyers who hear about you through someone they trust reply more, so the same accounts produce more meetings.",
+    sections=[
+        ("How the networking layer works", ol([
+            "<b>Map your network</b>: founders', leaders' and investors' connections, partners, existing customers, advisors and communities.",
+            "<b>Match it to target accounts</b>: who knows whom at the companies you want.",
+            "<b>Ask well</b>: short, forwardable introduction requests that make it easy to say yes.",
+            "<b>Warm the cold</b>: engage target buyers on LinkedIn and at events before the first direct message.",
+            "<b>Fall back to precise outbound</b>: targeted email and LinkedIn for accounts with no warm path.",
+        ])),
+        ("Where warm beats cold", ul([
+            "<b>Enterprise deals</b>, where a trusted introduction shortens the path to the decision-maker.",
+            "<b><a href=\"/japan-market-entry/\">Japan</a> and the <a href=\"/middle-east-market-entry/\">Middle East</a></b>, where trust and introductions come before meetings.",
+            "<b><a href=\"/germany-market-entry/\">Germany</a> and other European countries</b> where cold email needs prior consent.",
+            "<b>Senior buyers</b> who rarely answer unknown senders.",
+        ])),
+        ("Part of one engine", "<p>The networking layer runs alongside the <a href=\"/go-to-market-agency/\">five-part lead engine</a>: outbound email, LinkedIn, buying signals, AI search, and meetings and CRM. Every introduction and conversation is tracked in your CRM next to cold-channel results, so you can see which path produces revenue.</p>"),
+        ("How it runs", PROCESS),
+    ],
+    faq=[
+        ("What is network-led outreach?", "Network-led outreach uses existing relationships, such as mutual connections, investors, partners and customers, to reach target buyers through warm introductions, with cold email and LinkedIn used where no warm path exists."),
+        ("Are warm introductions better than cold outreach?", "Warm introductions usually earn more replies and trust, but they do not scale on their own. The best results come from combining them with precise cold outreach so every target account has a route in."),
+        ("Do you need access to our LinkedIn network?", "We work with your team to map connections and draft introduction requests. You approve every request, and messages are sent from your own profiles."),
+    ],
+    service="Warm introductions and network-led outreach",
+    related=["enterprise-lead-generation", "linkedin-outreach-agency", "guides/how-to-get-more-b2b-leads", "guides/cold-email-copywriting"],
+)
+
+page(
+    slug="guides/cold-email-copywriting", group="Guides", nav="How to write better cold email copy",
+    title="How to Write Cold Emails That Get Replies (B2B Copy Guide)",
+    desc="How to write better B2B cold email and LinkedIn copy: lead with the trigger, one problem, proof and a low-friction ask, with a worked example and a checklist.",
+    keywords="cold email copywriting, how to write cold emails, better cold email copy, B2B cold email examples, cold email templates, outbound copywriting, LinkedIn message copy, sales copy that converts, better copies",
+    eyebrow="Guide",
+    h1='How to write cold emails that <span class="serif">get replies.</span>',
+    answer="Better cold email copy starts with better targeting. Then open with the trigger, meaning why you are writing now, name one problem the buyer likely has, offer brief proof, and close with a low-friction question. Keep it under about 100 words, plain and specific, written for one role. Generic AI-sounding pitches and long product descriptions get ignored.",
+    sections=[
+        ("Fix the list before the words", "<p>No copy rescues the wrong audience. Define the role, the company type and the signal that suggests a need now (see <a href=\"/guides/buying-signals/\">buying signals</a>). Copy written for one role at one kind of company outperforms copy written for everyone.</p>"),
+        ("The four-part structure", ol([
+            "<b>Trigger</b>: why now. A new role, a hiring push, an expansion, a public statement.",
+            "<b>Problem</b>: one bottleneck that trigger usually creates, in the buyer's words.",
+            "<b>Proof</b>: a short, true line: a comparable customer type, a result you can stand behind, or how you do it.",
+            "<b>Ask</b>: a low-friction question, such as whether it is worth a short conversation or whether to send a one-page summary.",
+        ])),
+        ("A worked example", "<p><i>Illustrative example, not a real campaign.</i></p><blockquote><p><b>Subject:</b> new EU expansion team</p><p>Hi Anna, saw you are hiring three account executives for Germany. Teams entering DACH often find cold email is off the table under German rules, so pipeline stalls until LinkedIn and partner routes are built.</p><p>We run that for B2B software companies: German-language outreach, partner introductions and meetings booked in CET.</p><p>Worth a 15-minute conversation, or should I send a one-page outline?</p></blockquote><p>It is under 80 words, opens with a real trigger, names one problem and asks a small question.</p>"),
+        ("Copy that adapts by market", table(["Market", "What works"], [
+            ["US", "Outcome in the first line, short, a clear next step"],
+            ["UK", "Understated, plain claims, a relevant reference"],
+            ["Germany / DACH", "Detail, formal tone, German language, no hype"],
+            ["France", "French language, formal, a structured argument"],
+            ["Netherlands / Nordics", "Direct, plain English, low pressure"],
+            ["Japan", "Japanese language, introductions first, respectful"],
+            ["Middle East", "Senior-to-senior, relationship-first"]])),
+        ("Checklist before you send", ul([
+            "Is it written for one role, and would they recognise the problem?",
+            "Does the first line give a reason for writing now?",
+            "Is every claim true and checkable?",
+            "Is it under about 100 words, with no attachments or heavy formatting?",
+            "Is the ask small and easy to answer?",
+            "Would it make sense on a phone screen?",
+            "Does it identify the sender and offer an easy opt-out?",
+        ])),
+        ("Want it written and run for you?", "<p>GTM Managers writes every sequence per audience and market, and nothing sends without your approval. See our <a href=\"/cold-email-agency/\">cold email</a> and <a href=\"/linkedin-outreach-agency/\">LinkedIn outreach</a> services.</p>"),
+    ],
+    faq=[
+        ("How long should a cold email be?", "Short: usually under about 100 words. Busy buyers read on phones; one trigger, one problem, one line of proof and one question is enough."),
+        ("What is the best subject line for a cold email?", "A short, plain subject that refers to something specific to the recipient, such as their initiative or a recent change, usually works better than clever or salesy lines."),
+        ("Should I use AI to write cold emails?", "AI can help research and draft, but buyers recognise generic AI pitches. Edit every message so it is specific, true and in a human voice."),
+        ("How many follow-ups should I send?", "A few short, polite follow-ups that each add something useful. Fewer in the UK, Europe and the Nordics, where persistence reads as pressure."),
+    ],
+    service="Outbound copywriting",
+    related=["guides/how-to-get-more-b2b-leads", "guides/buying-signals", "cold-email-agency", "guides/email-warmup"],
+)
+
+page(
+    slug="guides/how-to-get-more-b2b-leads", group="Guides", nav="How to get more (and better) B2B leads",
+    title="How to Get More B2B Leads (and Better Ones) in 2026",
+    desc="How to get more and better B2B leads: tighter targeting, buying signals, better copy, warm introductions, AI search visibility and measuring meetings, not clicks.",
+    keywords="how to get more B2B leads, better B2B leads, increase B2B leads, B2B lead generation strategies, lead quality, more qualified leads, how to generate leads for B2B, grow pipeline, increase revenue B2B",
+    eyebrow="Guide",
+    h1='How to get more B2B leads, <span class="serif">and better ones.</span>',
+    answer="To get more and better B2B leads, tighten targeting first: one market, one buyer, and live buying signals. Then write short, specific copy tied to those signals, add warm introductions through your network, send from properly warmed domains, make your company visible in Google and AI assistants, and measure qualified meetings and pipeline rather than opens.",
+    sections=[
+        ("Seven levers, in order", ol([
+            "<b>Targeting</b>: one market and a precise ideal customer profile.",
+            "<b>Buying signals</b>: hiring, funding, new leaders, expansions and tech changes. See <a href=\"/guides/buying-signals/\">buying signals</a>.",
+            "<b>Copy</b>: trigger, problem, proof and a small ask. See <a href=\"/guides/cold-email-copywriting/\">cold email copywriting</a>.",
+            "<b>Warm introductions</b>: a networking layer over cold outreach. See <a href=\"/network-led-outreach/\">network-led outreach</a>.",
+            "<b>Deliverability</b>: separate, authenticated, warmed domains. See <a href=\"/guides/email-warmup/\">email warm-up</a>.",
+            "<b>Visibility</b>: answer and comparison pages that Google and AI assistants cite. See <a href=\"/ai-search-optimization/\">AI search optimization</a>.",
+            "<b>Measurement</b>: lead, reply, meeting, opportunity, closed revenue. Fix the step where leads drop off.",
+        ])),
+        ("More leads vs better leads", table(["", "Chasing volume", "Chasing quality"], [
+            ["List", "Large and generic", "Small, signal-based, one buyer"],
+            ["Copy", "Templated", "Written for one role and trigger"],
+            ["Sending", "High volume, spam risk", "Modest volume from warmed domains"],
+            ["Metric", "Opens and clicks", "Qualified meetings and pipeline"],
+            ["Result", "Busy reports, little revenue", "Fewer, better conversations that close"]])),
+        ("Test small, then scale", "<p>Run short campaigns to a few hundred well-chosen contacts, compare reply and meeting rates across messages and segments, keep the winner and expand. Scale only what already books qualified calls.</p>"),
+        ("Want it run for you?", "<p>GTM Managers runs every lever above as one engine for the <a href=\"/b2b-lead-generation-usa/\">US</a>, <a href=\"/b2b-lead-generation-uk/\">UK</a>, <a href=\"/b2b-lead-generation-europe/\">Europe</a>, Japan and the Middle East, and books qualified calls.</p>"),
+    ],
+    faq=[
+        ("What is the fastest way to get more B2B leads?", "Targeted outbound email and LinkedIn to a well-defined buyer, timed by buying signals, usually produces conversations fastest. Search and AI-search visibility build more slowly but compound."),
+        ("Why are my leads low quality?", "Usually because targeting is too broad or success is measured by clicks and form fills. Define who qualifies before launch and count only replies from the right people who agree to talk."),
+        ("How do I increase revenue from lead generation?", "Track every lead through to closed revenue, find where they drop off, and invest in the segments and messages that produce opportunities, not just meetings."),
+    ],
+    service="B2B lead generation",
+    related=["guides/cold-email-copywriting", "guides/buying-signals", "network-led-outreach", "b2b-lead-generation-agency"],
+)
+
+page(
+    slug="guides/buying-signals", group="Guides", nav="Buying signals for B2B outreach",
+    title="B2B Buying Signals: How to Find Leads Ready to Buy",
+    desc="What B2B buying signals are, the signals that predict demand (hiring, funding, new leaders, expansion, tech changes) and how to turn them into timely outreach.",
+    keywords="buying signals, B2B buying signals, intent signals, trigger events sales, signal-based outbound, signal-based selling, sales triggers, find leads ready to buy",
+    eyebrow="Guide",
+    h1='Buying signals: reach buyers <span class="serif">when it matters.</span>',
+    answer="Buying signals are public events suggesting a company may need what you sell now, such as hiring for a related role, new funding, a new leader, expansion into a region, or a technology change. Outreach timed to a signal and referring to it is more relevant than outreach to a static list, so it earns more replies and better leads.",
+    sections=[
+        ("Signals that predict demand", table(["Signal", "Why it matters", "Where to find it"], [
+            ["Hiring for a related role", "A team is growing or a problem is being addressed", "Job boards and careers pages"],
+            ["New funding", "Budget and pressure to grow", "Press releases, funding databases"],
+            ["New leader in the seat", "New leaders often review vendors and processes", "LinkedIn job changes, announcements"],
+            ["Expansion into a new region", "New market, new needs", "News, new office and job locations"],
+            ["Technology change", "Adoption or replacement of related tools", "Job descriptions, public tech footprints"],
+            ["Public questions and engagement", "The buyer is actively thinking about the problem", "LinkedIn posts, communities, events"]])),
+        ("Turning a signal into a message", ol([
+            "Pick two or three signals that fit your product.",
+            "Monitor them for your target accounts.",
+            "Mention the signal in the first line and link it to one likely problem.",
+            "Reach out quickly; signals lose value with time.",
+            "Track which signals produce meetings and drop the ones that do not.",
+        ]) + "<p>See <a href=\"/guides/cold-email-copywriting/\">how to write the message</a>.</p>"),
+        ("Want signals run for you?", "<p>Buying signals are one of the five parts of the GTM Managers <a href=\"/go-to-market-agency/\">lead engine</a>, used across email, LinkedIn and <a href=\"/network-led-outreach/\">warm introductions</a>.</p>"),
+    ],
+    faq=[
+        ("What is a buying signal in B2B?", "A public event or behaviour suggesting a company may need a product now, such as hiring, funding, leadership change, expansion or technology change."),
+        ("What is the difference between intent data and buying signals?", "Intent data usually refers to research behaviour, such as topics a company reads about online. Buying signals is broader and includes public events like hiring, funding and leadership changes."),
+        ("Is signal-based outreach GDPR-compliant?", "Using public business information to time relevant outreach can be compatible with GDPR when you have a lawful basis, contact people about their role and honour objections. National email rules still apply; see our <a href=\"/guides/gdpr-cold-email/\">GDPR guide</a>."),
+    ],
+    service="Signal-based outbound",
+    related=["guides/cold-email-copywriting", "guides/how-to-get-more-b2b-leads", "enterprise-lead-generation", "lead-generation-for-saas"],
+)
+
+page(
+    slug="guides/email-warmup", group="Guides", nav="Email warm-up: no-spam sending",
+    title="Email Warm-Up: How to Send Cold Email Without Landing in Spam",
+    desc="What email warm-up is, why new sending domains need it, how long it takes, and the set-up that keeps cold email out of spam: separate domains, SPF, DKIM, DMARC.",
+    keywords="email warmup, email warm-up, warm up email domain, how long to warm up email, cold email spam, avoid spam folder, no spam outreach, warmup inbox, domain warmup",
+    eyebrow="Guide",
+    h1='Email warm-up: outreach that stays <span class="serif">out of spam.</span>',
+    answer="Email warm-up builds a sending reputation for a new domain or mailbox by starting with low volumes and increasing gradually, so inbox providers learn to trust it. Combined with separate sending domains, SPF, DKIM and DMARC, verified lists and relevant copy that people do not mark as spam, it keeps cold email out of the spam folder.",
+    sections=[
+        ("Why new domains need warming", "<p>Inbox providers such as Gmail and Outlook judge senders by history. A brand-new domain sending hundreds of emails on day one looks like spam. Warm-up builds that history gradually.</p>"),
+        ("A no-spam set-up", ol([
+            "Use separate sending domains, never your main company domain.",
+            "Set up SPF, DKIM and DMARC on each domain.",
+            "Warm each mailbox gradually over several weeks before campaigns start.",
+            "Verify every contact so bounces stay low.",
+            "Keep daily volume per mailbox modest and spread it across mailboxes.",
+            "Write relevant messages to the right people: spam complaints hurt more than anything else.",
+            "Honour opt-outs and watch bounce and complaint rates every week.",
+        ])),
+        ("How long does warm-up take?", "<p>Plan for several weeks before full campaign volume, and keep low-level warm-up running afterwards. The exact time depends on the domain, mailbox provider and volume you need; we watch placement and reputation rather than a fixed calendar.</p>"),
+        ("Warm-up is not enough on its own", "<p>Warm-up cannot save a campaign with poor targeting or high complaint rates. Inbox providers also enforce sender rules; see <a href=\"/guides/cold-email-deliverability/\">Google, Yahoo and Microsoft requirements</a>.</p>"),
+        ("Want it handled for you?", "<p>Domains, authentication, warm-up and monitoring are included in our <a href=\"/cold-email-agency/\">cold email service</a>.</p>"),
+    ],
+    faq=[
+        ("What is email warm-up?", "The gradual increase of sending volume from a new domain or mailbox so inbox providers build trust in it before larger campaigns."),
+        ("How long should I warm up a new email domain?", "Typically several weeks before full volume, with ongoing light warm-up afterwards. Monitor inbox placement and reputation rather than relying on a fixed schedule."),
+        ("Why are my cold emails going to spam?", "Common causes are missing SPF, DKIM or DMARC, sending from a new domain without warm-up, high volume per mailbox, unverified lists with bounces, and messages recipients mark as spam."),
+        ("Can I send cold email from my main domain?", "It is not recommended. Use separate domains so your main domain's reputation and everyday email are protected."),
+    ],
+    service="Email deliverability and warm-up",
+    related=["guides/cold-email-deliverability", "cold-email-agency", "guides/cold-email-copywriting", "guides/how-to-get-more-b2b-leads"],
+)
+
+for _p in PAGES:
+    if _p["slug"] == "b2b-lead-generation-agency":
+        _p["related"] = ["enterprise-lead-generation", "network-led-outreach", "guides/how-to-get-more-b2b-leads", "appointment-setting-agency"]
+    elif _p["slug"] == "linkedin-outreach-agency":
+        _p["related"] = ["network-led-outreach", "guides/cold-email-copywriting", "cold-email-agency", "enterprise-lead-generation"]
+
 # ---------- Hub ----------
 page(
     slug="resources", group="Guides", nav="All resources",
@@ -528,7 +1207,7 @@ page(
     desc="Guides, market pages and comparisons from GTM Managers on B2B go-to-market, outbound lead generation and AI search optimization.",
     keywords="go-to-market resources, B2B outbound guides, lead generation comparisons, market entry guides",
     eyebrow="Resources", h1='Go-to-market, explained <span class="serif">plainly.</span>',
-    answer="GTM Managers publishes plain-language pages on B2B go-to-market: what we run, how each market buys, how done-for-you outbound compares with tools such as Apollo, Smartlead and Instantly, and how to be cited by AI assistants. Start with whichever question you are trying to answer.",
+    answer="GTM Managers publishes plain-language pages on B2B go-to-market: what we run, how buyers in the US, UK, Europe, Japan and the Middle East decide, the rules for B2B email in each country, how done-for-you outbound compares with tools such as Apollo, Smartlead and Instantly, and how to be cited by AI assistants. Start with whichever question you are trying to answer.",
     sections=[], faq=[], hub=True,
 )
 
@@ -536,7 +1215,7 @@ page(
 # Rendering
 # --------------------------------------------------------------------------------------
 CSS_HREF = "/assets/pages.css"
-GROUP_ORDER = ["Services", "Industries", "Markets", "Compare", "Guides"]
+GROUP_ORDER = ["Services", "Regions", "Industries", "Markets", "Compare", "Guides"]
 
 def url(p):
     return f"{SITE}/{p['slug']}/"
@@ -584,7 +1263,7 @@ def jsonld(p):
         graph.append({"@type": "FAQPage", "@id": u + "#faq", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}} for q, a in p["faq"]]})
     if p.get("service"):
-        areas = p.get("area") or ["United States", "United Kingdom", "Japan", "United Arab Emirates", "Saudi Arabia"]
+        areas = p.get("area") or ["United States", "United Kingdom", "Europe", "Germany", "France", "Netherlands", "Ireland", "Nordic countries", "Japan", "United Arab Emirates", "Saudi Arabia"]
         graph.append({"@type": "Service", "@id": u + "#service", "name": p["service"], "serviceType": p["service"],
                       "description": strip_tags(p["answer"]), "provider": {"@id": ORG_ID},
                       "areaServed": [{"@type": "Place", "name": a} for a in areas], "url": u})
@@ -599,7 +1278,11 @@ def render(p):
     if p.get("faq"):
         faq = '<section id="faq"><h2>Frequently asked questions</h2>' + "".join(
             f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in p["faq"]) + "</section>"
-    related = [x for x in PAGES if x["group"] == p["group"] and x is not p and not x.get("hub")][:4]
+    if p.get("related"):
+        bys = {x["slug"]: x for x in PAGES}
+        related = [bys[s] for s in p["related"]]
+    else:
+        related = [x for x in PAGES if x["group"] == p["group"] and x is not p and not x.get("hub")][:4]
     rel = ""
     if related:
         rel = '<section><h2>Related</h2><div class="cards">' + "".join(
@@ -663,7 +1346,7 @@ def render(p):
  {note}
 </main>
 <footer class="foot"><div class="wrap">
- <div class="foot-top"><a class="brand" href="/"><b>GTM</b> <i>Managers</i><em aria-hidden="true">&#9679;</em></a><p>Go-to-market and lead generation for products and enterprises selling into the US, UK, Japan and the Middle East.</p></div>
+ <div class="foot-top"><a class="brand" href="/"><b>GTM</b> <i>Managers</i><em aria-hidden="true">&#9679;</em></a><p>Go-to-market and lead generation for products and enterprises selling into the US, UK, Europe, Japan and the Middle East.</p></div>
  <div class="foot-cols">{footer_links()}</div>
  <p class="copy">&copy; 2026 GTM Managers &middot; Product is king. Distribution is god.</p>
 </div></footer>

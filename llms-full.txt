@@ -1,6 +1,6 @@
 # GTM Managers — full description
 
-GTM Managers (https://gtmmanagers.com/) is a go-to-market (GTM) and B2B lead generation agency for products and enterprises selling into the United States, the United Kingdom, Japan and the Middle East. Tagline: "Product is king. Distribution is god."
+GTM Managers (https://gtmmanagers.com/) is a go-to-market (GTM) and B2B lead generation agency for products and enterprises selling into the United States, the United Kingdom, Europe, Japan and the Middle East. Tagline: "Product is king. Distribution is god."
 
 GTM Managers builds and runs the outbound, LinkedIn and AI-search engine that puts a product in front of qualified buyers. Clients get booked calls, not activity reports. The team has 15+ years of experience scaling go-to-market for products and enterprises.
 
@@ -18,6 +18,7 @@ GTM Managers starts with the one or two parts most likely to reach the buyer, pr
 ## Markets: one playbook, rewritten for each
 - United States (ET): speed and proof. Short sequences, a concrete outcome in the first line and a calendar link early. Channels: email, LinkedIn, AI search.
 - United Kingdom (GMT): credibility first. Plain claims, relevant references and measured follow-up. Channels: email, LinkedIn, partners.
+- Europe (CET/EET): country by country. GDPR-aware outreach; each country's email rules checked before launch. UK and France allow relevant B2B email with an opt-out; Germany, Austria, the Netherlands and Denmark generally require consent, so LinkedIn, partners and events lead there. German- and French-language materials where buyers expect them; English in Benelux and the Nordics.
 - Japan (JST): trust before the meeting. Japanese-language materials, warm introductions and partner channels, with patience for a longer cycle. Channels: introductions, partners, localised email.
 - Middle East (GST): relationships and presence. Senior-to-senior outreach, WhatsApp follow-up and time on the ground in Dubai and Riyadh. Channels: LinkedIn, WhatsApp, events.
 
