@@ -27,7 +27,8 @@ ORG_ID = SITE + "/#org"
 # --------------------------------------------------------------------------------------
 def table(head, rows):
     h = "".join(f"<th scope=\"col\">{c}</th>" for c in head)
-    b = "".join("<tr>" + "".join((f"<th scope=\"row\">{c}</th>" if i == 0 else f"<td>{c}</td>") for i, c in enumerate(r)) + "</tr>" for r in rows)
+    lab = [html.escape(re.sub(r"<[^>]+>", "", c), quote=True) for c in head]
+    b = "".join("<tr>" + "".join((f"<th scope=\"row\">{c}</th>" if i == 0 else f"<td data-label=\"{lab[i]}\">{c}</td>") for i, c in enumerate(r)) + "</tr>" for r in rows)
     return f'<div class="tbl"><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'
 
 def ul(items):
@@ -2125,6 +2126,7 @@ def render(p):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>if(location.protocol==="http:"&&location.hostname==="gtmmanagers.com")location.replace("https:"+location.href.slice(5))</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
