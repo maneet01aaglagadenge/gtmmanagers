@@ -175,6 +175,38 @@ A: Warm introductions usually earn more replies and trust, but they do not scale
 Q: Do you need access to our LinkedIn network?
 A: We work with your team to map connections and draft introduction requests. You approve every request, and messages are sent from your own profiles.
 
+### Outsourced SDR services
+URL: https://gtmmanagers.com/outsourced-sdr/
+GTM Managers provides outsourced SDR services: a managed sales development team, led by a named senior GTM manager, that defines your buyer, builds verified lists, runs email and LinkedIn outreach, handles replies and books qualified meetings into your calendar. You approve every message and own all data. It suits B2B companies selling into the US, UK, Europe, Japan and the Middle East that need pipeline without recruiting SDRs.
+Q: What is an outsourced SDR?
+A: An outsourced SDR is a sales development representative supplied by an external company. They prospect, contact and qualify buyers and book meetings for your sales team, without you hiring or managing them.
+Q: What is SDR as a service?
+A: SDR as a service is a managed sales development function bought as a service: people, process, data and tools. GTM Managers runs it with a named senior GTM manager and measures it on qualified meetings.
+Q: Is outsourcing SDRs worth it?
+A: It is usually worth it when you need pipeline faster than you can hire, want to test a new market or segment, or lack someone to manage SDRs. It is less suited if you already have a strong, well-managed SDR team with capacity.
+Q: Do outsourced SDRs make cold calls?
+A: GTM Managers focuses on email, LinkedIn, buying signals and warm introductions, which reach senior B2B buyers across time zones. Calls can be part of follow-up where they fit the market.
+
+### GTM consulting
+URL: https://gtmmanagers.com/gtm-consulting/
+GTM Managers offers go-to-market consulting with execution attached. A senior GTM consultant works with you on market choice, ideal customer profile, positioning, pricing logic and channel plan, then our team runs the outbound email, LinkedIn and AI-search work that tests it with real buyers. You get a strategy that is proven by qualified meetings, not only a slide deck.
+Q: What does a GTM consultant do?
+A: A GTM consultant helps a company decide which market and customer to target, how to position the product, which channels to use and how to measure success. GTM Managers also runs the outreach that tests the plan.
+Q: When should you hire a go-to-market consultant?
+A: Before entering a new market, launching a new product, or when founder-led sales has stalled and you need a repeatable channel.
+Q: What is the difference between a GTM consultant and a GTM agency?
+A: A consultant advises; an agency executes. GTM Managers does both: strategy from a senior GTM manager, and a team that runs the campaigns.
+
+### Account-based outreach (ABM)
+URL: https://gtmmanagers.com/account-based-outreach/
+Account-based outreach focuses outbound on a named list of target accounts instead of a broad market. GTM Managers researches each account, maps the buying committee, writes messages for each role, runs coordinated email and LinkedIn outreach and warm introductions, and books meetings. It suits B2B companies with high deal values and a defined list of companies they want to win.
+Q: What is account-based outreach?
+A: Outbound prospecting aimed at a named list of target companies, contacting several people in each account with messages researched for that account and role.
+Q: Is account-based outreach the same as ABM?
+A: It is the outbound part of account-based marketing (ABM). ABM can also include ads, events and content aimed at the same accounts; GTM Managers runs the outreach and meeting side.
+Q: How many accounts should an ABM list have?
+A: It depends on deal size and team capacity. Many B2B companies start with a few dozen top-tier accounts and a larger second tier with lighter personalisation.
+
 ## Regions
 
 ### B2B lead generation agency UK
@@ -258,6 +290,32 @@ Q: How do IT services firms get new clients beyond referrals?
 A: By running a consistent outbound program to well-defined buyers, timed by buying signals, and by being visible where buyers research providers. GTM Managers runs this and books qualified meetings.
 Q: Can outreach go out from our partners' profiles?
 A: Yes. LinkedIn outreach is written in your voice and sent from your profiles, with your approval.
+
+### Lead generation for startups
+URL: https://gtmmanagers.com/lead-generation-for-startups/
+GTM Managers helps B2B startups turn founder-led sales into a repeatable pipeline. We narrow the ideal customer, write outreach from the founder's voice, run email and LinkedIn outreach and warm introductions, publish pages AI assistants cite, and book qualified calls in the US, UK, Europe, Japan and the Middle East, so the founder spends time on calls rather than prospecting.
+Q: How do B2B startups get their first customers?
+A: Usually through the founder's network, targeted outbound to a narrow ideal customer, and warm introductions from investors and advisors. GTM Managers runs this as a system so it does not depend on the founder's spare time.
+Q: When should a startup outsource lead generation?
+A: Once the product works for a few customers and the founder can describe who buys it, but has no time or team to prospect consistently.
+Q: Can outreach go out under the founder's name?
+A: Yes. Founder-voice outreach often works best for startups. Every message is approved by you before it is sent.
+
+### Lead generation for fintech
+URL: https://gtmmanagers.com/lead-generation-for-fintech/
+GTM Managers runs B2B lead generation for fintech companies. We reach CFOs, finance operations, treasury, payments, risk and compliance leaders, lead with proof, security and regulatory readiness, run email and LinkedIn outreach you approve, and book qualified meetings with banks, fintechs and corporate finance teams in the US, UK, Europe, Japan and the Middle East.
+Q: How do fintech companies generate B2B leads?
+A: Through targeted outbound to finance, payments and risk leaders, warm introductions, partnerships and credible content. GTM Managers runs outbound and introductions and books qualified meetings.
+Q: Can you reach banks and financial institutions?
+A: Yes, with account-based outreach to named institutions and several roles in each, since bank deals involve buying committees.
+
+### Lead generation for cybersecurity
+URL: https://gtmmanagers.com/lead-generation-for-cybersecurity/
+GTM Managers runs lead generation for cybersecurity vendors and service providers. We reach CISOs, security architects and IT leaders with specific, evidence-based messages rather than fear, use signals such as new security leaders and hiring to time outreach, run email and LinkedIn you approve, and book qualified meetings in the US, UK, Europe, Japan and the Middle East.
+Q: How do cybersecurity companies get leads?
+A: Through targeted outbound to security leaders timed by buying signals, partnerships with MSPs and resellers, warm introductions and technical content. GTM Managers runs the outbound and introductions.
+Q: Do CISOs respond to cold email?
+A: Generic vendor email is widely ignored. Short, specific messages tied to a real trigger, sent to a well-defined list, perform far better than volume sending.
 
 ## Markets
 
@@ -604,6 +662,66 @@ Q: Is a GTM agency the same as a lead generation agency?
 A: They overlap. A lead generation agency focuses on booking meetings; a GTM agency also owns the market, buyer and positioning decisions that make those meetings worth having.
 Q: Can I use a GTM agency and a marketing agency together?
 A: Yes. Many companies use a marketing agency for brand and inbound and a GTM agency for outbound and market entry.
+
+### SDR vs BDR
+URL: https://gtmmanagers.com/guides/sdr-vs-bdr/
+An SDR (sales development representative) and a BDR (business development representative) both create sales meetings. Commonly, SDRs follow up and qualify inbound leads, while BDRs prospect outbound to companies that have not shown interest yet. Many companies use the titles interchangeably. Both hand qualified meetings to account executives, who run the sales process and close.
+Q: Is an SDR the same as a BDR?
+A: Often yes in practice; many companies use the titles interchangeably. Where they differ, SDRs usually handle inbound leads and BDRs handle outbound prospecting.
+Q: Which is more senior, SDR or BDR?
+A: Neither is inherently more senior. Both are usually entry or early-career sales roles that lead to account executive positions.
+Q: Can you outsource SDRs and BDRs?
+A: Yes. An outsourced SDR team, such as GTM Managers provides, runs prospecting, outreach and meeting booking for you.
+
+### How to define your ideal customer profile (ICP)
+URL: https://gtmmanagers.com/guides/ideal-customer-profile/
+An ideal customer profile (ICP) describes the companies most likely to buy, succeed with and stay with your product: industry, size, region, technology, situation and the roles that decide. Build it from your best existing customers, add the buying signals that show a need now, write it on one page, and test it with outreach. Revisit it every quarter.
+Q: What is an ICP in sales?
+A: An ideal customer profile: a description of the type of company that gets the most value from your product and is most likely to buy, used to decide which accounts to target.
+Q: What is the difference between ICP and target market?
+A: The target market is the broad group you could sell to. The ICP is the narrower subset most likely to buy and succeed, which outbound should focus on first.
+Q: How often should you update your ICP?
+A: Review it at least quarterly, and whenever win and loss data or replies from outreach show a pattern you did not expect.
+
+### B2B cold email templates
+URL: https://gtmmanagers.com/guides/b2b-cold-email-templates/
+Good B2B cold email templates are short, specific and about the buyer: a relevant reason for writing, one problem, one outcome with proof, and an easy question to answer. Use them as structures, not copy to paste. Fill each with a real trigger and a real result, send from a warmed separate domain, and follow up two or three times.
+Q: How long should a B2B cold email be?
+A: Short: usually under about 100 words, readable on a phone in a few seconds, with a single question at the end.
+Q: How many follow-ups should a cold email have?
+A: Two or three follow-ups spaced a few days apart are common. Each should add something new, and the sequence should stop as soon as someone replies or opts out.
+Q: Do cold email templates still work?
+A: Structures work; copied text does not. Templates perform when filled with a real trigger, a specific problem and true proof for a well-chosen list.
+
+### LinkedIn prospecting: messages and steps
+URL: https://gtmmanagers.com/guides/linkedin-prospecting/
+LinkedIn prospecting means finding decision-makers on LinkedIn and starting conversations with them. Set up a profile that speaks to your buyer, build a list by role and company, engage with their posts, send a short connection request with a real reason and no pitch, then follow up with something useful before asking for a call. Stay well within LinkedIn's usage limits.
+Q: What should a LinkedIn connection request say?
+A: A short, specific reason to connect, such as a post you read or a shared topic, without a sales pitch. Keep it to one or two sentences.
+Q: How many LinkedIn connection requests can I send?
+A: LinkedIn sets weekly invitation limits that it can change, and accounts that send too many or get many ignored requests can be restricted. Send a modest number of targeted requests rather than maximising volume.
+Q: Is LinkedIn or email better for B2B prospecting?
+A: They work best together. LinkedIn builds familiarity and reaches people who ignore email; email scales and carries more detail. Coordinate both on the same buyer.
+
+### Go-to-market plan template
+URL: https://gtmmanagers.com/guides/go-to-market-plan-template/
+A go-to-market plan template captures, on one page, the target market, ideal customer, problem and positioning, pricing, GTM motion, channels, launch timeline, owners and the metrics you will review weekly. Fill in each line with a specific answer, not a category. If a line cannot be answered, that is the first thing to work out before launch.
+Q: What should a go-to-market plan include?
+A: Target market, ideal customer profile, buyer roles, problem, positioning, pricing, GTM motion, channels, launch timeline, owners and weekly metrics.
+Q: What is the difference between a GTM strategy and a GTM plan?
+A: The strategy is the set of choices: market, customer, positioning and motion. The plan turns those choices into actions, owners, dates and metrics.
+Q: How long should a GTM plan be?
+A: One page is enough to align a team. Detail lives in supporting documents such as the ICP, messaging and campaign plans.
+
+### Fractional vs full-time GTM manager
+URL: https://gtmmanagers.com/guides/fractional-vs-full-time-gtm-manager/
+A fractional GTM manager works part-time or as an outsourced service; a full-time GTM manager is an employee. Fractional suits companies that need senior go-to-market experience quickly, want to prove a channel or market before hiring, or cannot yet justify a full salary. Full-time suits companies with a proven channel that needs constant, in-house ownership.
+Q: What is a fractional GTM manager?
+A: A senior go-to-market lead who works with a company part-time or through an agency, defining the buyer, choosing channels and running the work that creates pipeline.
+Q: Is a fractional GTM manager cheaper than a full-time hire?
+A: Usually the total cost is lower at the start because there is no recruitment, benefits or ramp time, but it depends on scope. GTM Managers scopes each engagement on a call.
+Q: Can a fractional GTM manager become full-time later?
+A: The role can; many companies hire in-house once a fractional engagement has proven the channel and documented the playbook.
 
 ## Company
 

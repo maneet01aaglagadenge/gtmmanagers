@@ -1496,6 +1496,379 @@ for _p in PAGES:
     elif _p["slug"] == "go-to-market-agency":
         _p["keywords"] += ", GTM managers, best GTM agency, go-to-market agency UK, go-to-market agency USA, go-to-market agency Europe"
 
+# ---------- Round 7: high-intent services, industries and how-to guides (2026-12-07) ----------
+R7 = "2026-12-07"
+MARKETS = "the US, UK, Europe, Japan and the Middle East"
+
+page(
+    slug="outsourced-sdr", group="Services", nav="Outsourced SDR services", published=R7,
+    title="Outsourced SDR Services: SDR-as-a-Service for B2B | GTM Managers",
+    desc="Outsourced SDR services for B2B companies: a managed sales development team that prospects, runs email and LinkedIn, handles replies and books qualified meetings.",
+    keywords="outsourced SDR, outsourced SDR services, SDR as a service, outsourced sales development, outsourced BDR, SDR agency, outsource cold calling and email, rent an SDR team",
+    eyebrow="Outsourced SDR",
+    h1='An SDR team, <span class="serif">without the hiring.</span>',
+    answer=f"GTM Managers provides outsourced SDR services: a managed sales development team, led by a named senior GTM manager, that defines your buyer, builds verified lists, runs email and LinkedIn outreach, handles replies and books qualified meetings into your calendar. You approve every message and own all data. It suits B2B companies selling into {MARKETS} that need pipeline without recruiting SDRs.",
+    sections=[
+        ("What an outsourced SDR team does", ul([
+            "<b>Research and lists</b>: accounts and contacts that match your ideal customer, verified before sending.",
+            "<b>Outreach</b>: email from separate warmed domains and LinkedIn from your team's profiles.",
+            "<b>Timing</b>: <a href=\"/guides/buying-signals/\">buying signals</a> such as hiring, funding and new leaders.",
+            "<b>Replies</b>: objections answered, interested buyers qualified, meetings booked in their time zone.",
+            "<b>Reporting</b>: qualified meetings and pipeline, logged in your CRM.",
+        ])),
+        ("Outsourced SDR vs hiring SDRs", table(["", "In-house SDRs", "Outsourced SDR team (GTM Managers)"], [
+            ["Start", "Recruit, onboard, ramp", "After buyer definition and domain warm-up"],
+            ["Management", "Your sales leader coaches daily", "A senior GTM manager runs it"],
+            ["Tools and data", "You buy and set up", "Included and set up in your name"],
+            ["Risk if someone leaves", "Pipeline stalls, knowledge leaves", "Team and playbook stay"],
+            ["You own", "The work your SDRs produce", "All domains, lists, leads and CRM records"]])
+            + "<p>Full comparison: <a href=\"/vs/in-house-sdr-team/\">GTM Managers vs an in-house SDR team</a>.</p>"),
+        ("What to look for in an outsourced SDR agency", ul([
+            "Whether they own the infrastructure or set it up in <i>your</i> name.",
+            "Whether you approve messages before they go out.",
+            "Whether they report qualified meetings rather than emails sent.",
+            "How they handle opt-outs and <a href=\"/guides/gdpr-cold-email/\">European email rules</a>.",
+            "Who actually runs your account, and how senior they are.",
+        ])),
+        ("How it runs", PROCESS),
+    ],
+    faq=[
+        ("What is an outsourced SDR?", "An outsourced SDR is a sales development representative supplied by an external company. They prospect, contact and qualify buyers and book meetings for your sales team, without you hiring or managing them."),
+        ("What is SDR as a service?", "SDR as a service is a managed sales development function bought as a service: people, process, data and tools. GTM Managers runs it with a named senior GTM manager and measures it on qualified meetings."),
+        ("Is outsourcing SDRs worth it?", "It is usually worth it when you need pipeline faster than you can hire, want to test a new market or segment, or lack someone to manage SDRs. It is less suited if you already have a strong, well-managed SDR team with capacity."),
+        ("Do outsourced SDRs make cold calls?", "GTM Managers focuses on email, LinkedIn, buying signals and warm introductions, which reach senior B2B buyers across time zones. Calls can be part of follow-up where they fit the market."),
+    ],
+    service="Outsourced SDR services",
+    related=["vs/in-house-sdr-team", "appointment-setting-agency", "guides/sdr-vs-bdr", "b2b-lead-generation-agency"],
+)
+
+page(
+    slug="gtm-consulting", group="Services", nav="GTM consulting", published=R7,
+    title="GTM Consulting: Go-To-Market Consultant for B2B | GTM Managers",
+    desc="Go-to-market consulting that does not stop at the plan: a senior GTM consultant defines your market, ICP, positioning and channels, then runs the outbound that proves it.",
+    keywords="GTM consulting, go-to-market consulting, GTM consultant, go-to-market consultant, GTM strategy consultant, B2B go-to-market consulting, GTM advisory, go-to-market consulting firm",
+    eyebrow="GTM consulting",
+    h1='GTM consulting that ends in <span class="serif">booked calls.</span>',
+    answer="GTM Managers offers go-to-market consulting with execution attached. A senior GTM consultant works with you on market choice, ideal customer profile, positioning, pricing logic and channel plan, then our team runs the outbound email, LinkedIn and AI-search work that tests it with real buyers. You get a strategy that is proven by qualified meetings, not only a slide deck.",
+    sections=[
+        ("What GTM consulting covers", ul([
+            "<b>Market selection</b>: which country or segment to start with, and why.",
+            "<b>Ideal customer profile</b>: companies, roles and buying signals (<a href=\"/guides/ideal-customer-profile/\">ICP guide</a>).",
+            "<b>Positioning and messaging</b>: problem, outcome, proof and differentiation.",
+            "<b>GTM motion and channels</b>: sales-led, product-led or marketing-led, and which channels first.",
+            "<b>Metrics</b>: what to review weekly and what counts as a qualified meeting.",
+        ])),
+        ("Consulting only vs consulting plus execution", table(["", "Strategy-only consultant", "GTM Managers"], [
+            ["Deliverable", "Strategy document and recommendations", "Strategy plus running campaigns"],
+            ["Proof", "Assumptions", "Replies and qualified meetings from real buyers"],
+            ["After the engagement", "Your team must execute", "A working channel and playbook you own"]])),
+        ("Typical engagements", ul([
+            "A European or Asian company entering the <a href=\"/us-market-entry/\">US</a> or <a href=\"/uk-market-entry/\">UK</a>.",
+            "A startup moving from founder-led sales to a repeatable channel.",
+            "An enterprise opening a new region or segment (<a href=\"/enterprise-lead-generation/\">enterprise</a>).",
+            "A product launch that needs pipeline in its first months.",
+        ])),
+        ("Planning templates", "<p>If you want to do it yourself first, use our <a href=\"/guides/go-to-market-plan-template/\">go-to-market plan template</a> and <a href=\"/guides/go-to-market-strategy/\">GTM strategy guide</a>.</p>"),
+    ],
+    faq=[
+        ("What does a GTM consultant do?", "A GTM consultant helps a company decide which market and customer to target, how to position the product, which channels to use and how to measure success. GTM Managers also runs the outreach that tests the plan."),
+        ("When should you hire a go-to-market consultant?", "Before entering a new market, launching a new product, or when founder-led sales has stalled and you need a repeatable channel."),
+        ("What is the difference between a GTM consultant and a GTM agency?", "A consultant advises; an agency executes. GTM Managers does both: strategy from a senior GTM manager, and a team that runs the campaigns."),
+    ],
+    service="Go-to-market consulting",
+    related=["go-to-market-agency", "hire-a-gtm-manager", "guides/go-to-market-plan-template", "guides/go-to-market-strategy"],
+)
+
+page(
+    slug="account-based-outreach", group="Services", nav="Account-based outreach (ABM)", published=R7,
+    title="Account-Based Outreach & ABM Outbound Agency | GTM Managers",
+    desc="Account-based outreach for B2B: a named list of target accounts, several decision-makers per account, researched messages on email and LinkedIn, and meetings with buying committees.",
+    keywords="account-based outreach, ABM outbound, account-based marketing agency, ABM agency, account-based selling, target account outreach, multi-threading outreach, enterprise ABM",
+    eyebrow="Account-based outreach",
+    h1='Every account you want, <span class="serif">one by one.</span>',
+    answer="Account-based outreach focuses outbound on a named list of target accounts instead of a broad market. GTM Managers researches each account, maps the buying committee, writes messages for each role, runs coordinated email and LinkedIn outreach and warm introductions, and books meetings. It suits B2B companies with high deal values and a defined list of companies they want to win.",
+    sections=[
+        ("How account-based outreach works", ol([
+            "<b>Choose the accounts</b>: tiered by fit and value, usually a few dozen to a few hundred.",
+            "<b>Map the buying committee</b>: economic buyer, champion, technical evaluator, procurement.",
+            "<b>Research</b>: priorities, recent news, hiring and public statements per account.",
+            "<b>Coordinate outreach</b>: role-specific messages on email and LinkedIn, plus <a href=\"/network-led-outreach/\">warm introductions</a> where they exist.",
+            "<b>Meet and expand</b>: meetings booked, then more contacts in the same account.",
+        ])),
+        ("Account-based vs volume outbound", table(["", "Volume outbound", "Account-based outreach"], [
+            ["Target", "A segment of many companies", "A named list of accounts"],
+            ["Personalisation", "By segment and role", "By account and person"],
+            ["Contacts per company", "Usually one or two", "Several across the buying committee"],
+            ["Best for", "Mid-market and smaller deals", "Enterprise and high-value deals"]])),
+        ("Where it works best", "<p>Enterprise software, IT services, industrial suppliers and any business where one customer is worth a lot. See <a href=\"/enterprise-lead-generation/\">enterprise lead generation</a>.</p>"),
+    ],
+    faq=[
+        ("What is account-based outreach?", "Outbound prospecting aimed at a named list of target companies, contacting several people in each account with messages researched for that account and role."),
+        ("Is account-based outreach the same as ABM?", "It is the outbound part of account-based marketing (ABM). ABM can also include ads, events and content aimed at the same accounts; GTM Managers runs the outreach and meeting side."),
+        ("How many accounts should an ABM list have?", "It depends on deal size and team capacity. Many B2B companies start with a few dozen top-tier accounts and a larger second tier with lighter personalisation."),
+    ],
+    service="Account-based outreach",
+    related=["enterprise-lead-generation", "network-led-outreach", "guides/ideal-customer-profile", "guides/buying-signals"],
+)
+
+industry("lead-generation-for-startups", "Lead generation for startups",
+         "B2B Lead Generation for Startups: From Founder-Led Sales to Pipeline",
+         "Lead generation for B2B startups: move beyond founder-led sales with outbound email, LinkedIn, warm intros and AI search that book qualified calls.",
+         "lead generation for startups, B2B startup lead generation, startup go-to-market, startup outbound, how startups get first customers, founder-led sales, startup sales outsourcing",
+         'Beyond founder-led <span class="serif">sales.</span>',
+         f"GTM Managers helps B2B startups turn founder-led sales into a repeatable pipeline. We narrow the ideal customer, write outreach from the founder's voice, run email and LinkedIn outreach and warm introductions, publish pages AI assistants cite, and book qualified calls in {MARKETS}, so the founder spends time on calls rather than prospecting.",
+         ["Early adopters with the exact problem you solve.", "Decision-makers at companies like your first happy customers.", "Investors' and advisors' networks, through warm introductions."],
+         ["Founder voice: early buyers respond to founders, so outreach is written for and sent from the founder's profile.", "One market and one buyer first; expand only after the channel works.", "Learn from every reply: objections shape positioning and product.", "Cheap credibility: comparison pages, a clear about page and accurate AI-assistant answers."],
+         [("How do B2B startups get their first customers?", "Usually through the founder's network, targeted outbound to a narrow ideal customer, and warm introductions from investors and advisors. GTM Managers runs this as a system so it does not depend on the founder's spare time."),
+          ("When should a startup outsource lead generation?", "Once the product works for a few customers and the founder can describe who buys it, but has no time or team to prospect consistently."),
+          ("Can outreach go out under the founder's name?", "Yes. Founder-voice outreach often works best for startups. Every message is approved by you before it is sent.")])
+
+industry("lead-generation-for-fintech", "Lead generation for fintech",
+         "Fintech Lead Generation Agency: B2B Outbound for Financial Technology",
+         "B2B lead generation for fintech companies: reach finance leaders, banks and payment teams with compliant, credible outreach that books qualified meetings.",
+         "fintech lead generation, fintech marketing agency, B2B fintech outbound, sell to banks, sell to CFOs, payments lead generation, regtech lead generation, fintech go-to-market",
+         'Credible outreach for <span class="serif">fintech.</span>',
+         f"GTM Managers runs B2B lead generation for fintech companies. We reach CFOs, finance operations, treasury, payments, risk and compliance leaders, lead with proof, security and regulatory readiness, run email and LinkedIn outreach you approve, and book qualified meetings with banks, fintechs and corporate finance teams in {MARKETS}.",
+         ["CFOs, controllers, treasury and finance operations leaders.", "Heads of payments, risk, compliance and fraud.", "Banks, lenders, insurers, payment companies and other fintechs."],
+         ["Trust first: security certifications, regulatory status and reference customers in the first messages.", "Precise language: finance buyers punish vague claims.", "Longer cycles: plan for several stakeholders, including risk and procurement.", "Country-specific rules for B2B email; see <a href=\"/guides/gdpr-cold-email/\">GDPR and cold email</a>."],
+         [("How do fintech companies generate B2B leads?", "Through targeted outbound to finance, payments and risk leaders, warm introductions, partnerships and credible content. GTM Managers runs outbound and introductions and books qualified meetings."),
+          ("Can you reach banks and financial institutions?", "Yes, with account-based outreach to named institutions and several roles in each, since bank deals involve buying committees.")])
+
+industry("lead-generation-for-cybersecurity", "Lead generation for cybersecurity",
+         "Cybersecurity Lead Generation: Outbound to CISOs and Security Teams",
+         "B2B lead generation for cybersecurity companies: reach CISOs and security leaders with specific, non-alarmist outreach and book qualified meetings.",
+         "cybersecurity lead generation, cybersecurity marketing agency, sell to CISOs, security vendor outbound, cybersecurity go-to-market, infosec lead generation, MSSP lead generation",
+         'Get past the CISO\'s <span class="serif">inbox.</span>',
+         f"GTM Managers runs lead generation for cybersecurity vendors and service providers. We reach CISOs, security architects and IT leaders with specific, evidence-based messages rather than fear, use signals such as new security leaders and hiring to time outreach, run email and LinkedIn you approve, and book qualified meetings in {MARKETS}.",
+         ["CISOs, heads of security and security architects.", "CIOs, CTOs and IT directors at companies without a dedicated security team.", "Risk, compliance and audit leaders."],
+         ["Specific over scary: name the problem and the outcome; avoid fear-based claims.", "Proof that matters to security buyers: integrations, certifications and comparable customers.", "Signals: a new CISO, security hiring, audits and compliance deadlines.", "Peer credibility: warm introductions and practitioner-to-practitioner messaging."],
+         [("How do cybersecurity companies get leads?", "Through targeted outbound to security leaders timed by buying signals, partnerships with MSPs and resellers, warm introductions and technical content. GTM Managers runs the outbound and introductions."),
+          ("Do CISOs respond to cold email?", "Generic vendor email is widely ignored. Short, specific messages tied to a real trigger, sent to a well-defined list, perform far better than volume sending.")])
+
+page(
+    slug="guides/sdr-vs-bdr", group="Guides", nav="SDR vs BDR", published=R7,
+    title="SDR vs BDR: Differences, Roles and Which You Need",
+    desc="SDR vs BDR explained: sales development reps qualify inbound leads, business development reps prospect outbound. How the roles differ and which one your company needs.",
+    keywords="SDR vs BDR, SDR and BDR difference, what is an SDR, what is a BDR, sales development representative, business development representative, SDR meaning, BDR meaning",
+    eyebrow="Guide",
+    h1='SDR vs BDR: what\'s the <span class="serif">difference?</span>',
+    answer="An SDR (sales development representative) and a BDR (business development representative) both create sales meetings. Commonly, SDRs follow up and qualify inbound leads, while BDRs prospect outbound to companies that have not shown interest yet. Many companies use the titles interchangeably. Both hand qualified meetings to account executives, who run the sales process and close.",
+    sections=[
+        ("Side by side", table(["", "SDR", "BDR"], [
+            ["Full title", "Sales development representative", "Business development representative"],
+            ["Typical lead source", "Inbound: demo requests, sign-ups, content downloads", "Outbound: target accounts that have not engaged"],
+            ["Main activity", "Fast follow-up and qualification", "Research, cold email, LinkedIn, calls"],
+            ["Measured on", "Speed to lead, qualified meetings", "Meetings booked, pipeline created"],
+            ["Hands off to", "Account executive", "Account executive"]])
+            + "<p>Definitions vary by company; always read the job description.</p>"),
+        ("Which do you need?", ul([
+            "<b>Plenty of inbound, slow follow-up</b>: an SDR function.",
+            "<b>Little inbound, clear target accounts</b>: a BDR or outbound function.",
+            "<b>Neither the volume nor the manager to justify hires</b>: an <a href=\"/outsourced-sdr/\">outsourced SDR team</a>.",
+        ])),
+        ("Where a GTM manager fits", "<p>SDRs and BDRs execute; a <a href=\"/gtm-manager/\">GTM manager</a> decides who to target, what to say and which channels to run. Small companies often need the strategy and the execution together.</p>"),
+    ],
+    faq=[
+        ("Is an SDR the same as a BDR?", "Often yes in practice; many companies use the titles interchangeably. Where they differ, SDRs usually handle inbound leads and BDRs handle outbound prospecting."),
+        ("Which is more senior, SDR or BDR?", "Neither is inherently more senior. Both are usually entry or early-career sales roles that lead to account executive positions."),
+        ("Can you outsource SDRs and BDRs?", "Yes. An outsourced SDR team, such as GTM Managers provides, runs prospecting, outreach and meeting booking for you."),
+    ],
+    related=["outsourced-sdr", "vs/in-house-sdr-team", "guides/what-is-outbound-lead-generation", "gtm-manager"],
+)
+
+page(
+    slug="guides/ideal-customer-profile", group="Guides", nav="How to define your ideal customer profile (ICP)", published=R7,
+    title="Ideal Customer Profile (ICP): How to Define One, With Template",
+    desc="How to define a B2B ideal customer profile (ICP) in five steps, with a fill-in template, examples, the difference between ICP and buyer persona, and common mistakes.",
+    keywords="ideal customer profile, ICP, how to define ICP, ICP template, B2B ICP example, ICP vs buyer persona, what is an ICP in sales, ideal customer profile template",
+    eyebrow="Guide",
+    h1='How to define your ideal <span class="serif">customer profile.</span>',
+    answer="An ideal customer profile (ICP) describes the companies most likely to buy, succeed with and stay with your product: industry, size, region, technology, situation and the roles that decide. Build it from your best existing customers, add the buying signals that show a need now, write it on one page, and test it with outreach. Revisit it every quarter.",
+    sections=[
+        ("Five steps", ol([
+            "<b>List your best customers</b>: fastest to close, happiest, most profitable, least likely to leave.",
+            "<b>Find what they share</b>: industry, size, region, tech stack, growth stage, business model.",
+            "<b>Name the trigger</b>: what was happening when they bought? New leader, funding, hiring, a regulation, a failed tool.",
+            "<b>Map the buyers</b>: who signs, who champions, who evaluates, who can block.",
+            "<b>Write exclusions</b>: who looks like a fit but is not, and why.",
+        ])),
+        ("ICP template", table(["Field", "Your answer"], [
+            ["Industry / vertical", ""], ["Company size (employees or revenue)", ""], ["Regions / countries", ""],
+            ["Technology or setup they use", ""], ["Trigger events (buying signals)", ""], ["Problem they have", ""],
+            ["Economic buyer (role)", ""], ["Champion and evaluators (roles)", ""], ["Disqualifiers", ""]])),
+        ("Example", "<p><b>ICP for a logistics software company entering the US:</b> third-party logistics and distribution companies with 200-2,000 employees in the US, running a legacy warehouse system, recently hiring operations leaders or opening a facility. Buyer: VP of operations; champion: warehouse or site director; evaluator: IT. Disqualify: companies under 50 staff or with a recent full system replacement.</p>"),
+        ("ICP vs buyer persona", table(["", "ICP", "Buyer persona"], [
+            ["Describes", "The company", "The person"],
+            ["Used for", "Which accounts to target", "What to say to each role"],
+            ["Example", "200-2,000 person 3PLs in the US", "VP of operations, measured on cost per order"]])),
+        ("Common mistakes", ul([
+            "An ICP so broad it describes everyone.",
+            "Built from hopes, not from the customers who actually succeeded.",
+            "No trigger, so outreach reaches the right company at the wrong time.",
+            "Never updated after the market replies.",
+        ]) + "<p>Next: turn the ICP into a list and timing with <a href=\"/guides/buying-signals/\">buying signals</a>, then a <a href=\"/guides/go-to-market-plan-template/\">GTM plan</a>.</p>"),
+    ],
+    faq=[
+        ("What is an ICP in sales?", "An ideal customer profile: a description of the type of company that gets the most value from your product and is most likely to buy, used to decide which accounts to target."),
+        ("What is the difference between ICP and target market?", "The target market is the broad group you could sell to. The ICP is the narrower subset most likely to buy and succeed, which outbound should focus on first."),
+        ("How often should you update your ICP?", "Review it at least quarterly, and whenever win and loss data or replies from outreach show a pattern you did not expect."),
+    ],
+    related=["guides/buying-signals", "guides/go-to-market-plan-template", "account-based-outreach", "guides/go-to-market-strategy"],
+)
+
+page(
+    slug="guides/b2b-cold-email-templates", group="Guides", nav="B2B cold email templates", published=R7,
+    title="B2B Cold Email Templates That Get Replies (With Examples)",
+    desc="Six B2B cold email templates for first touch, buying signals, referrals, follow-ups and breakup emails, with examples and the rules that make them work.",
+    keywords="B2B cold email templates, cold email templates, cold email examples, sales email templates, cold outreach templates, follow-up email template, B2B prospecting email examples",
+    eyebrow="Guide",
+    h1='B2B cold email templates that <span class="serif">get replies.</span>',
+    answer="Good B2B cold email templates are short, specific and about the buyer: a relevant reason for writing, one problem, one outcome with proof, and an easy question to answer. Use them as structures, not copy to paste. Fill each with a real trigger and a real result, send from a warmed separate domain, and follow up two or three times.",
+    sections=[
+        ("1. The trigger email", "<pre>Subject: {trigger}\n\nHi {first name},\n\nSaw {company} {trigger: is hiring 3 SDRs / opened a Dallas office}.\nTeams in that spot usually {problem}.\n\nWe helped {similar company} {result}.\n\nWorth a 20-minute look at how?\n\n{name}</pre>"),
+        ("2. The problem-first email", "<pre>Subject: {problem}, {company}?\n\nHi {first name},\n\nMost {role}s at {company type} tell us {problem in their words}.\n\nWe {how you fix it} so {outcome}.\n\nIs that on your list this quarter?</pre>"),
+        ("3. The referral or warm email", "<pre>Subject: {mutual contact} suggested I reach out\n\nHi {first name},\n\n{Mutual contact} mentioned you are looking at {topic}.\nWe recently {relevant result} for {similar company}.\n\nOpen to a short call next week?</pre>"),
+        ("4. Follow-up with new value", "<pre>Subject: Re: {original subject}\n\nHi {first name}, one more thing: {useful insight, short case or resource}.\nHappy to send more detail if useful.</pre>"),
+        ("5. The one-line follow-up", "<pre>Hi {first name}, is {problem} a priority for {company} this quarter, or should I check back later?</pre>"),
+        ("6. The breakup email", "<pre>Subject: Closing the loop\n\nHi {first name}, I will stop here. If {problem} becomes a priority, reply any time and I will send what we did for {similar company}.</pre>"),
+        ("Rules that make templates work", ul([
+            "Under about 100 words; one ask.",
+            "A real trigger or reason, not fake personalisation.",
+            "Proof that is true and checkable.",
+            "Plain text, no images or tracking-heavy links in the first email.",
+            "Separate, warmed sending domains (<a href=\"/guides/email-warmup/\">warm-up guide</a>) and authentication (<a href=\"/guides/cold-email-deliverability/\">deliverability guide</a>).",
+            "An easy opt-out, and the rules of each country (<a href=\"/guides/gdpr-cold-email/\">GDPR guide</a>).",
+        ]) + "<p>More on writing: <a href=\"/guides/cold-email-copywriting/\">cold email copywriting</a>.</p>"),
+    ],
+    faq=[
+        ("How long should a B2B cold email be?", "Short: usually under about 100 words, readable on a phone in a few seconds, with a single question at the end."),
+        ("How many follow-ups should a cold email have?", "Two or three follow-ups spaced a few days apart are common. Each should add something new, and the sequence should stop as soon as someone replies or opts out."),
+        ("Do cold email templates still work?", "Structures work; copied text does not. Templates perform when filled with a real trigger, a specific problem and true proof for a well-chosen list."),
+    ],
+    related=["guides/cold-email-copywriting", "cold-email-agency", "guides/buying-signals", "guides/cold-email-deliverability"],
+)
+
+page(
+    slug="guides/linkedin-prospecting", group="Guides", nav="LinkedIn prospecting: messages and steps", published=R7,
+    title="LinkedIn Prospecting: Steps, Connection Messages and Examples",
+    desc="How to prospect on LinkedIn for B2B: profile set-up, finding buyers, connection request and follow-up message examples, and the limits to respect.",
+    keywords="LinkedIn prospecting, LinkedIn outreach, LinkedIn connection request message, LinkedIn prospecting messages, LinkedIn sales prospecting, LinkedIn message templates, B2B LinkedIn outreach",
+    eyebrow="Guide",
+    h1='LinkedIn prospecting, <span class="serif">step by step.</span>',
+    answer="LinkedIn prospecting means finding decision-makers on LinkedIn and starting conversations with them. Set up a profile that speaks to your buyer, build a list by role and company, engage with their posts, send a short connection request with a real reason and no pitch, then follow up with something useful before asking for a call. Stay well within LinkedIn's usage limits.",
+    sections=[
+        ("Steps", ol([
+            "<b>Fix the profile</b>: headline about the buyer's outcome, a clear about section, recent posts.",
+            "<b>Build the list</b>: roles, company size, region and buying signals from your <a href=\"/guides/ideal-customer-profile/\">ICP</a>.",
+            "<b>Warm up</b>: follow and comment on a prospect's posts before connecting.",
+            "<b>Connect</b>: a short note with a reason, no pitch.",
+            "<b>Follow up</b>: value first (an insight, a relevant example), then a light ask.",
+            "<b>Combine with email</b>: the same buyer on two channels, coordinated, not duplicated.",
+        ])),
+        ("Connection request examples", "<pre>Hi {first name}, enjoyed your post on {topic}. I work with {role}s at {company type} on {problem}; would be good to connect.</pre><pre>Hi {first name}, noticed {company} is {trigger}. I spend my days on {topic} with similar teams. Happy to connect.</pre>"),
+        ("Follow-up after connecting", "<pre>Thanks for connecting, {first name}. We just helped {similar company} {result}. If {problem} is on your radar, happy to share how. If not, no worries.</pre>"),
+        ("What to avoid", ul([
+            "Pitching in the connection request.",
+            "Long messages and automated-looking sequences.",
+            "Sending more invitations or messages than LinkedIn's limits allow; accounts can be restricted.",
+            "Tools that break LinkedIn's terms of use.",
+        ])),
+        ("Done for you", "<p>GTM Managers runs <a href=\"/linkedin-outreach-agency/\">LinkedIn outreach</a> written in your voice and sent from your profile, with your approval.</p>"),
+    ],
+    faq=[
+        ("What should a LinkedIn connection request say?", "A short, specific reason to connect, such as a post you read or a shared topic, without a sales pitch. Keep it to one or two sentences."),
+        ("How many LinkedIn connection requests can I send?", "LinkedIn sets weekly invitation limits that it can change, and accounts that send too many or get many ignored requests can be restricted. Send a modest number of targeted requests rather than maximising volume."),
+        ("Is LinkedIn or email better for B2B prospecting?", "They work best together. LinkedIn builds familiarity and reaches people who ignore email; email scales and carries more detail. Coordinate both on the same buyer."),
+    ],
+    related=["linkedin-outreach-agency", "guides/b2b-cold-email-templates", "guides/ideal-customer-profile", "network-led-outreach"],
+)
+
+page(
+    slug="guides/go-to-market-plan-template", group="Guides", nav="Go-to-market plan template", published=R7,
+    title="Go-To-Market Plan Template: One-Page GTM Plan for B2B",
+    desc="A one-page go-to-market plan template for B2B: market, ICP, positioning, motion, channels, launch timeline, owners and metrics, with a filled-in example.",
+    keywords="go-to-market plan template, GTM plan template, GTM template, go-to-market plan example, B2B GTM plan, one-page GTM plan, product launch plan template, GTM checklist",
+    eyebrow="Template",
+    h1='A one-page go-to-market <span class="serif">plan.</span>',
+    answer="A go-to-market plan template captures, on one page, the target market, ideal customer, problem and positioning, pricing, GTM motion, channels, launch timeline, owners and the metrics you will review weekly. Fill in each line with a specific answer, not a category. If a line cannot be answered, that is the first thing to work out before launch.",
+    sections=[
+        ("The template", table(["Section", "Question to answer", "Example"], [
+            ["Market", "Which one country or segment first?", "UK, mid-market logistics"],
+            ["ICP", "Which companies, and what triggers a need?", "200-2,000 staff, new operations leader"],
+            ["Buyer", "Who signs, who champions?", "COO signs; site director champions"],
+            ["Problem", "What hurts, in their words?", "Missed delivery windows cost key accounts"],
+            ["Positioning", "Outcome, proof, why you", "Fewer late deliveries; proven with two EU customers"],
+            ["Pricing", "How is it priced and packaged?", "Annual subscription per site"],
+            ["Motion", "Sales-led, product-led or marketing-led?", "Sales-led"],
+            ["Channels", "Which one or two first?", "Outbound email + LinkedIn; partners later"],
+            ["Timeline", "What happens in weeks 1-4, 5-8, 9-12?", "Set-up; launch; refine and scale"],
+            ["Owners", "Who is responsible for each part?", "GTM manager; sales lead; marketing"],
+            ["Metrics", "What do you review weekly?", "Replies, qualified meetings, pipeline"]])),
+        ("90-day outline", ol([
+            "<b>Weeks 1-4</b>: confirm ICP and positioning, build lists, set up and warm sending domains, write sequences.",
+            "<b>Weeks 5-8</b>: launch to the first segment, handle replies, book meetings, log objections.",
+            "<b>Weeks 9-12</b>: refine messaging and lists, double down on what books meetings, plan the next channel or market.",
+        ])),
+        ("Related tools", "<p>Start with the <a href=\"/guides/ideal-customer-profile/\">ICP template</a>, then the <a href=\"/guides/go-to-market-strategy/\">GTM strategy guide</a>. If you want it planned and run for you, see <a href=\"/gtm-consulting/\">GTM consulting</a>.</p>"),
+    ],
+    faq=[
+        ("What should a go-to-market plan include?", "Target market, ideal customer profile, buyer roles, problem, positioning, pricing, GTM motion, channels, launch timeline, owners and weekly metrics."),
+        ("What is the difference between a GTM strategy and a GTM plan?", "The strategy is the set of choices: market, customer, positioning and motion. The plan turns those choices into actions, owners, dates and metrics."),
+        ("How long should a GTM plan be?", "One page is enough to align a team. Detail lives in supporting documents such as the ICP, messaging and campaign plans."),
+    ],
+    related=["guides/go-to-market-strategy", "guides/ideal-customer-profile", "gtm-consulting", "gtm-manager"],
+)
+
+page(
+    slug="guides/fractional-vs-full-time-gtm-manager", group="Guides", nav="Fractional vs full-time GTM manager", published=R7,
+    title="Fractional vs Full-Time GTM Manager: Which Should You Hire?",
+    desc="Fractional vs full-time GTM manager: cost structure, speed, control and risk compared, and how to decide which fits your company's stage.",
+    keywords="fractional GTM manager, fractional vs full-time GTM, fractional go-to-market, fractional head of growth, fractional CMO vs GTM, part-time GTM manager, outsourced GTM manager",
+    eyebrow="Guide",
+    h1='Fractional or full-time GTM <span class="serif">manager?</span>',
+    answer="A fractional GTM manager works part-time or as an outsourced service; a full-time GTM manager is an employee. Fractional suits companies that need senior go-to-market experience quickly, want to prove a channel or market before hiring, or cannot yet justify a full salary. Full-time suits companies with a proven channel that needs constant, in-house ownership.",
+    sections=[
+        ("Compared", table(["", "Fractional", "Full-time"], [
+            ["Cost structure", "Service fee, no recruitment or benefits", "Salary, benefits, recruiting, tools"],
+            ["Speed to start", "Weeks", "Months to recruit and ramp"],
+            ["Seniority", "Often senior, with several past launches", "Depends on what you can hire"],
+            ["Execution capacity", "With an agency, a team runs the channels", "One person, unless you add SDRs"],
+            ["Best stage", "Proving a channel or new market", "Scaling a proven motion"]])),
+        ("Choose fractional when", ul([
+            "Founder-led sales has stalled and you need a repeatable channel.",
+            "You are testing a new country or segment.",
+            "You want results before committing to a senior hire.",
+        ])),
+        ("Choose full-time when", ul([
+            "A channel already works and needs daily ownership.",
+            "GTM spans many teams that need an internal leader.",
+            "You can recruit and manage a senior hire well.",
+        ]) + "<p>Many companies do both in sequence: fractional to prove it, then hire with a written playbook. See <a href=\"/hire-a-gtm-manager/\">hire a GTM manager</a>.</p>"),
+    ],
+    faq=[
+        ("What is a fractional GTM manager?", "A senior go-to-market lead who works with a company part-time or through an agency, defining the buyer, choosing channels and running the work that creates pipeline."),
+        ("Is a fractional GTM manager cheaper than a full-time hire?", "Usually the total cost is lower at the start because there is no recruitment, benefits or ramp time, but it depends on scope. GTM Managers scopes each engagement on a call."),
+        ("Can a fractional GTM manager become full-time later?", "The role can; many companies hire in-house once a fractional engagement has proven the channel and documented the playbook."),
+    ],
+    related=["hire-a-gtm-manager", "gtm-manager", "gtm-consulting", "guides/what-is-a-gtm-manager"],
+)
+
+for _p in PAGES:
+    if _p["slug"] in ("lead-generation-for-startups", "lead-generation-for-fintech", "lead-generation-for-cybersecurity"):
+        _p["published"] = R7
+    elif _p["slug"] == "hire-a-gtm-manager":
+        _p["related"] = ["gtm-manager", "guides/fractional-vs-full-time-gtm-manager", "gtm-consulting", "guides/what-is-a-gtm-manager"]
+    elif _p["slug"] == "vs/in-house-sdr-team":
+        _p["related"] = ["outsourced-sdr", "guides/sdr-vs-bdr", "appointment-setting-agency", "b2b-lead-generation-agency"]
+    elif _p["slug"] == "enterprise-lead-generation":
+        _p["related"] = ["account-based-outreach", "network-led-outreach", "b2b-lead-generation-agency", "go-to-market-agency"]
+    elif _p["slug"] == "guides/cold-email-copywriting":
+        _p["related"] = ["guides/b2b-cold-email-templates", "cold-email-agency", "guides/cold-email-deliverability", "guides/buying-signals"]
+    elif _p["slug"] == "linkedin-outreach-agency":
+        _p["related"] = ["guides/linkedin-prospecting", "network-led-outreach", "cold-email-agency", "b2b-lead-generation-agency"]
+    elif _p["slug"] == "guides/go-to-market-strategy":
+        _p["related"] = ["guides/go-to-market-plan-template", "guides/ideal-customer-profile", "gtm-consulting", "gtm-manager"]
+
 # ---------- Round 5: entity and AI-search pages (added 2026-12-05) ----------
 GLOSSARY = [
     ("Go-to-market (GTM)", "The plan and day-to-day work that take a product to the buyers who will pay for it: market, ideal customer, positioning, channels, pricing and sales.", "/guides/what-is-gtm/"),
@@ -1506,7 +1879,11 @@ GLOSSARY = [
     ("GTM agency", "An outside team that plans and runs a company's go-to-market, typically measured on qualified meetings and pipeline.", "/go-to-market-agency/"),
     ("GTM motion", "The main route to revenue: sales-led, product-led or marketing-led.", "/guides/go-to-market-strategy/"),
     ("GTM engineer", "A technical role that builds data, enrichment and automation workflows for outbound.", "/vs/clay/"),
-    ("Ideal customer profile (ICP)", "The description of the companies and roles most likely to buy and succeed with a product.", "/guides/go-to-market-strategy/"),
+    ("Ideal customer profile (ICP)", "The description of the companies and roles most likely to buy and succeed with a product.", "/guides/ideal-customer-profile/"),
+    ("BDR (business development representative)", "A salesperson who prospects outbound to companies that have not yet shown interest, and books meetings for account executives.", "/guides/sdr-vs-bdr/"),
+    ("Outsourced SDR", "A sales development function supplied by an external company: prospecting, outreach, reply handling and meeting booking.", "/outsourced-sdr/"),
+    ("Account-based outreach", "Outbound aimed at a named list of target accounts, contacting several members of each buying committee with researched messages.", "/account-based-outreach/"),
+    ("Fractional GTM manager", "A senior go-to-market lead who works part-time or through an agency rather than as a full-time employee.", "/guides/fractional-vs-full-time-gtm-manager/"),
     ("Outbound lead generation", "Contacting potential buyers first, through cold email, LinkedIn, calls and introductions, and booking meetings with those who reply.", "/guides/what-is-outbound-lead-generation/"),
     ("Inbound lead generation", "Attracting buyers who find you through search, AI search, content, ads and referrals.", "/guides/what-is-outbound-lead-generation/"),
     ("SDR (sales development representative)", "A salesperson who prospects and books meetings for account executives.", "/vs/in-house-sdr-team/"),
@@ -1751,7 +2128,7 @@ def render(p):
 '''
 
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
-CHANGED = {"guides/what-is-a-gtm-manager", "guides/what-is-gtm", "glossary", "resources"}
+CHANGED = {"guides/what-is-a-gtm-manager", "guides/what-is-gtm", "glossary", "resources", "hire-a-gtm-manager", "vs/in-house-sdr-team", "enterprise-lead-generation", "guides/cold-email-copywriting", "linkedin-outreach-agency", "guides/go-to-market-strategy"}
 
 def build():
     for p in PAGES:

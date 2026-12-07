@@ -30,6 +30,9 @@ Key facts:
 - [Hire a GTM manager](https://gtmmanagers.com/hire-a-gtm-manager/): Hire a senior GTM manager without a full-time hire: a fractional go-to-market manager who runs outbound, LinkedIn and AI search and books qualified calls.
 - [Enterprise lead generation](https://gtmmanagers.com/enterprise-lead-generation/): Enterprise lead generation across the US, UK, Europe, Japan and the Middle East: account-based, multi-threaded, warm-intro outreach with no spam.
 - [Network-led outreach & warm introductions](https://gtmmanagers.com/network-led-outreach/): Network-led outreach: we map mutual connections and partners to your target accounts and layer warm introductions over email and LinkedIn for more replies.
+- [Outsourced SDR services](https://gtmmanagers.com/outsourced-sdr/): Outsourced SDR services for B2B companies: a managed sales development team that prospects, runs email and LinkedIn, handles replies and books qualified meetings.
+- [GTM consulting](https://gtmmanagers.com/gtm-consulting/): Go-to-market consulting that does not stop at the plan: a senior GTM consultant defines your market, ICP, positioning and channels, then runs the outbound that proves it.
+- [Account-based outreach (ABM)](https://gtmmanagers.com/account-based-outreach/): Account-based outreach for B2B: a named list of target accounts, several decision-makers per account, researched messages on email and LinkedIn, and meetings with buying committees.
 
 ## Regions
 - [B2B lead generation agency UK](https://gtmmanagers.com/b2b-lead-generation-uk/): UK B2B lead generation agency: outbound email, LinkedIn and AI search within PECR and UK GDPR, booking qualified calls in the UK, Europe and the US.
@@ -42,6 +45,9 @@ Key facts:
 - [Lead generation for AI companies](https://gtmmanagers.com/lead-generation-for-ai-companies/): Go-to-market and lead generation for AI startups and AI product companies: reach buyers who are evaluating AI, earn trust quickly and book qualified calls.
 - [Lead generation for manufacturers & exporters](https://gtmmanagers.com/lead-generation-for-manufacturers/): Lead generation for manufacturers and exporters: find importers, distributors and procurement teams in the US, UK, Japan and Middle East, and meet them.
 - [Lead generation for IT & professional services](https://gtmmanagers.com/lead-generation-for-it-services/): Outbound lead generation for IT services, consulting and professional services firms: reach the executives who buy, start conversations and book qualified meetings.
+- [Lead generation for startups](https://gtmmanagers.com/lead-generation-for-startups/): Lead generation for B2B startups: move beyond founder-led sales with outbound email, LinkedIn, warm intros and AI search that book qualified calls.
+- [Lead generation for fintech](https://gtmmanagers.com/lead-generation-for-fintech/): B2B lead generation for fintech companies: reach finance leaders, banks and payment teams with compliant, credible outreach that books qualified meetings.
+- [Lead generation for cybersecurity](https://gtmmanagers.com/lead-generation-for-cybersecurity/): B2B lead generation for cybersecurity companies: reach CISOs and security leaders with specific, non-alarmist outreach and book qualified meetings.
 
 ## Markets
 - [US market entry](https://gtmmanagers.com/us-market-entry/): Enter the US market with outbound email, LinkedIn and AI search run by a GTM manager. Short sequences, proof up front, and calls booked in ET, CT and PT.
@@ -80,6 +86,12 @@ Key facts:
 - [What is outbound lead generation?](https://gtmmanagers.com/guides/what-is-outbound-lead-generation/): Outbound lead generation explained: what it is, how it differs from inbound, the channels it uses, how to measure it and when to run it yourself or outsource it.
 - [How lead generation agencies charge](https://gtmmanagers.com/guides/lead-generation-agency-pricing/): How B2B lead generation and outbound agencies price their work (retainer, pay-per-meeting, hybrid), what is usually included, and how to compare quotes fairly.
 - [GTM agency vs marketing agency](https://gtmmanagers.com/guides/gtm-agency-vs-marketing-agency/): What a go-to-market agency does compared with a marketing agency and a lead generation agency, and how to choose the right one for your stage and goals.
+- [SDR vs BDR](https://gtmmanagers.com/guides/sdr-vs-bdr/): SDR vs BDR explained: sales development reps qualify inbound leads, business development reps prospect outbound. How the roles differ and which one your company needs.
+- [How to define your ideal customer profile (ICP)](https://gtmmanagers.com/guides/ideal-customer-profile/): How to define a B2B ideal customer profile (ICP) in five steps, with a fill-in template, examples, the difference between ICP and buyer persona, and common mistakes.
+- [B2B cold email templates](https://gtmmanagers.com/guides/b2b-cold-email-templates/): Six B2B cold email templates for first touch, buying signals, referrals, follow-ups and breakup emails, with examples and the rules that make them work.
+- [LinkedIn prospecting: messages and steps](https://gtmmanagers.com/guides/linkedin-prospecting/): How to prospect on LinkedIn for B2B: profile set-up, finding buyers, connection request and follow-up message examples, and the limits to respect.
+- [Go-to-market plan template](https://gtmmanagers.com/guides/go-to-market-plan-template/): A one-page go-to-market plan template for B2B: market, ICP, positioning, motion, channels, launch timeline, owners and metrics, with a filled-in example.
+- [Fractional vs full-time GTM manager](https://gtmmanagers.com/guides/fractional-vs-full-time-gtm-manager/): Fractional vs full-time GTM manager: cost structure, speed, control and risk compared, and how to decide which fits your company's stage.
 - [All resources](https://gtmmanagers.com/resources/): Guides, market pages and comparisons from GTM Managers on B2B go-to-market, outbound lead generation and AI search optimization.
 
 ## Company
