@@ -723,6 +723,18 @@ A: Usually the total cost is lower at the start because there is no recruitment,
 Q: Can a fractional GTM manager become full-time later?
 A: The role can; many companies hire in-house once a fractional engagement has proven the channel and documented the playbook.
 
+### How to choose a GTM agency
+URL: https://gtmmanagers.com/guides/how-to-choose-a-gtm-agency/
+Choose a GTM agency by checking five things: whether they specialise in your buyer and market, whether infrastructure and data are set up in your name, whether you approve every message, whether they report qualified meetings rather than activity, and who actually runs your account. Ask for a first-campaign plan on the first call, and avoid guarantees of volume without qualification.
+Q: What is the best GTM agency?
+A: The best GTM agency is the one that specialises in your buyer and market, sets everything up in your name, lets you approve every message and reports qualified meetings. Use the checklist above to compare shortlisted agencies on the same terms.
+Q: What questions should I ask a lead generation agency?
+A: Ask which market and buyer they would start with, what the first month looks like, whose name the domains and tools are in, how they define a qualified meeting, and who runs your account day to day.
+Q: How long before a GTM agency produces meetings?
+A: Outbound usually needs a few weeks of set-up and domain warm-up before launch; first conversations typically follow in the weeks after. Ask any agency for its own timeline for your market.
+Q: Should I choose an agency that guarantees meetings?
+A: Only if 'qualified' is defined in writing and agreed with your sales team. Guarantees of volume without qualification often produce meetings that do not turn into pipeline.
+
 ## Company
 
 ### GTM and outbound glossary

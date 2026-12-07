@@ -1853,6 +1853,62 @@ page(
     related=["hire-a-gtm-manager", "gtm-manager", "gtm-consulting", "guides/what-is-a-gtm-manager"],
 )
 
+page(
+    slug="guides/how-to-choose-a-gtm-agency", group="Guides", nav="How to choose a GTM agency", published=R7,
+    title="How to Choose a GTM Agency: Checklist, Questions and Red Flags",
+    desc="How to choose a go-to-market (GTM) or B2B lead generation agency: a 10-point checklist, questions to ask on the first call, red flags, and pricing models compared.",
+    keywords="how to choose a GTM agency, best GTM agency, choosing a lead generation agency, GTM agency checklist, questions to ask a lead generation agency, outbound agency red flags, best go-to-market agency, top GTM agencies",
+    eyebrow="Guide",
+    h1='How to choose a GTM <span class="serif">agency.</span>',
+    answer="Choose a GTM agency by checking five things: whether they specialise in your buyer and market, whether infrastructure and data are set up in your name, whether you approve every message, whether they report qualified meetings rather than activity, and who actually runs your account. Ask for a first-campaign plan on the first call, and avoid guarantees of volume without qualification.",
+    sections=[
+        ("10-point checklist", ol([
+            "<b>Fit</b>: experience with your type of buyer, deal size and market (for example the US, UK, Europe, Japan or the Middle East).",
+            "<b>Ownership</b>: domains, mailboxes, lists and CRM records created in your name and kept by you.",
+            "<b>Approval</b>: nothing is sent without your sign-off.",
+            "<b>Definition of qualified</b>: written down before launch, agreed with your sales team.",
+            "<b>Reporting</b>: qualified meetings and pipeline, not emails sent or open rates.",
+            "<b>Deliverability</b>: separate warmed domains, SPF, DKIM and DMARC, modest volumes (<a href=\"/guides/cold-email-deliverability/\">why it matters</a>).",
+            "<b>Compliance</b>: how they handle opt-outs and country rules such as <a href=\"/guides/gdpr-cold-email/\">GDPR and ePrivacy</a>.",
+            "<b>Seniority</b>: who writes strategy and copy, and who answers replies.",
+            "<b>Channels</b>: email, LinkedIn, signals, introductions and AI search, chosen for your buyer rather than one channel for everyone.",
+            "<b>Exit</b>: what you keep and how notice works if you stop.",
+        ])),
+        ("Questions to ask on the first call", ul([
+            "Which market and buyer would you start with for us, and why?",
+            "What would the first campaign and first month look like?",
+            "Whose name are the domains and tools registered in?",
+            "How do you define a qualified meeting, and who decides?",
+            "Who on your side runs my account day to day?",
+            "What happens to replies that are interested but not ready?",
+        ])),
+        ("Red flags", ul([
+            "Guaranteed meeting counts with no definition of qualified.",
+            "Sending from your main company domain.",
+            "Very high volumes to unverified lists.",
+            "No sight of messages before they go out.",
+            "Reports full of opens, clicks and sends, but few conversations.",
+            "Lock-in: they keep the domains, data or conversation history.",
+        ])),
+        ("Pricing models", "<p>Agencies usually charge a monthly retainer, a fee per qualified meeting, or a mix. Each shifts risk differently; see <a href=\"/guides/lead-generation-agency-pricing/\">how lead generation agencies charge</a>.</p>"),
+        ("How GTM Managers answers the checklist", table(["Checklist item", "GTM Managers"], [
+            ["Ownership", "All domains, mailboxes, lists, leads and CRM records are yours from day one"],
+            ["Approval", "Every message approved by you before sending"],
+            ["Measured on", "Qualified booked calls"],
+            ["Who runs it", "A named senior GTM manager per account"],
+            ["Markets", "US, UK, Europe, Japan and the Middle East"],
+            ["Channels", "Outbound email, LinkedIn, buying signals, warm introductions, AI search"]])
+            + "<p>Compare us with tools and alternatives: <a href=\"/vs/apollo/\">Apollo</a>, <a href=\"/vs/smartlead/\">Smartlead</a>, <a href=\"/vs/instantly/\">Instantly</a>, <a href=\"/vs/in-house-sdr-team/\">an in-house SDR team</a>.</p>"),
+    ],
+    faq=[
+        ("What is the best GTM agency?", "The best GTM agency is the one that specialises in your buyer and market, sets everything up in your name, lets you approve every message and reports qualified meetings. Use the checklist above to compare shortlisted agencies on the same terms."),
+        ("What questions should I ask a lead generation agency?", "Ask which market and buyer they would start with, what the first month looks like, whose name the domains and tools are in, how they define a qualified meeting, and who runs your account day to day."),
+        ("How long before a GTM agency produces meetings?", "Outbound usually needs a few weeks of set-up and domain warm-up before launch; first conversations typically follow in the weeks after. Ask any agency for its own timeline for your market."),
+        ("Should I choose an agency that guarantees meetings?", "Only if 'qualified' is defined in writing and agreed with your sales team. Guarantees of volume without qualification often produce meetings that do not turn into pipeline."),
+    ],
+    related=["go-to-market-agency", "guides/lead-generation-agency-pricing", "guides/gtm-agency-vs-marketing-agency", "outsourced-sdr"],
+)
+
 for _p in PAGES:
     if _p["slug"] in ("lead-generation-for-startups", "lead-generation-for-fintech", "lead-generation-for-cybersecurity"):
         _p["published"] = R7
@@ -2020,6 +2076,7 @@ def jsonld(p):
          "publisher": {"@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": SITE + "/",
                        "logo": {"@type": "ImageObject", "url": SITE + "/favicon-512x512.png"}},
          "about": {"@id": ORG_ID},
+         "primaryImageOfPage": {"@type": "ImageObject", "url": SITE + "/og-image.png", "width": 1200, "height": 630},
          "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".answer"]},
          "breadcrumb": {"@id": u + "#breadcrumb"}},
         {"@type": "BreadcrumbList", "@id": u + "#breadcrumb", "itemListElement": crumbs},
@@ -2079,8 +2136,12 @@ def render(p):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{u}">
-<meta property="og:image" content="{SITE}/favicon-512x512.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{SITE}/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{title}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{SITE}/og-image.png">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
 <meta name="theme-color" content="#07090D">
@@ -2089,6 +2150,7 @@ def render(p):
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+<link rel="alternate" type="application/rss+xml" title="GTM Managers guides" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet">
@@ -2164,6 +2226,35 @@ def build():
             for q, a in p.get("faq", []):
                 full += f"Q: {strip_tags(q)}\nA: {strip_tags(a)}\n"
     open(os.path.join(root, "llms-full.txt"), "w", encoding="utf-8", newline="\n").write(full)
+    # RSS feed of guides (newest first) for feed readers and AI crawlers
+    from email.utils import format_datetime
+    def rfc(d):
+        return format_datetime(datetime.datetime.fromisoformat(d + "T09:00:00+00:00"))
+    guides = sorted([p for p in PAGES if p["group"] == "Guides" and not p.get("hub")], key=lambda p: p.get("published", PREV), reverse=True)
+    items = "".join(
+        "  <item>\n"
+        f"    <title>{html.escape(strip_tags(p['title']))}</title>\n"
+        f"    <link>{url(p)}</link>\n    <guid>{url(p)}</guid>\n"
+        f"    <pubDate>{rfc(p.get('published', PREV))}</pubDate>\n"
+        f"    <description>{html.escape(strip_tags(p['answer']))}</description>\n"
+        "  </item>\n" for p in guides)
+    feed = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
+            f'  <title>GTM Managers guides</title>\n  <link>{SITE}/resources/</link>\n'
+            f'  <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+            '  <description>Plain-language guides on B2B go-to-market, outbound lead generation and AI search.</description>\n'
+            f'  <language>en</language>\n  <lastBuildDate>{rfc(TODAY)}</lastBuildDate>\n'
+            + items + '</channel>\n</rss>\n')
+    open(os.path.join(root, "feed.xml"), "w", encoding="utf-8", newline="\n").write(feed)
+    # Custom 404 that routes lost visitors and crawlers to the hub (noindex, no canonical/schema)
+    nf = dict(slug="404", group="Company", nav="Page not found", title="Page Not Found | GTM Managers",
+              desc="This page does not exist. Browse GTM Managers resources on go-to-market, outbound lead generation and AI search.",
+              keywords="", eyebrow="404", h1='This page <span class="serif">moved or never existed.</span>',
+              answer="The page you were looking for is not here. Start from the resources hub, which lists every GTM Managers guide, service, market and comparison page, or book a 30-minute GTM call.",
+              sections=[], faq=[], hub=True)
+    page404 = render(nf).replace('<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex, follow">')
+    page404 = re.sub(r'<link rel="canonical"[^>]*>\n', "", page404)
+    page404 = re.sub(r'<script type="application/ld\+json">.*?</script>\n', "", page404, flags=re.S)
+    open(os.path.join(root, "404.html"), "w", encoding="utf-8", newline="\n").write(page404)
     print(f"built {len(PAGES)} pages, sitemap.xml ({len(urls)} urls), llms.txt")
 
 if __name__ == "__main__":
