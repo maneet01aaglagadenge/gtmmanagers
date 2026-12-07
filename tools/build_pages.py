@@ -13,7 +13,11 @@ Content rules (keep them when editing):
 import json, html, os, datetime, re
 
 SITE = "https://gtmmanagers.com"
-TODAY = "2026-12-05"
+TODAY = "2026-12-07"
+PREV = "2026-12-05"  # publish date used for pages from earlier rounds
+
+def modified(p):
+    return p.get("modified") or p.get("published") or PREV
 BRAND = "GTM Managers"
 CONTACT = "/#contact"
 ORG_ID = SITE + "/#org"
@@ -964,6 +968,147 @@ page(
     related=["guides/what-is-a-gtm-manager", "guides/go-to-market-strategy", "hire-a-gtm-manager", "go-to-market-agency"],
 )
 
+# ---------- "gtm manager" query cluster (round 6, 2026-12-07) ----------
+# Google treats the bare query "gtm manager" as Google Tag Manager. These pages target the
+# go-to-market side of that results page: People Also Ask and "People also search for" queries.
+page(
+    slug="gtm-manager", group="Guides", nav="GTM manager: go-to-market, not Tag Manager",
+    published="2026-12-07",
+    title="GTM Manager (Go-To-Market Manager): Role, Full Form, Jobs",
+    desc="GTM manager means go-to-market manager: the person who takes a product to its buyers. Role, full form, responsibilities, jobs, and how it differs from Google Tag Manager.",
+    keywords="GTM manager, GTM manager role, GTM manager full form, GTM manager jobs, what is a GTM manager, go-to-market manager, GTM manager meaning, GTM manager vs Google Tag Manager, GTM managers",
+    eyebrow="GTM manager",
+    h1='GTM manager: the <span class="serif">go-to-market</span> one.',
+    answer="A GTM manager is a go-to-market manager: the person who plans and runs how a product reaches its buyers and becomes revenue. They choose the market and ideal customer, shape the message, run channels such as outbound email and LinkedIn, and own pipeline. GTM manager is a job title; Google Tag Manager is an unrelated Google tracking tool that shares the abbreviation.",
+    sections=[
+        ("Two meanings of \"GTM manager\"", table(["", "GTM manager (go-to-market)", "Google Tag Manager (GTM)"], [
+            ["What it is", "A job role or outsourced service", "A free software tool from Google"],
+            ["What it does", "Takes a product to market and builds sales pipeline", "Adds and manages tracking tags on websites and apps"],
+            ["Who uses it", "B2B companies, startups and enterprises launching products or entering new markets", "Marketers and analysts setting up web analytics and conversion tracking"],
+            ["Typical words around it", "ICP, positioning, outbound, pipeline, launch", "Tags, triggers, variables, containers, data layer"],
+            ["Where to go", "This page and <a href=\"/guides/what-is-a-gtm-manager/\">what a GTM manager does</a>", "Google's own Tag Manager help pages"]])),
+        ("GTM manager full form", "<p><b>GTM manager</b> stands for <b>go-to-market manager</b>. You will also see go-to-market lead, GTM lead, GTM strategist and head of GTM for similar roles. The plural, <b>GTM Managers</b>, is also the name of this agency, which provides <a href=\"/hire-a-gtm-manager/\">fractional GTM managers</a> to companies.</p>"),
+        ("The GTM manager role in one list", ul([
+            "<b>Market and buyer</b>: which country, which companies, which roles sign.",
+            "<b>Positioning</b>: the problem, the outcome, the proof and why this product over the alternatives.",
+            "<b>Channels</b>: outbound email, LinkedIn, partners, events, content and AI search.",
+            "<b>Launch</b>: coordinating product, marketing, sales and customer success on one plan.",
+            "<b>Pipeline</b>: qualified meetings, conversion and revenue, reviewed weekly.",
+        ]) + "<p>A full breakdown, with skills and a comparison with product marketing and sales roles, is in <a href=\"/guides/what-is-a-gtm-manager/\">What is a GTM manager?</a></p>"),
+        ("GTM manager jobs", "<p>GTM manager roles are usually advertised as GTM manager, go-to-market manager, GTM lead, GTM strategist or GTM engineer, mostly at B2B software, AI and technology companies. Search job boards with several of these titles, not only one. For what these jobs typically ask for, see the <a href=\"/guides/gtm-manager-job-description/\">GTM manager job description</a>; for the technical variant, see <a href=\"/guides/what-is-a-gtm-engineer/\">what a GTM engineer does</a>.</p>"),
+        ("Hiring a GTM manager vs outsourcing one", table(["", "Full-time hire", "Fractional / outsourced (GTM Managers)"], [
+            ["Who does the work", "One person, who then needs tools, data and often SDRs", "A named senior GTM manager plus a team that runs the channels"],
+            ["Time to first campaign", "After recruiting and onboarding", "After the buyer is defined and sending infrastructure is warmed"],
+            ["What you own", "The hire's output", "All domains, mailboxes, lists, leads and CRM records"],
+            ["Measured on", "Whatever the role is set up to own", "Qualified booked calls"]])
+            + "<p>See <a href=\"/hire-a-gtm-manager/\">hire a GTM manager</a> or <a href=\"/#contact\">book a 30-minute GTM call</a>.</p>"),
+    ],
+    faq=[
+        ("What is a GTM manager?", "A GTM manager is a go-to-market manager: the person responsible for taking a product to its buyers, from choosing the market and ideal customer to positioning, channels, launch and pipeline."),
+        ("What is the full form of GTM manager?", "Go-to-market manager. In web analytics, GTM can also stand for Google Tag Manager, a Google tracking tool, which is unrelated to the job title."),
+        ("Is a GTM manager the same as Google Tag Manager?", "No. A GTM manager is a person who runs go-to-market. Google Tag Manager is free Google software for managing tracking tags on websites."),
+        ("What does a GTM manager do day to day?", "Reviews pipeline and campaign results, talks to buyers and sales, refines targeting and messaging, plans launches and coordinates product, marketing and sales on one plan."),
+        ("Where can I find GTM manager jobs?", "On general job boards and LinkedIn, searching for GTM manager, go-to-market manager, GTM lead, GTM strategist and GTM engineer. Most openings are at B2B software, AI and technology companies."),
+        ("Can a company hire a GTM manager part-time?", "Yes. A fractional GTM manager works part-time or as an outsourced service. GTM Managers provides a named senior GTM manager and a team who run outbound, LinkedIn and AI search and book qualified calls."),
+    ],
+    service="Fractional GTM manager",
+    related=["guides/what-is-a-gtm-manager", "hire-a-gtm-manager", "guides/gtm-manager-job-description", "guides/what-is-gtm"],
+)
+
+page(
+    slug="guides/gtm-manager-job-description", group="Guides", nav="GTM manager job description",
+    published="2026-12-07",
+    title="GTM Manager Job Description: Responsibilities and Requirements",
+    desc="A GTM (go-to-market) manager job description template: role summary, responsibilities, requirements, interview questions and the metrics the role is measured on.",
+    keywords="GTM manager job description, go-to-market manager job description, GTM manager responsibilities, GTM manager requirements, GTM manager role, GTM manager jobs, GTM manager interview questions, GTM lead job description",
+    eyebrow="Guide",
+    h1='GTM manager job <span class="serif">description.</span>',
+    answer="A GTM manager job description usually asks for someone who owns the route to revenue for a product or market: defining the ideal customer, positioning, choosing and running channels, coordinating product, marketing and sales, and reporting pipeline. Typical requirements are several years in sales, sales development, product marketing or growth, plus proof of a launch or outbound program that produced meetings.",
+    sections=[
+        ("Role summary (template)", "<p><i>We are looking for a GTM manager to own how [product] reaches [buyer] in [market]. You will define who we sell to and why they buy, launch and run the channels that create qualified pipeline, and work with product, marketing and sales so every team works from one plan. You report to [founder / head of revenue] and are measured on qualified pipeline.</i></p>"),
+        ("Responsibilities", ul([
+            "Define and maintain the ideal customer profile, buyer personas and buying signals.",
+            "Write positioning and messaging with product marketing; test it with real buyers.",
+            "Plan and run go-to-market for launches, new segments and new countries.",
+            "Own one or more pipeline channels, often outbound email and LinkedIn, from list to booked meeting.",
+            "Build the weekly pipeline review: replies, qualified meetings, conversion and revenue.",
+            "Feed what buyers say back to product and leadership.",
+        ])),
+        ("Requirements", ul([
+            "Experience in a customer-facing or growth role: sales development, sales, product marketing, growth or customer success.",
+            "Evidence of owning a launch, campaign or market from plan to measured result.",
+            "Hands-on knowledge of outbound: list building, copy, deliverability and reply handling.",
+            "Comfort with a CRM such as HubSpot or Salesforce and with reading funnel data.",
+            "Clear writing, and the ability to get product, marketing and sales to agree.",
+            "Useful: experience selling into the specific market, such as the US, UK, a European country, Japan or the Middle East.",
+        ])),
+        ("What the role is measured on", table(["Metric", "Why it matters"], [
+            ["Qualified meetings booked", "The clearest early signal that targeting and message work"],
+            ["Pipeline created", "Value of opportunities the GTM work produced"],
+            ["Conversion by stage", "Shows where buyers drop off"],
+            ["Customer acquisition cost", "Whether the channel is affordable at scale"],
+            ["Time to first revenue in a new market", "The point of most GTM roles"]])),
+        ("Interview questions to ask", ol([
+            "Walk me through a launch or market you owned. What was the result, and what would you change?",
+            "How would you define our ideal customer with the data we have today?",
+            "Write the first outbound email you would send to our buyer.",
+            "Which one channel would you start with here, and why not the others?",
+            "Which numbers would you review every week?",
+        ])),
+        ("Not ready to hire?", "<p>Many companies prove the channel first with a <a href=\"/hire-a-gtm-manager/\">fractional GTM manager</a>, then hire in-house with a clear playbook. See also <a href=\"/gtm-manager/\">GTM manager: role and meaning</a>.</p>"),
+    ],
+    faq=[
+        ("What are the responsibilities of a GTM manager?", "Defining the ideal customer, positioning the product, planning launches, running pipeline channels such as outbound email and LinkedIn, aligning product, marketing and sales, and reporting qualified pipeline."),
+        ("What qualifications does a GTM manager need?", "There is no single degree. Employers look for experience in sales development, sales, product marketing or growth, and evidence of a launch or outbound program that produced meetings."),
+        ("Who does a GTM manager report to?", "Usually the founder, CEO, head of growth, chief marketing officer or chief revenue officer, depending on company size."),
+        ("Is GTM manager a sales or marketing role?", "Both. It sits between product, marketing and sales and is measured on pipeline and revenue rather than on one department's activity."),
+    ],
+    related=["gtm-manager", "guides/what-is-a-gtm-manager", "guides/what-is-a-gtm-engineer", "hire-a-gtm-manager"],
+)
+
+page(
+    slug="guides/what-is-a-gtm-engineer", group="Guides", nav="What is a GTM engineer?",
+    published="2026-12-07",
+    title="What Is a GTM Engineer? Role, Skills and Tools",
+    desc="A GTM (go-to-market) engineer builds the data, enrichment and automation behind outbound and pipeline. What the role does, the skills it needs and how it differs from a GTM manager.",
+    keywords="what is a GTM engineer, GTM engineer, GTM engineering, go-to-market engineer, GTM engineer role, GTM engineer skills, GTM engineer vs GTM manager, GTM engineer tools",
+    eyebrow="Guide",
+    h1='What is a GTM <span class="serif">engineer?</span>',
+    answer="A GTM engineer is a technical go-to-market role that builds the systems behind pipeline: prospect data, enrichment, buying-signal tracking, outbound sequencing, CRM workflows and automation. Where a GTM manager decides who to target and what to say, a GTM engineer makes that targeting and outreach run reliably at scale. The role is most common at B2B software and AI companies.",
+    sections=[
+        ("What a GTM engineer builds", ul([
+            "<b>Lists and enrichment</b>: pulling accounts and contacts, verifying emails, adding firmographic and technographic data.",
+            "<b>Signal tracking</b>: watching for <a href=\"/guides/buying-signals/\">buying signals</a> such as hiring, funding or leadership changes.",
+            "<b>Outbound systems</b>: sending domains and mailboxes, sequences, routing replies.",
+            "<b>CRM workflows</b>: clean records, lead routing and reporting in HubSpot or Salesforce.",
+            "<b>Automation and AI</b>: scripts and AI steps that research accounts and draft first lines for review.",
+        ])),
+        ("Skills", ul([
+            "Data handling: spreadsheets, APIs, basic scripting or SQL.",
+            "Working knowledge of enrichment, sequencing and CRM tools, for example <a href=\"/vs/clay/\">Clay</a>, Apollo, Smartlead or Instantly.",
+            "Email deliverability: SPF, DKIM, DMARC and warm-up (<a href=\"/guides/cold-email-deliverability/\">guide</a>).",
+            "Enough sales sense to know which data actually changes who gets contacted and what they are told.",
+        ])),
+        ("GTM engineer vs GTM manager", table(["", "GTM engineer", "GTM manager"], [
+            ["Main question", "How do we run this reliably and at scale?", "Who do we target, with what message, through which channel?"],
+            ["Output", "Data pipelines, workflows, automations", "Strategy, campaigns, launches and pipeline"],
+            ["Measured on", "Data quality, speed, system reliability", "Qualified meetings and revenue"]])
+            + "<p>Small teams often need both skill sets in one engagement. GTM Managers covers both: a <a href=\"/hire-a-gtm-manager/\">senior GTM manager</a> sets the strategy and the team builds and runs the systems.</p>"),
+    ],
+    faq=[
+        ("What does a GTM engineer do?", "A GTM engineer builds the data, enrichment, signal tracking, outbound and CRM automation that a go-to-market team uses to find and contact buyers."),
+        ("Is a GTM engineer a software engineer?", "Not usually. Most GTM engineers work with no-code and low-code tools, APIs and light scripting rather than building a product."),
+        ("How is a GTM engineer different from a GTM manager?", "The GTM manager owns strategy and pipeline: who to target and what to say. The GTM engineer builds the systems that make that targeting and outreach run at scale."),
+    ],
+    related=["gtm-manager", "guides/what-is-a-gtm-manager", "guides/buying-signals", "vs/clay"],
+)
+
+for _p in PAGES:
+    if _p["slug"] == "guides/what-is-a-gtm-manager":
+        _p["related"] = ["gtm-manager", "hire-a-gtm-manager", "guides/gtm-manager-job-description", "guides/go-to-market-strategy"]
+    elif _p["slug"] == "guides/what-is-gtm":
+        _p["sections"][-1] = ("GTM vs Google Tag Manager", "<p>Google Tag Manager, also abbreviated GTM, is a free Google tool for adding tracking tags to a website. It is unrelated to go-to-market. For the go-to-market job title, see <a href=\"/gtm-manager/\">GTM manager: role and meaning</a>; if you meant the tracking tool, see Google's own documentation.</p>")
+
 for _p in PAGES:
     if _p["slug"] == "go-to-market-agency":
         _p["related"] = ["hire-a-gtm-manager", "guides/go-to-market-strategy", "guides/what-is-a-gtm-manager", "b2b-lead-generation-agency"]
@@ -1355,7 +1500,8 @@ for _p in PAGES:
 GLOSSARY = [
     ("Go-to-market (GTM)", "The plan and day-to-day work that take a product to the buyers who will pay for it: market, ideal customer, positioning, channels, pricing and sales.", "/guides/what-is-gtm/"),
     ("GTM strategy", "The plan for which market and customer to target, what to say, which channels to use and how success is measured.", "/guides/go-to-market-strategy/"),
-    ("GTM manager", "The person who plans and runs go-to-market: audience, positioning, channels and pipeline. Can be full-time or fractional.", "/guides/what-is-a-gtm-manager/"),
+    ("GTM manager", "Go-to-market manager: the person who plans and runs go-to-market: audience, positioning, channels and pipeline. Can be full-time or fractional. Not the same as Google Tag Manager.", "/gtm-manager/"),
+    ("GTM engineer", "A technical go-to-market role that builds the data, enrichment, signal tracking and outbound automation behind pipeline.", "/guides/what-is-a-gtm-engineer/"),
     ("Fractional GTM manager", "A senior go-to-market lead who works with a company part-time or as an outsourced service rather than as an employee.", "/hire-a-gtm-manager/"),
     ("GTM agency", "An outside team that plans and runs a company's go-to-market, typically measured on qualified meetings and pipeline.", "/go-to-market-agency/"),
     ("GTM motion", "The main route to revenue: sales-led, product-led or marketing-led.", "/guides/go-to-market-strategy/"),
@@ -1492,7 +1638,7 @@ def jsonld(p):
     crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": p["nav"], "item": u})
     graph = [
         {"@type": "WebPage", "@id": u + "#webpage", "url": u, "name": p["title"], "description": p["desc"],
-         "inLanguage": "en", "datePublished": TODAY, "dateModified": TODAY,
+         "inLanguage": "en", "datePublished": p.get("published", PREV), "dateModified": modified(p),
          "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": BRAND},
          "publisher": {"@type": "Organization", "@id": ORG_ID, "name": BRAND, "url": SITE + "/",
                        "logo": {"@type": "ImageObject", "url": SITE + "/favicon-512x512.png"}},
@@ -1505,8 +1651,8 @@ def jsonld(p):
         graph[0]["@type"] = ["WebPage", "AboutPage"]
     if p["group"] == "Guides" and not p.get("hub"):
         graph.append({"@type": "Article", "@id": u + "#article", "headline": strip_tags(p["h1"]), "description": p["desc"],
-                      "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "datePublished": p.get("published", TODAY),
-                      "dateModified": TODAY, "mainEntityOfPage": {"@id": u + "#webpage"}, "inLanguage": "en",
+                      "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID}, "datePublished": p.get("published", PREV),
+                      "dateModified": modified(p), "mainEntityOfPage": {"@id": u + "#webpage"}, "inLanguage": "en",
                       "keywords": p["keywords"]})
     graph.extend(p.get("extra_ld", []))
     if p.get("faq"):
@@ -1584,7 +1730,7 @@ def render(p):
  <p class="eyebrow">{p["eyebrow"]}</p>
  <h1>{p["h1"]}</h1>
  <p class="answer">{p["answer"]}</p>
- <p class="cta-row"><a class="btn" href="{CONTACT}">Book a 30-minute GTM call &rarr;</a> <span>Updated {datetime.date.fromisoformat(TODAY).strftime("%-d %B %Y") if os.name != "nt" else datetime.date.fromisoformat(TODAY).strftime("%#d %B %Y")}</span></p>
+ <p class="cta-row"><a class="btn" href="{CONTACT}">Book a 30-minute GTM call &rarr;</a> <span>Updated {datetime.date.fromisoformat(modified(p)).strftime("%-d %B %Y") if os.name != "nt" else datetime.date.fromisoformat(modified(p)).strftime("%#d %B %Y")}</span></p>
  {sections}
  {faq}
  <section class="cta">
@@ -1604,7 +1750,13 @@ def render(p):
 </html>
 '''
 
+# Pages whose content changed in the latest round (dateModified / sitemap lastmod)
+CHANGED = {"guides/what-is-a-gtm-manager", "guides/what-is-gtm", "glossary", "resources"}
+
 def build():
+    for p in PAGES:
+        if p["slug"] in CHANGED:
+            p["modified"] = TODAY
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     for p in PAGES:
         d = os.path.join(root, *p["slug"].split("/"))
@@ -1612,9 +1764,9 @@ def build():
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8", newline="\n") as f:
             f.write(render(p))
     # sitemap
-    urls = [(SITE + "/", "1.0", "weekly")] + [(url(p), "0.9" if p["group"] in ("Services", "Compare", "Industries") else "0.8", "monthly") for p in PAGES]
+    urls = [(SITE + "/", "1.0", "weekly", TODAY)] + [(url(p), "0.9" if p["group"] in ("Services", "Compare", "Industries") or p["slug"] == "gtm-manager" else "0.8", "monthly", modified(p)) for p in PAGES]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{TODAY}</lastmod>\n    <changefreq>{c}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n" for u, pr, c in urls) + "</urlset>\n"
+        f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{lm}</lastmod>\n    <changefreq>{c}</changefreq>\n    <priority>{pr}</priority>\n  </url>\n" for u, pr, c, lm in urls) + "</urlset>\n"
     open(os.path.join(root, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write(sm)
     # llms.txt
     base = open(os.path.join(root, "tools", "llms_base.txt"), encoding="utf-8").read().rstrip() + "\n"
