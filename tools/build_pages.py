@@ -19,7 +19,7 @@ PREV = "2026-12-05"  # publish date used for pages from earlier rounds
 def modified(p):
     return p.get("modified") or p.get("published") or PREV
 BRAND = "GTM Managers"
-CONTACT = "/#contact"
+CONTACT = "#contact"  # every content page now carries its own form
 ORG_ID = SITE + "/#org"
 
 # --------------------------------------------------------------------------------------
@@ -1002,7 +1002,7 @@ page(
             ["Time to first campaign", "After recruiting and onboarding", "After the buyer is defined and sending infrastructure is warmed"],
             ["What you own", "The hire's output", "All domains, mailboxes, lists, leads and CRM records"],
             ["Measured on", "Whatever the role is set up to own", "Qualified booked calls"]])
-            + "<p>See <a href=\"/hire-a-gtm-manager/\">hire a GTM manager</a> or <a href=\"/#contact\">book a 30-minute GTM call</a>.</p>"),
+            + "<p>See <a href=\"/hire-a-gtm-manager/\">hire a GTM manager</a> or <a href=\"#contact\">book a 30-minute GTM call</a>.</p>"),
     ],
     faq=[
         ("What is a GTM manager?", "A GTM manager is a go-to-market manager: the person responsible for taking a product to its buyers, from choosing the market and ideal customer to positioning, channels, launch and pipeline."),
@@ -1436,7 +1436,7 @@ page(
             "Compare against the full cost of an in-house SDR: salary, recruiting, tools, data and management. See <a href=\"/vs/in-house-sdr-team/\">in-house vs outsourced</a>.",
             "Look at cost per qualified meeting and pipeline, not cost per month.",
         ])),
-        ("GTM Managers pricing", "<p>We scope each engagement to the markets, channels and goals involved. <a href=\"/#contact\">Book a 30-minute call</a> and we will outline the first campaign and what it would cost.</p>"),
+        ("GTM Managers pricing", "<p>We scope each engagement to the markets, channels and goals involved. <a href=\"#contact\">Book a 30-minute call</a> and we will outline the first campaign and what it would cost.</p>"),
     ],
     faq=[
         ("Is pay-per-meeting lead generation worth it?", "It can be, if 'qualified' is defined strictly. Otherwise it can reward booking meetings with the wrong people. Agree the role, company and market criteria first."),
@@ -1999,7 +1999,7 @@ page(
             ["Experience", "15+ years scaling go-to-market for products and enterprises"],
             ["Model", "A named senior GTM manager per account; client approves every message and owns all domains, lists, leads and CRM records"],
             ["Measured on", "Qualified booked calls, not activity reports"],
-            ["Contact", "<a href=\"/#contact\">Book a GTM call</a> or email ghanshyam@gtmmanagers.com"]])),
+            ["Contact", "<a href=\"#contact\">Book a GTM call</a> or email ghanshyam@gtmmanagers.com"]])),
         ("Why we exist", "<p>Building got cheap; reaching buyers did not. AI turns a good idea into a working product in weeks, for every competitor too, and features get copied in a quarter. What lasts is a dependable route to the people who sign. GTM Managers runs distribution as a system while your team keeps building the product.</p>"),
         ("What we believe", ul([
             "<b>Targeting before copy.</b> The right buyer at the right moment matters more than clever words.",
@@ -2036,7 +2036,22 @@ page(
 # --------------------------------------------------------------------------------------
 # Rendering
 # --------------------------------------------------------------------------------------
-CSS_HREF = "/assets/pages.css"
+LEAD_FORM = """<form class="form" id="lead-form" aria-label="Book a GTM call" novalidate>
+   <div class="two">
+    <label for="f-name">Your name<input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Jane Smith"></label>
+    <label for="f-email">Work email<input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200" placeholder="jane@company.com"></label>
+   </div>
+   <div class="two">
+    <label for="f-co">Company<input id="f-co" name="company" type="text" autocomplete="organization" required maxlength="160" placeholder="Company name"></label>
+    <label for="f-mk">Target market<select id="f-mk" name="market"><option>United States</option><option>United Kingdom</option><option>Europe</option><option>Japan</option><option>Middle East</option><option>More than one</option></select></label>
+   </div>
+   <label for="f-msg">What do you sell, and to whom?<textarea id="f-msg" name="message" maxlength="4000" placeholder="A few lines on your product and your best customers."></textarea></label>
+   <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+   <button class="btn" type="submit">Request a call &rarr;</button>
+   <p class="form-status" role="status" aria-live="polite" hidden></p>
+  </form>"""
+
+CSS_HREF = "/assets/pages.css?v=2"
 GROUP_ORDER = ["Services", "Regions", "Industries", "Markets", "Compare", "Guides", "Company"]
 
 def url(p):
@@ -2174,10 +2189,10 @@ def render(p):
  <p class="cta-row"><a class="btn" href="{CONTACT}">Book a 30-minute GTM call &rarr;</a> <span>Updated {datetime.date.fromisoformat(modified(p)).strftime("%-d %B %Y") if os.name != "nt" else datetime.date.fromisoformat(modified(p)).strftime("%#d %B %Y")}</span></p>
  {sections}
  {faq}
- <section class="cta">
+ <section class="cta" id="contact">
   <h2>Your product deserves <span class="serif">an audience.</span></h2>
-  <p>A 30-minute call with a senior GTM manager: which market and channel we would start with, and what your first campaign and first month would look like.</p>
-  <a class="btn" href="{CONTACT}">Book a GTM call &rarr;</a>
+  <p>A 30-minute call with a senior GTM manager: which market and channel we would start with, and what your first campaign and first month would look like. No obligation.</p>
+  {LEAD_FORM}
  </section>
  {rel}
  {note}
@@ -2187,6 +2202,7 @@ def render(p):
  <div class="foot-cols">{footer_links()}</div>
  <p class="copy">&copy; 2026 GTM Managers &middot; Product is king. Distribution is god.</p>
 </div></footer>
+<script src="/assets/lead.js" defer></script>
 </body>
 </html>
 '''
