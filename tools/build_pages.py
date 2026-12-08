@@ -71,14 +71,14 @@ def page(**kw):
 # ---------- Pillar ----------
 page(
     slug="go-to-market-agency", group="Services", nav="Go-to-market agency",
-    title="Go-To-Market Agency for B2B Companies | GTM Managers",
+    title="GTM Agency: Go-To-Market Agency for B2B | GTM Managers",
     desc="Done-for-you go-to-market agency: outbound email, LinkedIn, buying signals and AI search that book qualified calls in the US, UK, Japan and Middle East.",
-    keywords="go-to-market agency, GTM agency, B2B go-to-market, GTM strategy agency, outsourced go-to-market, market entry agency",
+    keywords="GTM agency, go-to-market agency, B2B GTM agency, GTM agency Europe, GTM partner, B2B go-to-market, GTM strategy agency, outsourced go-to-market, market entry agency",
     eyebrow="Go-to-market agency",
     h1='A go-to-market agency that delivers <span class="serif">booked calls.</span>',
     answer="GTM Managers is a done-for-you go-to-market agency for B2B products and enterprises. A named senior GTM manager builds and runs your outbound email, LinkedIn outreach, buying-signal prospecting and AI-search visibility in the US, UK, Japan or the Middle East. You approve every message, own every asset, and receive qualified sales calls, not activity reports.",
     sections=[
-        ("What a go-to-market agency does", "<p>A go-to-market (GTM) agency takes responsibility for getting a product in front of the people who buy it. Strategy decks are the easy part. The hard part is the daily operation: choosing the market, finding the buyers, building safe sending infrastructure, writing for each audience, answering replies and booking meetings. GTM Managers runs that whole operation as one system.</p>"),
+        ("What a go-to-market agency does", "<p>A go-to-market (GTM) agency takes responsibility for getting a product in front of the people who buy it. Strategy decks are the easy part. The hard part is the daily operation: choosing the market, finding the buyers, building safe sending infrastructure, writing for each audience, answering replies and booking meetings. GTM Managers runs that whole operation as one system, a model often called <a href=\"/gtm-as-a-service/\">GTM as a service</a>.</p>"),
         ("The five parts of the lead engine", ENGINE + "<p>We start with the one or two parts most likely to reach your buyer, prove them, then switch on the next.</p>"),
         ("How an engagement runs", PROCESS),
         ("You keep control", OWNERSHIP),
@@ -91,6 +91,45 @@ page(
         ("Which markets do you cover?", "The United States, the United Kingdom, Europe (including Germany, Austria and Switzerland, France, the Netherlands and Belgium, and the Nordics), Japan and the Middle East, including the UAE (Dubai) and Saudi Arabia (Riyadh). Each market gets its own channel mix, cadence, language and tone."),
     ],
     service="Go-to-market agency services",
+)
+
+page(
+    slug="gtm-as-a-service", group="Services", nav="GTM as a service", published="2026-12-08",
+    title="GTM as a Service: Outsourced Go-To-Market Services | B2B",
+    desc="GTM as a service: a senior GTM manager plus a running outbound engine for a monthly fee. Strategy, lists, email, LinkedIn and booked calls, done for you.",
+    keywords="GTM as a service, GTM-as-a-service, GTMaaS, go-to-market as a service, GTM services, go-to-market services, outsourced GTM, GTM partner, done-for-you GTM, B2B GTM services",
+    eyebrow="GTM as a service",
+    h1='Go-to-market, <span class="serif">as a service.</span>',
+    answer="GTM as a service (GTMaaS) means renting a complete go-to-market function instead of building one. With GTM Managers you get a named senior GTM manager plus the running engine behind them: target market and buyer definition, verified lists, warmed sending domains, cold email and LinkedIn outreach, buying signals, AI-search pages and reply handling. You approve the messages, own every asset and receive qualified sales calls.",
+    sections=[
+        ("What is GTM as a service?", "<p>GTM as a service is an outsourced model for go-to-market. Instead of hiring a head of growth, SDRs and a GTM engineer, and buying the tools they need, a company pays one partner to plan and run the work. The partner is measured on outcomes such as qualified meetings, not on hours or activity.</p>"),
+        ("What GTM Managers includes", ENGINE + "<p>We start with the one or two channels most likely to reach your buyer, prove them, then add the next.</p>"),
+        ("GTM as a service vs the alternatives", table(
+            ["", "GTM as a service", "Hire in-house", "GTM consultant", "Software only"],
+            [["Who does the work", "The partner, with your sign-off", "Your hires", "You, from their plan", "Your team"],
+             ["Strategy and execution", "Both, in one team", "Both, once hired and ramped", "Strategy only", "Neither"],
+             ["Time to first campaign", "Weeks", "Recruiting and ramp first", "Depends on your team", "Depends on your team"],
+             ["Who owns domains, lists, leads", "You", "You", "You", "You"],
+             ["Measured on", "Qualified booked calls", "Quotas and activity", "Deliverables", "Usage"]])
+            + "<p>Compare in more detail: <a href=\"/vs/in-house-sdr-team/\">in-house SDR team</a>, <a href=\"/gtm-consulting/\">GTM consulting</a> and <a href=\"/guides/fractional-vs-full-time-gtm-manager/\">fractional vs full-time GTM manager</a>.</p>"),
+        ("Who GTM as a service is for", ul([
+            "B2B software, AI and fintech companies that need pipeline before they can justify a full sales team.",
+            "Companies entering a new region: the <a href=\"/b2b-lead-generation-usa/\">US</a>, <a href=\"/b2b-lead-generation-uk/\">UK</a>, <a href=\"/b2b-lead-generation-europe/\">Europe</a>, <a href=\"/japan-market-entry/\">Japan</a> or the <a href=\"/middle-east-market-entry/\">Middle East</a>.",
+            "Founders doing sales themselves who want qualified calls without managing SDRs.",
+            "Manufacturers, exporters and service firms that rely on referrals and want a steady outbound channel.",
+        ])),
+        ("How it runs", PROCESS),
+        ("You keep control", OWNERSHIP),
+    ],
+    faq=[
+        ("What is GTM as a service?", "GTM as a service (GTMaaS) is an outsourced go-to-market function: one partner plans and runs targeting, outreach, reply handling and meeting booking for a monthly fee, measured on qualified meetings rather than activity."),
+        ("What is the difference between GTM as a service and a GTM agency?", "Mostly the framing. A GTM agency that runs execution end to end, rather than only advising, is delivering GTM as a service. GTM Managers runs strategy and daily execution together."),
+        ("How much does GTM as a service cost?", "It is usually a monthly retainer, sometimes combined with a per-meeting fee, depending on markets, channels and volume. See our <a href=\"/guides/lead-generation-agency-pricing/\">lead generation pricing guide</a>, or <a href=\"#contact\">book a call</a> for a scoped quote."),
+        ("How fast does GTM as a service produce meetings?", "Outbound needs a few weeks of set-up and domain warm-up before launch. First conversations usually follow in the weeks after, depending on the market and offer."),
+        ("Is GTM as a service the same as outsourced SDR?", "Outsourced SDR covers prospecting and booking. GTM as a service also covers the strategy around it: market choice, buyer definition, positioning, channel mix and AI-search visibility. See <a href=\"/outsourced-sdr/\">outsourced SDR</a>."),
+    ],
+    service="GTM as a service",
+    related=["go-to-market-agency", "hire-a-gtm-manager", "gtm-consulting", "outsourced-sdr"],
 )
 
 page(

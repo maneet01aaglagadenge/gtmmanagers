@@ -22,6 +22,7 @@ Key facts:
 
 ## Services
 - [Go-to-market agency](https://gtmmanagers.com/go-to-market-agency/): Done-for-you go-to-market agency: outbound email, LinkedIn, buying signals and AI search that book qualified calls in the US, UK, Japan and Middle East.
+- [GTM as a service](https://gtmmanagers.com/gtm-as-a-service/): GTM as a service: a senior GTM manager plus a running outbound engine for a monthly fee. Strategy, lists, email, LinkedIn and booked calls, done for you.
 - [B2B lead generation agency](https://gtmmanagers.com/b2b-lead-generation-agency/): Done-for-you B2B lead generation and appointment setting. We run outbound email and LinkedIn, handle replies and book qualified meetings you own.
 - [Cold email agency](https://gtmmanagers.com/cold-email-agency/): Cold email agency with deliverability built in: separate warmed domains, verified lists, copy you approve, and replies booked into meetings.
 - [LinkedIn outreach agency](https://gtmmanagers.com/linkedin-outreach-agency/): LinkedIn outreach written in your voice and sent from your profile to decision-makers. Replies handled and meetings booked by a GTM manager.
