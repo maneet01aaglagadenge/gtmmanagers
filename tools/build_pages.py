@@ -769,7 +769,7 @@ page(
 
 page(
     slug="guides/cold-email-deliverability", group="Guides", nav="Cold email deliverability: sender rules",
-    title="Cold Email Deliverability 2026: Google, Yahoo & Microsoft Rules",
+    title="Cold Email Deliverability 2026: Google, Yahoo, Microsoft",
     desc="What Gmail, Yahoo and Outlook require from senders: SPF, DKIM, DMARC, one-click unsubscribe and spam-rate limits, plus how to set up cold email domains safely.",
     keywords="cold email deliverability, Gmail sender requirements, Yahoo sender requirements, Microsoft Outlook sender requirements, SPF DKIM DMARC cold email, cold email domain setup, email warmup, spam rate 0.3%",
     eyebrow="Guide",
@@ -980,7 +980,7 @@ page(
     slug="gtm-manager", group="Guides", nav="GTM manager: go-to-market, not Tag Manager",
     published="2026-12-07",
     title="GTM Manager (Go-To-Market Manager): Role, Full Form, Jobs",
-    desc="GTM manager means go-to-market manager: the person who takes a product to its buyers. Role, full form, responsibilities, jobs, and how it differs from Google Tag Manager.",
+    desc="GTM manager means go-to-market manager: the person who takes a product to its buyers. Role, full form, duties, jobs, and how it differs from Google Tag Manager.",
     keywords="GTM manager, GTM manager role, GTM manager full form, GTM manager jobs, what is a GTM manager, go-to-market manager, GTM manager meaning, GTM manager vs Google Tag Manager, GTM managers",
     eyebrow="GTM manager",
     h1='GTM manager: the <span class="serif">go-to-market</span> one.',
@@ -1075,7 +1075,7 @@ page(
     slug="guides/what-is-a-gtm-engineer", group="Guides", nav="What is a GTM engineer?",
     published="2026-12-07",
     title="What Is a GTM Engineer? Role, Skills and Tools",
-    desc="A GTM (go-to-market) engineer builds the data, enrichment and automation behind outbound and pipeline. What the role does, the skills it needs and how it differs from a GTM manager.",
+    desc="A GTM engineer builds the data, enrichment and automation behind outbound and pipeline. What the role does, the skills it needs and how it differs from a GTM manager.",
     keywords="what is a GTM engineer, GTM engineer, GTM engineering, go-to-market engineer, GTM engineer role, GTM engineer skills, GTM engineer vs GTM manager, GTM engineer tools",
     eyebrow="Guide",
     h1='What is a GTM <span class="serif">engineer?</span>',
@@ -1550,7 +1550,7 @@ page(
 page(
     slug="gtm-consulting", group="Services", nav="GTM consulting", published=R7,
     title="GTM Consulting: Go-To-Market Consultant for B2B | GTM Managers",
-    desc="Go-to-market consulting that does not stop at the plan: a senior GTM consultant defines your market, ICP, positioning and channels, then runs the outbound that proves it.",
+    desc="GTM consulting that goes past the plan: a senior consultant defines your market, ICP, positioning and channels, then runs the outbound that proves it.",
     keywords="GTM consulting, go-to-market consulting, GTM consultant, go-to-market consultant, GTM strategy consultant, B2B go-to-market consulting, GTM advisory, go-to-market consulting firm",
     eyebrow="GTM consulting",
     h1='GTM consulting that ends in <span class="serif">booked calls.</span>',
@@ -1587,7 +1587,7 @@ page(
 page(
     slug="account-based-outreach", group="Services", nav="Account-based outreach (ABM)", published=R7,
     title="Account-Based Outreach & ABM Outbound Agency | GTM Managers",
-    desc="Account-based outreach for B2B: a named list of target accounts, several decision-makers per account, researched messages on email and LinkedIn, and meetings with buying committees.",
+    desc="Account-based outreach for B2B: named target accounts, several decision-makers each, researched email and LinkedIn messages, and meetings with buying committees.",
     keywords="account-based outreach, ABM outbound, account-based marketing agency, ABM agency, account-based selling, target account outreach, multi-threading outreach, enterprise ABM",
     eyebrow="Account-based outreach",
     h1='Every account you want, <span class="serif">one by one.</span>',
@@ -1617,7 +1617,7 @@ page(
 )
 
 industry("lead-generation-for-startups", "Lead generation for startups",
-         "B2B Lead Generation for Startups: From Founder-Led Sales to Pipeline",
+         "B2B Lead Generation for Startups | GTM Managers",
          "Lead generation for B2B startups: move beyond founder-led sales with outbound email, LinkedIn, warm intros and AI search that book qualified calls.",
          "lead generation for startups, B2B startup lead generation, startup go-to-market, startup outbound, how startups get first customers, founder-led sales, startup sales outsourcing",
          'Beyond founder-led <span class="serif">sales.</span>',
@@ -1629,7 +1629,7 @@ industry("lead-generation-for-startups", "Lead generation for startups",
           ("Can outreach go out under the founder's name?", "Yes. Founder-voice outreach often works best for startups. Every message is approved by you before it is sent.")])
 
 industry("lead-generation-for-fintech", "Lead generation for fintech",
-         "Fintech Lead Generation Agency: B2B Outbound for Financial Technology",
+         "Fintech Lead Generation Agency | B2B Outbound",
          "B2B lead generation for fintech companies: reach finance leaders, banks and payment teams with compliant, credible outreach that books qualified meetings.",
          "fintech lead generation, fintech marketing agency, B2B fintech outbound, sell to banks, sell to CFOs, payments lead generation, regtech lead generation, fintech go-to-market",
          'Credible outreach for <span class="serif">fintech.</span>',
@@ -1640,7 +1640,7 @@ industry("lead-generation-for-fintech", "Lead generation for fintech",
           ("Can you reach banks and financial institutions?", "Yes, with account-based outreach to named institutions and several roles in each, since bank deals involve buying committees.")])
 
 industry("lead-generation-for-cybersecurity", "Lead generation for cybersecurity",
-         "Cybersecurity Lead Generation: Outbound to CISOs and Security Teams",
+         "Cybersecurity Lead Generation: Outbound to CISOs",
          "B2B lead generation for cybersecurity companies: reach CISOs and security leaders with specific, non-alarmist outreach and book qualified meetings.",
          "cybersecurity lead generation, cybersecurity marketing agency, sell to CISOs, security vendor outbound, cybersecurity go-to-market, infosec lead generation, MSSP lead generation",
          'Get past the CISO\'s <span class="serif">inbox.</span>',
@@ -1653,7 +1653,7 @@ industry("lead-generation-for-cybersecurity", "Lead generation for cybersecurity
 R9 = "2026-12-08"
 
 industry("lead-generation-for-logistics", "Lead generation for logistics & supply chain",
-         "Logistics Lead Generation Agency | B2B Outbound for Freight and Supply Chain",
+         "Logistics Lead Generation Agency | Freight & Supply Chain",
          "B2B lead generation for logistics, freight and supply-chain companies: reach operations, procurement and supply-chain leaders and book qualified meetings.",
          "logistics lead generation, freight lead generation, supply chain lead generation, 3PL sales leads, logistics software outbound, freight broker leads, logistics cold email",
          'Reach the people who <span class="serif">move the freight.</span>',
@@ -1665,7 +1665,7 @@ industry("lead-generation-for-logistics", "Lead generation for logistics & suppl
           ("Can you reach supply-chain buyers outside our home market?", f"Yes. We run outreach in {MARKETS}, in the buyer's time zone and with the tone each market expects.")])
 
 industry("lead-generation-for-hr-tech", "Lead generation for HR tech",
-         "HR Tech Lead Generation | Outbound to HR, People and Talent Leaders",
+         "HR Tech Lead Generation | Outbound to HR Leaders",
          "B2B lead generation for HR software and HR services: reach CHROs, people leaders and talent heads with relevant outreach and book qualified demos.",
          "HR tech lead generation, HR software lead generation, sell to CHROs, HR SaaS outbound, people ops software marketing, recruiting software leads, HR tech go-to-market",
          'More demos with the people who <span class="serif">run people.</span>',
@@ -1677,7 +1677,7 @@ industry("lead-generation-for-hr-tech", "Lead generation for HR tech",
 
 industry("lead-generation-for-consulting-firms", "Lead generation for consulting firms",
          "Lead Generation for Consulting Firms | B2B Client Acquisition",
-         "Client acquisition for consulting and advisory firms: senior-to-senior outreach, warm introductions and booked conversations with the executives who hire consultants.",
+         "Client acquisition for consulting firms: senior-to-senior outreach, warm introductions and booked calls with the executives who hire consultants.",
          "lead generation for consulting firms, consulting client acquisition, how to get consulting clients, management consulting lead generation, advisory firm business development, B2B consulting outreach",
          'Win consulting clients without <span class="serif">waiting for referrals.</span>',
          f"GTM Managers runs client acquisition for consulting and advisory firms. We identify the executives who hire firms like yours, time outreach to triggers such as new leaders, funding, expansion and transformation programmes, run senior-to-senior email and LinkedIn in your partners' voice, and book qualified conversations in {MARKETS}.",
@@ -1694,7 +1694,7 @@ for _p in PAGES:
 page(
     slug="guides/sdr-vs-bdr", group="Guides", nav="SDR vs BDR", published=R7,
     title="SDR vs BDR: Differences, Roles and Which You Need",
-    desc="SDR vs BDR explained: sales development reps qualify inbound leads, business development reps prospect outbound. How the roles differ and which one your company needs.",
+    desc="SDR vs BDR: SDRs qualify inbound leads, BDRs prospect outbound. How the two sales roles differ and which one your company needs.",
     keywords="SDR vs BDR, SDR and BDR difference, what is an SDR, what is a BDR, sales development representative, business development representative, SDR meaning, BDR meaning",
     eyebrow="Guide",
     h1='SDR vs BDR: what\'s the <span class="serif">difference?</span>',
