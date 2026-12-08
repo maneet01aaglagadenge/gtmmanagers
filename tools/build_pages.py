@@ -133,6 +133,44 @@ page(
 )
 
 page(
+    slug="gtm-engineering", group="Services", nav="GTM engineering", published="2026-12-08",
+    title="GTM Engineering Agency: Data, Signals and Outbound Systems",
+    desc="GTM engineering as a service: list building, enrichment, buying-signal tracking, sending infrastructure and CRM sync, built and run for B2B outbound.",
+    keywords="GTM engineering, GTM engineering agency, GTM engineering services, GTM engineer for hire, outsourced GTM engineer, Clay agency, outbound automation agency, signal-based outbound, data enrichment for outbound",
+    eyebrow="GTM engineering",
+    h1='GTM engineering, built and <span class="serif">run for you.</span>',
+    answer="GTM engineering is the technical layer behind outbound: the data, enrichment, buying-signal tracking, sending infrastructure and CRM sync that decide who gets contacted, when and from where. GTM Managers builds and runs that layer as part of the engagement, so you get the system and the booked calls without hiring a GTM engineer. Everything is set up in your name.",
+    sections=[
+        ("What GTM engineering covers", ul([
+            "<b>Target lists</b>: companies and roles that match your ideal customer profile, verified before sending.",
+            "<b>Enrichment</b>: the firmographic and contact data each message needs, pulled from data providers and research steps, using tools such as Clay where they fit.",
+            "<b>Buying signals</b>: funding rounds, hiring, new leaders, expansion and public questions, tracked and turned into timely outreach. See <a href=\"/guides/buying-signals/\">buying signals</a>.",
+            "<b>Sending infrastructure</b>: separate sending domains, authenticated and warmed mailboxes, and volume limits. Check yours with the free <a href=\"/free-tools/cold-email-domain-checker/\">domain checker</a>.",
+            "<b>CRM and routing</b>: replies sorted, interested prospects routed to you and every conversation logged in HubSpot or Salesforce.",
+        ])),
+        ("GTM engineering vs hiring a GTM engineer", table(
+            ["", "GTM Managers", "Hire a GTM engineer", "Buy tools only"],
+            [["Who builds the system", "We do", "Your hire", "Your team"],
+             ["Who runs campaigns on it", "We do, with your sign-off", "Often still needs SDRs or a GTM manager", "Your team"],
+             ["Copy, replies and booking", "Included", "Usually not the engineer's job", "Your team"],
+             ["Who owns accounts and data", "You", "You", "You"],
+             ["Measured on", "Qualified booked calls", "Systems shipped", "Usage"]])
+            + "<p>Read <a href=\"/guides/what-is-a-gtm-engineer/\">what a GTM engineer does</a> and how the role differs from a <a href=\"/gtm-manager/\">GTM manager</a>.</p>"),
+        ("Engineering serves the message", "<p>Data and automation decide who hears from you and when. They do not decide whether the buyer replies. That comes from the offer, the copy and the follow-up, which is why GTM Managers runs engineering and execution as one system under one senior GTM manager. See <a href=\"/guides/cold-email-copywriting/\">cold email copywriting</a>.</p>"),
+        ("How it runs", PROCESS),
+        ("You keep control", OWNERSHIP),
+    ],
+    faq=[
+        ("What is GTM engineering?", "GTM engineering is the technical work behind go-to-market: building target lists, enriching data, tracking buying signals, setting up sending infrastructure and connecting it all to the CRM, so outreach reaches the right people at the right time."),
+        ("What does a GTM engineering agency do?", "It builds and maintains that technical layer for you. GTM Managers also runs the campaigns on top of it, including copy, sending, reply handling and booked meetings."),
+        ("Do you use Clay?", "We use data and enrichment tools such as Clay where they fit the campaign, and keep accounts in your name. The tool matters less than the list, the signal and the message."),
+        ("Should I hire a GTM engineer or use an agency?", "Hire one if you already have people to run campaigns on the system and want it in-house long-term. Use an agency if you want the system and the meetings without building a team first."),
+    ],
+    service="GTM engineering",
+    related=["guides/what-is-a-gtm-engineer", "gtm-as-a-service", "vs/clay", "guides/buying-signals"],
+)
+
+page(
     slug="b2b-lead-generation-agency", group="Services", nav="B2B lead generation agency",
     title="B2B Lead Generation Agency | Done-for-You Outbound",
     desc="Done-for-you B2B lead generation and appointment setting. We run outbound email and LinkedIn, handle replies and book qualified meetings you own.",
@@ -896,21 +934,14 @@ page(
 )
 
 page(
-    slug="guides/what-is-a-gtm-manager", group="Guides", nav="What is a GTM manager?",
-    title="What Is a GTM Manager? Role, Skills and How to Become One",
-    desc="What a GTM (go-to-market) manager does, the skills the role needs, how to become one, and when a company should hire or outsource a GTM manager.",
-    keywords="what is a GTM manager, GTM manager, GTM manager meaning, GTM manager role, go-to-market manager job description, how to become a GTM manager, GTM manager skills, what is GTM position, GTM managers",
-    eyebrow="Guide",
-    h1='What is a GTM <span class="serif">manager?</span>',
-    answer="A GTM (go-to-market) manager plans and runs how a product reaches its buyers and turns into revenue. They define the ideal customer, shape positioning, choose channels such as outbound email, LinkedIn and content, coordinate product, marketing and sales, and track pipeline. Companies hire one full-time or work with a fractional, outsourced GTM manager.",
+    slug="guides/what-is-a-gtm-manager", group="Guides", nav="How to become a GTM manager", modified="2026-12-08",
+    title="How to Become a GTM Manager: Skills, Career Path and Jobs",
+    desc="How to become a GTM (go-to-market) manager: the skills the role needs, a five-step career path, the roles people move from, and how to land a GTM job.",
+    keywords="how to become a GTM manager, GTM manager career, GTM manager skills, GTM career path, how to get a job in GTM, go-to-market manager career, what is a GTM position, GTM jobs",
+    eyebrow="Career guide",
+    h1='How to become a GTM <span class="serif">manager.</span>',
+    answer="To become a GTM (go-to-market) manager, start in a customer-facing role such as sales development, sales or customer success, learn ICP, positioning and funnel metrics, then own a launch or run real outbound that books meetings. Results you can show matter more than titles. For what the role is, see the <a href=\"/gtm-manager/\">GTM manager</a> pillar page.",
     sections=[
-        ("What a GTM manager does", ul([
-            "<b>Defines the audience</b>: the ideal customer profile (ICP), buyer personas and the problem the product solves.",
-            "<b>Positions the product</b>: why a buyer should care, and how it compares with the alternatives.",
-            "<b>Chooses and runs channels</b>: outbound email, LinkedIn, partnerships, events, content and AI search.",
-            "<b>Aligns teams</b>: product, marketing, sales and customer success on one plan and one message.",
-            "<b>Measures and iterates</b>: pipeline, conversion rates, customer acquisition cost and win rates.",
-        ])),
         ("Skills the role needs", ul([
             "Customer understanding: talking to buyers and turning what they say into messaging.",
             "Channel execution: knowing how outbound, LinkedIn and content actually produce meetings.",
@@ -925,21 +956,24 @@ page(
             "Run real outbound: build a list, write the messages, handle replies and book meetings. Few skills are more valued.",
             "Write up what you did and what it produced; results are the portfolio.",
         ])),
-        ("GTM manager vs product marketing manager vs sales manager", table(["Role", "Main focus", "Measured on"], [
-            ["GTM manager", "The whole route to revenue: audience, channels, launch and pipeline", "Pipeline and revenue from new markets or products"],
-            ["Product marketing manager", "Positioning, messaging, launches and sales enablement", "Adoption, win rates, launch results"],
-            ["Sales manager", "Running the sales team and closing deals", "Closed revenue and quota"]])),
+        ("Roles people move into GTM from", table(["Starting role", "What it teaches", "Gap to close"], [
+            ["SDR / BDR", "Prospecting, messaging, objection handling", "Strategy, positioning and cross-team planning"],
+            ["Account executive", "How buyers decide and sign", "Channel building and top-of-funnel"],
+            ["Product marketing", "Positioning, launches, enablement", "Running outbound and owning pipeline"],
+            ["Growth / demand gen", "Channels, testing, metrics", "Sales-led motions and buyer conversations"],
+            ["Customer success", "Why customers stay and expand", "New-market targeting and outbound"]])
+            + "<p>How the GTM manager role compares with product marketing and sales manager roles is covered on the <a href=\"/gtm-manager/\">GTM manager page</a>.</p>"),
         ("Need a GTM manager rather than wanting to become one?", "<p>If you are a company that wants go-to-market done, you can <a href=\"/hire-a-gtm-manager/\">hire a fractional GTM manager</a> from GTM Managers. We run the work and book qualified calls. See also our <a href=\"/guides/go-to-market-strategy/\">go-to-market strategy guide</a>.</p>"),
     ],
     faq=[
-        ("What does GTM stand for?", "GTM stands for go-to-market: the plan and activity that bring a product to its buyers. In web analytics, GTM can also mean Google Tag Manager, an unrelated tracking tool."),
+        ("How long does it take to become a GTM manager?", "There is no fixed path. Most GTM managers have several years in sales, marketing or growth roles first, plus at least one launch or channel they built and measured themselves."),
         ("What is a GTM position?", "A GTM position is any role focused on taking a product to market, such as GTM manager, GTM strategist, GTM engineer or go-to-market lead. These roles sit between product, marketing and sales."),
         ("How do I get a job in GTM?", "Most people move into GTM from sales development, sales, product marketing, growth or customer success. Owning a launch or running real outbound that produced meetings is the strongest evidence for a GTM role."),
         ("Who is responsible for GTM strategy?", "Usually a GTM manager, head of growth or chief revenue officer, working with product, marketing and sales leaders. In startups it is often the founder until a GTM manager is hired or outsourced."),
         ("Can I outsource the GTM manager role?", "Yes. A fractional or outsourced GTM manager, such as GTM Managers provides, runs the go-to-market work for you without a full-time hire."),
     ],
     service="Fractional GTM manager",
-    related=["hire-a-gtm-manager", "guides/go-to-market-strategy", "guides/what-is-gtm", "go-to-market-agency"],
+    related=["gtm-manager", "guides/gtm-manager-job-description", "guides/what-is-a-gtm-engineer", "guides/fractional-vs-full-time-gtm-manager"],
 )
 
 page(
@@ -982,7 +1016,7 @@ page(
         ("How long does it take to see results from a GTM strategy?", "Outbound usually produces first conversations within weeks of launch once infrastructure is ready; search and AI-search results build over months."),
     ],
     service="Go-to-market strategy and execution",
-    related=["guides/what-is-a-gtm-manager", "hire-a-gtm-manager", "go-to-market-agency", "guides/what-is-gtm"],
+    related=["gtm-manager", "hire-a-gtm-manager", "go-to-market-agency", "guides/what-is-gtm"],
 )
 
 page(
@@ -998,9 +1032,9 @@ page(
         ("GTM in marketing", "<p>In marketing, GTM covers positioning, messaging, launches, content and demand generation: making sure the right buyers hear about the product and understand why it matters.</p>"),
         ("Common GTM terms", table(["Term", "Meaning"], [
             ["GTM strategy", "The plan for reaching and winning buyers (<a href=\"/guides/go-to-market-strategy/\">guide</a>)"],
-            ["GTM manager", "The person who plans and runs it (<a href=\"/guides/what-is-a-gtm-manager/\">guide</a>)"],
+            ["GTM manager", "The person who plans and runs it (<a href=\"/gtm-manager/\">GTM manager</a>)"],
             ["GTM motion", "Sales-led, product-led or marketing-led route to revenue"],
-            ["GTM engineer", "A technical role building data and automation for outbound"],
+            ["GTM engineer", "A technical role building data and automation for outbound (<a href=\"/guides/what-is-a-gtm-engineer/\">guide</a>)"],
             ["GTM agency", "An outside team that runs go-to-market for a company (<a href=\"/go-to-market-agency/\">example</a>)"],
             ["ICP", "Ideal customer profile: the companies and roles a GTM plan targets"]])),
         ("GTM vs Google Tag Manager", "<p>Google Tag Manager, also abbreviated GTM, is a free Google tool for adding tracking tags to a website. It is unrelated to go-to-market. If you meant the tracking tool, see Google's own documentation.</p>"),
@@ -1010,20 +1044,20 @@ page(
         ("What is GTM in sales?", "GTM in sales is the way a company finds, reaches and wins customers: target accounts, outreach channels, sales process and pipeline."),
         ("What is a GTM team?", "The people responsible for taking a product to market, typically spanning marketing, sales, sales development, customer success and revenue operations."),
     ],
-    related=["guides/what-is-a-gtm-manager", "guides/go-to-market-strategy", "hire-a-gtm-manager", "go-to-market-agency"],
+    related=["gtm-manager", "guides/go-to-market-strategy", "gtm-as-a-service", "go-to-market-agency"],
 )
 
 # ---------- "gtm manager" query cluster (round 6, 2026-12-07) ----------
 # Google treats the bare query "gtm manager" as Google Tag Manager. These pages target the
 # go-to-market side of that results page: People Also Ask and "People also search for" queries.
 page(
-    slug="gtm-manager", group="Guides", nav="GTM manager: go-to-market, not Tag Manager",
-    published="2026-12-07",
-    title="GTM Manager (Go-To-Market Manager): Role, Full Form, Jobs",
+    slug="gtm-manager", group="Guides", nav="GTM manager (go-to-market manager)",
+    published="2026-12-07", modified="2026-12-08",
+    title="GTM Manager: Meaning, Role, Skills and Full Form (Go-To-Market)",
     desc="GTM manager means go-to-market manager: the person who takes a product to its buyers. Role, full form, duties, jobs, and how it differs from Google Tag Manager.",
-    keywords="GTM manager, GTM manager role, GTM manager full form, GTM manager jobs, what is a GTM manager, go-to-market manager, GTM manager meaning, GTM manager vs Google Tag Manager, GTM managers",
+    keywords="GTM manager, what is a GTM manager, GTM manager meaning, GTM manager role, GTM manager responsibilities, GTM manager skills, GTM manager full form, go-to-market manager, GTM manager jobs, GTM manager vs product marketing manager, GTM manager vs Google Tag Manager, GTM managers",
     eyebrow="GTM manager",
-    h1='GTM manager: the <span class="serif">go-to-market</span> one.',
+    h1='What is a GTM manager? <span class="serif">The go-to-market role, explained.</span>',
     answer="A GTM manager is a go-to-market manager: the person who plans and runs how a product reaches its buyers and becomes revenue. They choose the market and ideal customer, shape the message, run channels such as outbound email and LinkedIn, and own pipeline. GTM manager is a job title; Google Tag Manager is an unrelated Google tracking tool that shares the abbreviation.",
     sections=[
         ("Two meanings of \"GTM manager\"", table(["", "GTM manager (go-to-market)", "Google Tag Manager (GTM)"], [
@@ -1031,7 +1065,7 @@ page(
             ["What it does", "Takes a product to market and builds sales pipeline", "Adds and manages tracking tags on websites and apps"],
             ["Who uses it", "B2B companies, startups and enterprises launching products or entering new markets", "Marketers and analysts setting up web analytics and conversion tracking"],
             ["Typical words around it", "ICP, positioning, outbound, pipeline, launch", "Tags, triggers, variables, containers, data layer"],
-            ["Where to go", "This page and <a href=\"/guides/what-is-a-gtm-manager/\">what a GTM manager does</a>", "Google's own Tag Manager help pages"]])),
+            ["Where to go", "This page", "Google's own Tag Manager help pages"]])),
         ("GTM manager full form", "<p><b>GTM manager</b> stands for <b>go-to-market manager</b>. You will also see go-to-market lead, GTM lead, GTM strategist and head of GTM for similar roles. The plural, <b>GTM Managers</b>, is also the name of this agency, which provides <a href=\"/hire-a-gtm-manager/\">fractional GTM managers</a> to companies.</p>"),
         ("The GTM manager role in one list", ul([
             "<b>Market and buyer</b>: which country, which companies, which roles sign.",
@@ -1039,7 +1073,19 @@ page(
             "<b>Channels</b>: outbound email, LinkedIn, partners, events, content and AI search.",
             "<b>Launch</b>: coordinating product, marketing, sales and customer success on one plan.",
             "<b>Pipeline</b>: qualified meetings, conversion and revenue, reviewed weekly.",
-        ]) + "<p>A full breakdown, with skills and a comparison with product marketing and sales roles, is in <a href=\"/guides/what-is-a-gtm-manager/\">What is a GTM manager?</a></p>"),
+        ])),
+        ("Skills a GTM manager needs", ul([
+            "<b>Customer understanding</b>: talking to buyers and turning what they say into targeting and messaging.",
+            "<b>Channel execution</b>: knowing how outbound email, LinkedIn, partners and content actually produce meetings.",
+            "<b>Analytical thinking</b>: reading funnel data weekly and deciding what to change.",
+            "<b>Cross-team leadership</b>: getting product, marketing and sales behind one plan.",
+            "<b>Market knowledge</b>: how buyers in the US, UK, Europe, Japan or the Middle East decide.",
+        ]) + "<p>Want to move into the role? See <a href=\"/guides/what-is-a-gtm-manager/\">how to become a GTM manager</a>.</p>"),
+        ("GTM manager vs product marketing manager vs sales manager", table(["Role", "Main focus", "Measured on"], [
+            ["GTM manager", "The whole route to revenue: market, buyer, channels, launch and pipeline", "Pipeline and revenue from new markets or products"],
+            ["Product marketing manager", "Positioning, messaging, launches and sales enablement", "Adoption, win rates, launch results"],
+            ["Sales manager", "Running the sales team and closing deals", "Closed revenue and quota"],
+            ["GTM engineer", "Data, enrichment and automation behind outbound", "List quality, signal coverage, system reliability"]])),
         ("GTM manager jobs", "<p>GTM manager roles are usually advertised as GTM manager, go-to-market manager, GTM lead, GTM strategist or GTM engineer, mostly at B2B software, AI and technology companies. Search job boards with several of these titles, not only one. For what these jobs typically ask for, see the <a href=\"/guides/gtm-manager-job-description/\">GTM manager job description</a>; for the technical variant, see <a href=\"/guides/what-is-a-gtm-engineer/\">what a GTM engineer does</a>.</p>"),
         ("Hiring a GTM manager vs outsourcing one", table(["", "Full-time hire", "Fractional / outsourced (GTM Managers)"], [
             ["Who does the work", "One person, who then needs tools, data and often SDRs", "A named senior GTM manager plus a team that runs the channels"],
@@ -1047,17 +1093,26 @@ page(
             ["What you own", "The hire's output", "All domains, mailboxes, lists, leads and CRM records"],
             ["Measured on", "Whatever the role is set up to own", "Qualified booked calls"]])
             + "<p>See <a href=\"/hire-a-gtm-manager/\">hire a GTM manager</a> or <a href=\"#contact\">book a 30-minute GTM call</a>.</p>"),
+        ("Everything about GTM managers", table(["If you want to…", "Read"], [
+            ["Become a GTM manager", "<a href=\"/guides/what-is-a-gtm-manager/\">How to become a GTM manager</a>"],
+            ["Write a job ad or hire one", "<a href=\"/guides/gtm-manager-job-description/\">GTM manager job description</a>"],
+            ["Decide fractional or full-time", "<a href=\"/guides/fractional-vs-full-time-gtm-manager/\">Fractional vs full-time GTM manager</a>"],
+            ["Understand the technical role", "<a href=\"/guides/what-is-a-gtm-engineer/\">What is a GTM engineer?</a>"],
+            ["Get a GTM manager without hiring", "<a href=\"/hire-a-gtm-manager/\">Hire a fractional GTM manager</a> or <a href=\"/gtm-as-a-service/\">GTM as a service</a>"],
+            ["Understand go-to-market itself", "<a href=\"/guides/what-is-gtm/\">What does GTM mean?</a> and <a href=\"/guides/go-to-market-strategy/\">GTM strategy</a>"]])),
     ],
     faq=[
         ("What is a GTM manager?", "A GTM manager is a go-to-market manager: the person responsible for taking a product to its buyers, from choosing the market and ideal customer to positioning, channels, launch and pipeline."),
         ("What is the full form of GTM manager?", "Go-to-market manager. In web analytics, GTM can also stand for Google Tag Manager, a Google tracking tool, which is unrelated to the job title."),
         ("Is a GTM manager the same as Google Tag Manager?", "No. A GTM manager is a person who runs go-to-market. Google Tag Manager is free Google software for managing tracking tags on websites."),
+        ("What skills does a GTM manager need?", "Customer understanding, hands-on channel execution such as outbound and LinkedIn, analytical thinking about funnel data, cross-team leadership and knowledge of how buyers in the target market decide."),
+        ("What is the difference between a GTM manager and a product marketing manager?", "A product marketing manager owns positioning, messaging and launches. A GTM manager owns the whole route to revenue, including channels and pipeline, and is measured on pipeline and revenue."),
         ("What does a GTM manager do day to day?", "Reviews pipeline and campaign results, talks to buyers and sales, refines targeting and messaging, plans launches and coordinates product, marketing and sales on one plan."),
         ("Where can I find GTM manager jobs?", "On general job boards and LinkedIn, searching for GTM manager, go-to-market manager, GTM lead, GTM strategist and GTM engineer. Most openings are at B2B software, AI and technology companies."),
         ("Can a company hire a GTM manager part-time?", "Yes. A fractional GTM manager works part-time or as an outsourced service. GTM Managers provides a named senior GTM manager and a team who run outbound, LinkedIn and AI search and book qualified calls."),
     ],
     service="Fractional GTM manager",
-    related=["guides/what-is-a-gtm-manager", "hire-a-gtm-manager", "guides/gtm-manager-job-description", "guides/what-is-gtm"],
+    related=["hire-a-gtm-manager", "guides/what-is-a-gtm-manager", "guides/gtm-manager-job-description", "gtm-as-a-service"],
 )
 
 page(
@@ -1138,7 +1193,7 @@ page(
             ["Main question", "How do we run this reliably and at scale?", "Who do we target, with what message, through which channel?"],
             ["Output", "Data pipelines, workflows, automations", "Strategy, campaigns, launches and pipeline"],
             ["Measured on", "Data quality, speed, system reliability", "Qualified meetings and revenue"]])
-            + "<p>Small teams often need both skill sets in one engagement. GTM Managers covers both: a <a href=\"/hire-a-gtm-manager/\">senior GTM manager</a> sets the strategy and the team builds and runs the systems.</p>"),
+            + "<p>Small teams often need both skill sets in one engagement. GTM Managers covers both: a <a href=\"/hire-a-gtm-manager/\">senior GTM manager</a> sets the strategy and the team builds and runs the systems. See <a href=\"/gtm-engineering/\">GTM engineering as a service</a>.</p>"),
     ],
     faq=[
         ("What does a GTM engineer do?", "A GTM engineer builds the data, enrichment, signal tracking, outbound and CRM automation that a go-to-market team uses to find and contact buyers."),
@@ -2298,9 +2353,25 @@ def contextual(h, p):
 def _anchor(h):
     return re.sub(r"[^a-z0-9]+", "-", strip_tags(h).lower()).strip("-")[:60].rstrip("-")
 
+_GTM_RE = re.compile(r"\b(GTM manager)\b(?!s| job| \(| vs)")
+
+def link_first_gtm_manager(body):
+    """Link the first plain-text 'GTM manager' in a page body to the /gtm-manager/ pillar (internal anchor text)."""
+    parts = re.split(r"(<a\b.*?</a>|<h2>.*?</h2>|<th[^>]*>.*?</th>|<[^>]+>)", body, flags=re.S)
+    for i, part in enumerate(parts):
+        if part.startswith("<"):
+            continue
+        m = _GTM_RE.search(part)
+        if m:
+            parts[i] = part[:m.start()] + '<a href="/gtm-manager/">' + m.group(1) + "</a>" + part[m.end():]
+            return "".join(parts)
+    return body
+
 def render(p):
     u = url(p)
     sections = "".join(f'<section id="{_anchor(contextual(h, p))}"><h2>{contextual(h, p)}</h2>{b}</section>' for h, b in p["sections"])
+    if p["slug"] != "gtm-manager" and 'href="/gtm-manager/"' not in sections:
+        sections = link_first_gtm_manager(sections)
     if p.get("hub"):
         sections = hub_body()
     faq = ""

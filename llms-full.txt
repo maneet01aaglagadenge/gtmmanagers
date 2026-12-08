@@ -99,6 +99,18 @@ A: Outbound needs a few weeks of set-up and domain warm-up before launch. First 
 Q: Is GTM as a service the same as outsourced SDR?
 A: Outsourced SDR covers prospecting and booking. GTM as a service also covers the strategy around it: market choice, buyer definition, positioning, channel mix and AI-search visibility. See outsourced SDR.
 
+### GTM engineering
+URL: https://gtmmanagers.com/gtm-engineering/
+GTM engineering is the technical layer behind outbound: the data, enrichment, buying-signal tracking, sending infrastructure and CRM sync that decide who gets contacted, when and from where. GTM Managers builds and runs that layer as part of the engagement, so you get the system and the booked calls without hiring a GTM engineer. Everything is set up in your name.
+Q: What is GTM engineering?
+A: GTM engineering is the technical work behind go-to-market: building target lists, enriching data, tracking buying signals, setting up sending infrastructure and connecting it all to the CRM, so outreach reaches the right people at the right time.
+Q: What does a GTM engineering agency do?
+A: It builds and maintains that technical layer for you. GTM Managers also runs the campaigns on top of it, including copy, sending, reply handling and booked meetings.
+Q: Do you use Clay?
+A: We use data and enrichment tools such as Clay where they fit the campaign, and keep accounts in your name. The tool matters less than the list, the signal and the message.
+Q: Should I hire a GTM engineer or use an agency?
+A: Hire one if you already have people to run campaigns on the system and want it in-house long-term. Use an agency if you want the system and the meetings without building a team first.
+
 ### B2B lead generation agency
 URL: https://gtmmanagers.com/b2b-lead-generation-agency/
 GTM Managers is a done-for-you B2B lead generation and appointment-setting agency. We build the target list, set up separate warmed sending domains, write and send outbound email and LinkedIn messages you approve, handle every reply, and book qualified meetings into your calendar. A lead only counts when the right person has replied with interest and agreed to talk.
@@ -581,11 +593,11 @@ A: No. Use separate domains created and warmed for outreach, so your primary dom
 Q: How many cold emails can I send per day?
 A: There is no single safe number. Keep volume per mailbox modest, spread sending across warmed mailboxes and domains, and watch complaint and bounce rates closely.
 
-### What is a GTM manager?
+### How to become a GTM manager
 URL: https://gtmmanagers.com/guides/what-is-a-gtm-manager/
-A GTM (go-to-market) manager plans and runs how a product reaches its buyers and turns into revenue. They define the ideal customer, shape positioning, choose channels such as outbound email, LinkedIn and content, coordinate product, marketing and sales, and track pipeline. Companies hire one full-time or work with a fractional, outsourced GTM manager.
-Q: What does GTM stand for?
-A: GTM stands for go-to-market: the plan and activity that bring a product to its buyers. In web analytics, GTM can also mean Google Tag Manager, an unrelated tracking tool.
+To become a GTM (go-to-market) manager, start in a customer-facing role such as sales development, sales or customer success, learn ICP, positioning and funnel metrics, then own a launch or run real outbound that books meetings. Results you can show matter more than titles. For what the role is, see the GTM manager pillar page.
+Q: How long does it take to become a GTM manager?
+A: There is no fixed path. Most GTM managers have several years in sales, marketing or growth roles first, plus at least one launch or channel they built and measured themselves.
 Q: What is a GTM position?
 A: A GTM position is any role focused on taking a product to market, such as GTM manager, GTM strategist, GTM engineer or go-to-market lead. These roles sit between product, marketing and sales.
 Q: How do I get a job in GTM?
@@ -617,7 +629,7 @@ A: GTM in sales is the way a company finds, reaches and wins customers: target a
 Q: What is a GTM team?
 A: The people responsible for taking a product to market, typically spanning marketing, sales, sales development, customer success and revenue operations.
 
-### GTM manager: go-to-market, not Tag Manager
+### GTM manager (go-to-market manager)
 URL: https://gtmmanagers.com/gtm-manager/
 A GTM manager is a go-to-market manager: the person who plans and runs how a product reaches its buyers and becomes revenue. They choose the market and ideal customer, shape the message, run channels such as outbound email and LinkedIn, and own pipeline. GTM manager is a job title; Google Tag Manager is an unrelated Google tracking tool that shares the abbreviation.
 Q: What is a GTM manager?
@@ -626,6 +638,10 @@ Q: What is the full form of GTM manager?
 A: Go-to-market manager. In web analytics, GTM can also stand for Google Tag Manager, a Google tracking tool, which is unrelated to the job title.
 Q: Is a GTM manager the same as Google Tag Manager?
 A: No. A GTM manager is a person who runs go-to-market. Google Tag Manager is free Google software for managing tracking tags on websites.
+Q: What skills does a GTM manager need?
+A: Customer understanding, hands-on channel execution such as outbound and LinkedIn, analytical thinking about funnel data, cross-team leadership and knowledge of how buyers in the target market decide.
+Q: What is the difference between a GTM manager and a product marketing manager?
+A: A product marketing manager owns positioning, messaging and launches. A GTM manager owns the whole route to revenue, including channels and pipeline, and is measured on pipeline and revenue.
 Q: What does a GTM manager do day to day?
 A: Reviews pipeline and campaign results, talks to buyers and sales, refines targeting and messaging, plans launches and coordinates product, marketing and sales on one plan.
 Q: Where can I find GTM manager jobs?
