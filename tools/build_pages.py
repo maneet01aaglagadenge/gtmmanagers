@@ -13,7 +13,7 @@ Content rules (keep them when editing):
 import json, html, os, datetime, re
 
 SITE = "https://gtmmanagers.com"
-TODAY = "2026-12-07"
+TODAY = "2026-12-08"
 PREV = "2026-12-05"  # publish date used for pages from earlier rounds
 
 def modified(p):
@@ -1646,6 +1646,47 @@ industry("lead-generation-for-cybersecurity", "Lead generation for cybersecurity
          [("How do cybersecurity companies get leads?", "Through targeted outbound to security leaders timed by buying signals, partnerships with MSPs and resellers, warm introductions and technical content. GTM Managers runs the outbound and introductions."),
           ("Do CISOs respond to cold email?", "Generic vendor email is widely ignored. Short, specific messages tied to a real trigger, sent to a well-defined list, perform far better than volume sending.")])
 
+R9 = "2026-12-08"
+
+industry("lead-generation-for-logistics", "Lead generation for logistics & supply chain",
+         "Logistics Lead Generation Agency | B2B Outbound for Freight and Supply Chain",
+         "B2B lead generation for logistics, freight and supply-chain companies: reach operations, procurement and supply-chain leaders and book qualified meetings.",
+         "logistics lead generation, freight lead generation, supply chain lead generation, 3PL sales leads, logistics software outbound, freight broker leads, logistics cold email",
+         'Reach the people who <span class="serif">move the freight.</span>',
+         f"GTM Managers runs B2B lead generation for logistics providers, freight forwarders, 3PLs and supply-chain software companies. We reach heads of operations, procurement and supply chain, time outreach to signals such as new warehouses, expansion and leadership changes, run email and LinkedIn you approve, and book qualified meetings in {MARKETS}.",
+         ["Heads of operations, logistics and supply chain.", "Procurement and purchasing leaders who choose carriers, 3PLs and software.", "COOs and CFOs at shippers, manufacturers, retailers and D2C brands."],
+         ["Operational specifics beat slogans: lanes, transit times, capacity, visibility and cost per shipment.", "Signals: new warehouses or sites, expansion into a region, new operations leaders, hiring for logistics roles.", "Timing around contract and tender cycles, which often decide when a buyer will switch.", "Peer proof from the same industry and lane, since logistics buyers trust what has worked for similar shippers."],
+         [("How do logistics companies get B2B leads?", "Mostly through targeted outbound to operations and procurement leaders, tender and RFP participation, referrals and partnerships. GTM Managers runs the outbound: list building, signal timing, email and LinkedIn, reply handling and booked meetings."),
+          ("Does cold email work for freight and 3PL sales?", "Yes, when it is specific. A short message tied to a real trigger, such as a new site or a lane the prospect ships, performs far better than a generic capabilities pitch."),
+          ("Can you reach supply-chain buyers outside our home market?", f"Yes. We run outreach in {MARKETS}, in the buyer's time zone and with the tone each market expects.")])
+
+industry("lead-generation-for-hr-tech", "Lead generation for HR tech",
+         "HR Tech Lead Generation | Outbound to HR, People and Talent Leaders",
+         "B2B lead generation for HR software and HR services: reach CHROs, people leaders and talent heads with relevant outreach and book qualified demos.",
+         "HR tech lead generation, HR software lead generation, sell to CHROs, HR SaaS outbound, people ops software marketing, recruiting software leads, HR tech go-to-market",
+         'More demos with the people who <span class="serif">run people.</span>',
+         f"GTM Managers runs lead generation for HR software and HR service companies. We reach CHROs, heads of people, talent acquisition and HR operations, use signals such as hiring surges, new HR leaders and expansion to time outreach, run email and LinkedIn you approve, and book qualified demos in {MARKETS}.",
+         ["CHROs, chief people officers and heads of HR.", "Talent acquisition, recruiting and HR operations leaders.", "Finance and IT stakeholders who sign off on HR software."],
+         ["Signals: rapid hiring, a new people leader, office openings, funding rounds and restructuring.", "Outcome language HR leaders use: time to hire, retention, employee experience and admin hours saved.", "Respect for HR buyers' inboxes: short, relevant messages instead of volume.", "Local rules and norms: employment and data-protection expectations differ across the US, UK and Europe."],
+         [("How do HR tech companies generate leads?", "Through outbound to HR and talent leaders timed by hiring and leadership signals, partnerships with payroll and HR platforms, events and content. GTM Managers runs the outbound and books qualified demos."),
+          ("Who should HR software outreach target?", "Usually the head of people or talent for the problem, plus the finance or IT stakeholder who approves the purchase. We map these roles with you before launch.")])
+
+industry("lead-generation-for-consulting-firms", "Lead generation for consulting firms",
+         "Lead Generation for Consulting Firms | B2B Client Acquisition",
+         "Client acquisition for consulting and advisory firms: senior-to-senior outreach, warm introductions and booked conversations with the executives who hire consultants.",
+         "lead generation for consulting firms, consulting client acquisition, how to get consulting clients, management consulting lead generation, advisory firm business development, B2B consulting outreach",
+         'Win consulting clients without <span class="serif">waiting for referrals.</span>',
+         f"GTM Managers runs client acquisition for consulting and advisory firms. We identify the executives who hire firms like yours, time outreach to triggers such as new leaders, funding, expansion and transformation programmes, run senior-to-senior email and LinkedIn in your partners' voice, and book qualified conversations in {MARKETS}.",
+         ["C-level executives and functional heads who commission consulting work.", "Leaders newly in role, who often bring in outside help in their first months.", "Private-equity operating partners and portfolio companies."],
+         ["Expertise first: a specific point of view on the buyer's problem earns the reply, not a list of services.", "Senior-to-senior messaging from partners' own profiles, with a named person behind every message.", "Triggers: new executives, funding, acquisitions, market entry and regulatory change.", "Warm paths: introductions through mutual connections and alumni networks; see <a href=\"/network-led-outreach/\">network-led outreach</a>."],
+         [("How do consulting firms get new clients?", "Most rely on referrals and repeat work. Adding a steady outbound channel, timed by triggers such as new executives and funding, makes growth less dependent on who happens to refer you. GTM Managers runs that channel and books the conversations."),
+          ("Does outbound work for high-value consulting services?", "Yes, when it is senior, specific and low-volume. A short message from a partner with a relevant point of view starts a conversation; a services brochure does not."),
+          ("Will outreach go out in our partners' names?", "Yes, with their approval. Messages are written in each partner's voice and nothing sends without sign-off.")])
+
+for _p in PAGES:
+    if _p["slug"] in ("lead-generation-for-logistics", "lead-generation-for-hr-tech", "lead-generation-for-consulting-firms"):
+        _p["published"] = R9
+
 page(
     slug="guides/sdr-vs-bdr", group="Guides", nav="SDR vs BDR", published=R7,
     title="SDR vs BDR: Differences, Roles and Which You Need",
@@ -2051,7 +2092,7 @@ LEAD_FORM = """<form class="form" id="lead-form" aria-label="Book a GTM call" no
    <p class="form-status" role="status" aria-live="polite" hidden></p>
   </form>"""
 
-CSS_HREF = "/assets/pages.css?v=2"
+CSS_HREF = "/assets/pages.css?v=3"
 GROUP_ORDER = ["Services", "Regions", "Industries", "Markets", "Compare", "Guides", "Company"]
 
 def url(p):
@@ -2202,13 +2243,14 @@ def render(p):
  <div class="foot-cols">{footer_links()}</div>
  <p class="copy">&copy; 2026 GTM Managers &middot; Product is king. Distribution is god.</p>
 </div></footer>
+<a class="sticky-cta" href="#contact">Book a 30-minute GTM call &rarr;</a>
 <script src="/assets/lead.js" defer></script>
 </body>
 </html>
 '''
 
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
-CHANGED = {"guides/what-is-a-gtm-manager", "guides/what-is-gtm", "glossary", "resources", "hire-a-gtm-manager", "vs/in-house-sdr-team", "enterprise-lead-generation", "guides/cold-email-copywriting", "linkedin-outreach-agency", "guides/go-to-market-strategy"}
+CHANGED = {"resources"}
 
 def build():
     for p in PAGES:

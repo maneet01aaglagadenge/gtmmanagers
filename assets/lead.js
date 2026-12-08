@@ -32,3 +32,9 @@
       .then(function () { btn.disabled = false; });
   });
 })();
+/* Hide the mobile sticky CTA while the form itself is on screen. */
+(function () {
+  var b = document.querySelector('.sticky-cta'), c = document.getElementById('contact');
+  if (!b || !c || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (es) { b.style.display = es[0].isIntersecting ? 'none' : ''; }).observe(c);
+})();
