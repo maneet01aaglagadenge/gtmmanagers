@@ -257,6 +257,18 @@ A: There is no official number. Many teams keep cold email per mailbox low and s
 Q: How many mailboxes should one sending domain have?
 A: A common setup is two to three mailboxes per sending domain, so that a problem on one domain affects only a small share of sending. The calculator assumes three.
 
+### GTM plan generator
+URL: https://gtmmanagers.com/free-tools/gtm-plan-generator/
+Answer nine short questions about your product, buyer, market, proof and price, and this free generator writes a one-page go-to-market (GTM) plan for your company: market, ideal customer, positioning statement, pricing check, one or two channels with first steps, a 90-day plan and the metrics to review weekly. Copy it or save it as a PDF.
+Q: How do I create a GTM plan for my company?
+A: Pick one market, define the buyer and the trigger that shows a need now, write a positioning statement with proof, choose one or two channels, plan the first 90 days and review qualified meetings weekly. The generator above turns your answers into that plan.
+Q: Is there a free GTM template?
+A: Yes. This page generates a filled-in one-page GTM plan for free, and our GTM plan template gives the blank version with an example.
+Q: What is GTM in a company?
+A: In a company, GTM (go-to-market) is the plan and the work that take a product to the customers who will pay for it: target market, ideal customer, positioning, pricing, channels, sales process and launch.
+Q: Can someone run the GTM plan for us?
+A: Yes. GTM Managers is a go-to-market agency: a senior GTM manager runs the plan, from outbound and LinkedIn to booked meetings.
+
 ## Regions
 
 ### B2B lead generation agency UK
@@ -614,6 +626,12 @@ Q: What is a GTM strategy?
 A: A GTM strategy is the plan for how a product reaches the buyers who will pay for it: which market, which customer, what message, which channels and how success is measured.
 Q: What are good GTM strategies for B2B?
 A: Starting with one market and one well-defined buyer; leading with a concrete outcome and proof; running outbound email and LinkedIn timed by buying signals; publishing comparison and answer pages buyers and AI assistants find; and measuring qualified meetings weekly.
+Q: What is GTM in a company?
+A: In a company, GTM (go-to-market) is the plan and work that take a product to the customers who will pay for it: market, ideal customer, positioning, pricing, channels, sales process and launch.
+Q: What are the top GTM tools?
+A: Most B2B GTM stacks combine a CRM (HubSpot or Salesforce), contact data (Apollo.io or Cognism), enrichment (Clay), cold email sending (Smartlead, Instantly or lemlist), LinkedIn Sales Navigator, and a planning tool such as Asana or Notion.
+Q: How do I make a GTM strategy for my company?
+A: Pick one market and one buyer, write positioning with proof, choose one or two channels, launch, and review qualified meetings weekly. The free GTM plan generator drafts it for you.
 Q: What should a GTM plan include?
 A: Target market, ideal customer profile, positioning, pricing, GTM motion, channels, launch timeline, owners and the metrics you will review.
 Q: How long does it take to see results from a GTM strategy?

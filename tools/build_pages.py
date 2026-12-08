@@ -978,7 +978,7 @@ page(
 
 page(
     slug="guides/go-to-market-strategy", group="Guides", nav="How to build a go-to-market strategy",
-    title="Go-To-Market Strategy: B2B Framework, Steps and Example",
+    title="GTM Strategy for Your Company: Steps, Examples, Template",
     desc="How to build a B2B go-to-market (GTM) strategy in seven steps, with a worked example, the common GTM motions and the mistakes that stall pipeline.",
     keywords="go-to-market strategy, GTM strategy, GTM strategy example, B2B go-to-market strategy, how to build a GTM strategy, GTM framework, go-to-market plan, what are good GTM strategies, GTM plan template",
     eyebrow="Guide",
@@ -999,7 +999,23 @@ page(
             ["Product-led", "Free trial or freemium, self-serve upgrade", "Products a single user can adopt and see value from quickly"],
             ["Marketing-led", "Content, search, events and inbound", "Categories buyers already search for"]])
             + "<p>Most B2B companies combine them: product-led for small accounts, sales-led outbound for larger ones.</p>"),
+        ("Build yours in two minutes", "<p>Use the free <a href=\"/free-tools/gtm-plan-generator/\">GTM plan generator</a>: answer nine questions and get a one-page go-to-market plan for your company, with channels, a 90-day plan and metrics.</p>"),
         ("A worked example", "<p>A European B2B software company wants US customers. <b>Market</b>: the US. <b>ICP</b>: heads of operations at 200-2,000 person logistics companies, triggered by new leadership or hiring for operations roles. <b>Positioning</b>: one concrete outcome with proof from European customers. <b>Channels</b>: short outcome-first email from separate warmed domains, plus LinkedIn from the founder's profile. <b>Measure</b>: replies, qualified calls and pipeline each week; refine messages and lists; add AI-search comparison pages once the first calls show which questions buyers ask. See <a href=\"/us-market-entry/\">US market entry</a>.</p>"),
+        ("GTM strategy examples by company type", table(["Company type", "Market and buyer", "Motion and first channels", "First proof point"], [
+            ["B2B SaaS startup", "One country; a specific role at companies of one size band", "Sales-led: founder LinkedIn + outbound email", "10 discovery calls with the target role"],
+            ["Manufacturer or exporter", "One export country; procurement and engineering leads", "Partner- and distributor-led, plus outbound to importers", "First distributor or pilot order"],
+            ["IT or professional services firm", "Mid-size companies with a trigger such as a new CIO", "Senior-to-senior outreach and warm introductions", "Three qualified conversations a month"],
+            ["AI product company", "Teams actively evaluating AI; one use case", "Outbound with a concrete use case + comparison pages for AI search", "Pilot with a named customer"],
+            ["Enterprise entering a new region", "Named accounts in one region", "Account-based outreach + local partners and events", "Meetings with three target accounts"]])
+            + "<p>These are illustrative patterns, not client results. See <a href=\"/lead-generation-for-saas/\">SaaS</a>, <a href=\"/lead-generation-for-manufacturers/\">manufacturers</a> and <a href=\"/enterprise-lead-generation/\">enterprise</a> for more detail.</p>"),
+        ("GTM tools by category", table(["Category", "What it does", "Well-known examples"], [
+            ["CRM", "Stores accounts, contacts, deals and pipeline", "HubSpot, Salesforce, Pipedrive"],
+            ["Contact data", "Finds companies and contacts", "Apollo.io, Cognism, ZoomInfo"],
+            ["Enrichment and workflows", "Adds data and research to lists", "Clay"],
+            ["Cold email sending", "Sends sequences from many mailboxes", "Smartlead, Instantly, lemlist"],
+            ["LinkedIn", "Prospecting and outreach on LinkedIn", "LinkedIn Sales Navigator"],
+            ["Planning and collaboration", "GTM plans, launches and tasks", "Asana, Notion, Miro"]])
+            + "<p>Tools do not make a GTM strategy; the market, buyer, message and follow-through do. Compare tools with a done-for-you service: <a href=\"/vs/apollo/\">Apollo</a>, <a href=\"/vs/clay/\">Clay</a>, <a href=\"/vs/smartlead/\">Smartlead</a>.</p>"),
         ("Common mistakes", ul([
             "Targeting 'everyone' or 'Europe' instead of one market and buyer.",
             "Too many channels at once, none done well.",
@@ -1012,6 +1028,9 @@ page(
     faq=[
         ("What is a GTM strategy?", "A GTM strategy is the plan for how a product reaches the buyers who will pay for it: which market, which customer, what message, which channels and how success is measured."),
         ("What are good GTM strategies for B2B?", "Starting with one market and one well-defined buyer; leading with a concrete outcome and proof; running outbound email and LinkedIn timed by buying signals; publishing comparison and answer pages buyers and AI assistants find; and measuring qualified meetings weekly."),
+        ("What is GTM in a company?", "In a company, GTM (go-to-market) is the plan and work that take a product to the customers who will pay for it: market, ideal customer, positioning, pricing, channels, sales process and launch."),
+        ("What are the top GTM tools?", "Most B2B GTM stacks combine a CRM (HubSpot or Salesforce), contact data (Apollo.io or Cognism), enrichment (Clay), cold email sending (Smartlead, Instantly or lemlist), LinkedIn Sales Navigator, and a planning tool such as Asana or Notion."),
+        ("How do I make a GTM strategy for my company?", "Pick one market and one buyer, write positioning with proof, choose one or two channels, launch, and review qualified meetings weekly. The free <a href=\"/free-tools/gtm-plan-generator/\">GTM plan generator</a> drafts it for you."),
         ("What should a GTM plan include?", "Target market, ideal customer profile, positioning, pricing, GTM motion, channels, launch timeline, owners and the metrics you will review."),
         ("How long does it take to see results from a GTM strategy?", "Outbound usually produces first conversations within weeks of launch once infrastructure is ready; search and AI-search results build over months."),
     ],
@@ -1650,9 +1669,9 @@ page(
 
 page(
     slug="gtm-consulting", group="Services", nav="GTM consulting", published=R7,
-    title="GTM Consulting: Go-To-Market Consultant for B2B | GTM Managers",
+    title="GTM Strategy Consultants for B2B and Startups | GTM Managers",
     desc="GTM consulting that goes past the plan: a senior consultant defines your market, ICP, positioning and channels, then runs the outbound that proves it.",
-    keywords="GTM consulting, go-to-market consulting, GTM consultant, go-to-market consultant, GTM strategy consultant, B2B go-to-market consulting, GTM advisory, go-to-market consulting firm",
+    keywords="GTM consulting, GTM strategy consultants, GTM strategy services, GTM strategy agency for B2B, GTM strategy specialists for startups, affordable GTM consultants, B2B GTM consultants, go-to-market consultant, GTM advisory, hire GTM lead generation experts",
     eyebrow="GTM consulting",
     h1='GTM consulting that ends in <span class="serif">booked calls.</span>',
     answer="GTM Managers offers go-to-market consulting with execution attached. A senior GTM consultant works with you on market choice, ideal customer profile, positioning, pricing logic and channel plan, then our team runs the outbound email, LinkedIn and AI-search work that tests it with real buyers. You get a strategy that is proven by qualified meetings, not only a slide deck.",
@@ -1932,13 +1951,14 @@ page(
 
 page(
     slug="guides/go-to-market-plan-template", group="Guides", nav="Go-to-market plan template", published=R7,
-    title="Go-To-Market Plan Template: One-Page GTM Plan for B2B",
+    title="GTM Plan Template: One-Page Go-To-Market Plan (Free)",
     desc="A one-page go-to-market plan template for B2B: market, ICP, positioning, motion, channels, launch timeline, owners and metrics, with a filled-in example.",
     keywords="go-to-market plan template, GTM plan template, GTM template, go-to-market plan example, B2B GTM plan, one-page GTM plan, product launch plan template, GTM checklist",
     eyebrow="Template",
     h1='A one-page go-to-market <span class="serif">plan.</span>',
     answer="A go-to-market plan template captures, on one page, the target market, ideal customer, problem and positioning, pricing, GTM motion, channels, launch timeline, owners and the metrics you will review weekly. Fill in each line with a specific answer, not a category. If a line cannot be answered, that is the first thing to work out before launch.",
     sections=[
+        ("Generate it automatically", "<p>Skip the blank page: the free <a href=\"/free-tools/gtm-plan-generator/\">GTM plan generator</a> fills this template for your company from nine answers.</p>"),
         ("The template", table(["Section", "Question to answer", "Example"], [
             ["Market", "Which one country or segment first?", "UK, mid-market logistics"],
             ["ICP", "Which companies, and what triggers a need?", "200-2,000 staff, new operations leader"],
@@ -2265,6 +2285,34 @@ page(
     ],
     extra_ld=[_app("free-tools/outbound-pipeline-calculator", "Outbound pipeline calculator", "Free calculator that works back from meetings wanted to prospects, emails, mailboxes and sending domains needed.")],
     related=["free-tools/cold-email-domain-checker", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/lead-generation-agency-pricing"],
+)
+
+page(
+    slug="free-tools/gtm-plan-generator", group="Free tools", nav="GTM plan generator", published="2026-12-08", tool=True,
+    title="Free GTM Plan Generator: Go-To-Market Plan for Your Company",
+    desc="Build a go-to-market plan for your company in two minutes. Answer nine questions and get a one-page GTM plan: market, ICP, positioning, channels, 90 days, metrics.",
+    keywords="GTM for my company, GTM plan generator, go-to-market plan generator, free GTM template, GTM plan for my company, go-to-market plan example, GTM strategy template free, GTM sample, GTM app",
+    eyebrow="Free tool",
+    h1='A go-to-market plan for <span class="serif">your company.</span>',
+    answer="Answer nine short questions about your product, buyer, market, proof and price, and this free generator writes a one-page go-to-market (GTM) plan for your company: market, ideal customer, positioning statement, pricing check, one or two channels with first steps, a 90-day plan and the metrics to review weekly. Copy it or save it as a PDF.",
+    sections=[
+        ("Build your GTM plan", '<form id="plan-form" class="tool plan-form" autocomplete="off"><label>Product or service<input name="product" maxlength="120" placeholder="e.g. Fleet-tracking software"></label><label>Who buys it (role)<input name="buyer" maxlength="120" placeholder="e.g. Heads of operations"></label><label>At which companies<input name="company_type" maxlength="160" placeholder="e.g. 200-2,000 person logistics firms"></label><label>Target market<select name="market"><option>United States</option><option>United Kingdom</option><option>Germany / DACH</option><option>France</option><option>Netherlands / Benelux</option><option>Nordics</option><option>Japan</option><option>Middle East</option><option>Home market</option></select></label><label class="full">The problem you solve<input name="problem" maxlength="200" placeholder="e.g. late deliveries they cannot see coming"></label><label>What they use today instead<input name="alternative" maxlength="160" placeholder="e.g. spreadsheets and phone calls"></label><label>Your proof<input name="proof" maxlength="200" placeholder="e.g. a named customer or a measured result"></label><label>Starting price<input name="price" maxlength="80" placeholder="e.g. EUR 1,500 a month"></label><label>Meetings wanted per month<input name="goal" maxlength="20" placeholder="e.g. 10"></label><fieldset><legend>Channels (pick up to two to start)</legend><label><input type="checkbox" name="channel" value="Outbound email" checked> Outbound email</label><label><input type="checkbox" name="channel" value="LinkedIn outreach" checked> LinkedIn outreach</label><label><input type="checkbox" name="channel" value="Content and SEO / AI search"> Content and SEO / AI search</label><label><input type="checkbox" name="channel" value="Partners and referrals"> Partners and referrals</label><label><input type="checkbox" name="channel" value="Paid ads"> Paid ads</label><label><input type="checkbox" name="channel" value="Events"> Events</label><label><input type="checkbox" name="channel" value="Product-led (free trial)"> Product-led (free trial)</label></fieldset><button class="btn full" type="submit">Build my GTM plan &rarr;</button></form><div id="plan-out" class="tool-out" aria-live="polite"></div><p class="note">Runs in your browser; nothing you type is sent or stored.</p>'),
+        ("What a good GTM plan for your company contains", ul([
+            "<b>One market first</b>: a country or region where you can win, not a whole continent.",
+            "<b>A narrow ideal customer</b>: a role at a type of company, plus the trigger that shows they need you now.",
+            "<b>A positioning statement</b>: who it is for, the problem, the alternative you replace and the proof.",
+            "<b>One or two channels</b>, done well, before adding more.",
+            "<b>A 90-day plan and weekly metrics</b> measured in qualified meetings and pipeline, not opens and clicks.",
+        ]) + "<p>Prefer to fill it in by hand? Use the <a href=\"/guides/go-to-market-plan-template/\">one-page GTM plan template</a>, or read the full <a href=\"/guides/go-to-market-strategy/\">GTM strategy guide</a>.</p>"),
+    ],
+    faq=[
+        ("How do I create a GTM plan for my company?", "Pick one market, define the buyer and the trigger that shows a need now, write a positioning statement with proof, choose one or two channels, plan the first 90 days and review qualified meetings weekly. The generator above turns your answers into that plan."),
+        ("Is there a free GTM template?", "Yes. This page generates a filled-in one-page GTM plan for free, and our <a href=\"/guides/go-to-market-plan-template/\">GTM plan template</a> gives the blank version with an example."),
+        ("What is GTM in a company?", "In a company, GTM (go-to-market) is the plan and the work that take a product to the customers who will pay for it: target market, ideal customer, positioning, pricing, channels, sales process and launch."),
+        ("Can someone run the GTM plan for us?", "Yes. GTM Managers is a <a href=\"/go-to-market-agency/\">go-to-market agency</a>: a senior GTM manager runs the plan, from outbound and LinkedIn to booked meetings."),
+    ],
+    extra_ld=[_app("free-tools/gtm-plan-generator", "GTM plan generator", "Free browser tool that writes a one-page go-to-market plan from nine answers about a company's product, buyer, market, proof and price.")],
+    related=["guides/go-to-market-strategy", "guides/go-to-market-plan-template", "free-tools/outbound-pipeline-calculator", "gtm-consulting"],
 )
 
 GROUP_ORDER = ["Services", "Free tools", "Regions", "Industries", "Markets", "Compare", "Guides", "Company"]

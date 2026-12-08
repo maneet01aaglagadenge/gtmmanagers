@@ -82,3 +82,17 @@ blockquote{margin:1em 0;padding:14px 18px;border-left:3px solid var(--acc);backg
 .calc-out{display:grid;gap:8px}
 .calc-row{display:flex;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
 .calc-row b{font-size:18px}
+.plan-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.plan-form label{flex:none}
+.plan-form .full{grid-column:1/-1}
+.plan-form fieldset{grid-column:1/-1;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0}
+.plan-form legend{font-size:14px;font-weight:500;padding:0 6px}
+.plan-form fieldset label{display:inline-flex;align-items:center;gap:6px;font-weight:400;margin:4px 14px 4px 0}
+.plan-form select{font:16px 'Geist',system-ui,sans-serif;padding:11px 13px;border:1px solid #D5D8DD;border-radius:10px;background:#fff}
+.plan{background:#fff;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:16px;padding:20px 24px}
+.plan h3{margin:0 0 6px;font-size:22px;font-weight:600}.plan h4{margin:16px 0 4px;font-size:16px;font-weight:600}
+.plan-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+.plan-bar .btn{border:0;cursor:pointer;font-family:inherit}
+.btn-ghost{background:#fff;border:1px solid var(--line)!important;color:var(--text)}
+@media (max-width:620px){.plan-form{grid-template-columns:1fr}}
+@media print{.top,.foot,.crumbs,.cta,.sticky-cta,.plan-bar,form,section:not(:has(.plan)),.answer,.cta-row,h1,.eyebrow{display:none!important}}

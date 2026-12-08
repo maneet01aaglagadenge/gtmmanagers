@@ -85,3 +85,60 @@
     calc.addEventListener('input', run); calc.addEventListener('submit', function (e) { e.preventDefault(); run(); }); run();
   }
 })();
+
+/* ---------- GTM plan generator: turns a few answers into a one-page go-to-market plan ---------- */
+(function () {
+  var f = document.getElementById('plan-form');
+  if (!f) return;
+  var out = document.getElementById('plan-out');
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  var MARKET_NOTES = {
+    'United States': 'US buyers decide fast: short sequences, a concrete outcome in the first line and a calendar link early.',
+    'United Kingdom': 'UK buyers reward plain claims, relevant references and a measured follow-up; understatement beats hype.',
+    'Germany / DACH': 'German-speaking buyers expect German materials, formal tone and data-protection answers; B2B email rules are strict, so lean on LinkedIn, partners and events.',
+    'France': 'French buyers expect French, a formal and well-structured argument and senior sign-off.',
+    'Netherlands / Benelux': 'Dutch and Belgian buyers value directness, English is widely accepted, and short, factual messages work.',
+    'Nordics': 'Nordic buyers prefer low-pressure, factual outreach and respond to clear value and transparency.',
+    'Japan': 'Japanese buyers need trust before a meeting: Japanese-language materials, warm introductions and partner channels.',
+    'Middle East': 'Gulf buyers buy on relationships: senior-to-senior outreach, WhatsApp follow-up and time on the ground.',
+    'Home market': 'Start where you already have references and language; prove the motion before entering a new country.'
+  };
+  var CHANNEL_STEPS = {
+    'Outbound email': 'Set up separate sending domains, warm the mailboxes for several weeks, verify the list, then send short sequences in the buyer\'s working hours.',
+    'LinkedIn outreach': 'Optimise the sender\'s profile, connect with a short personal note, and follow up with one relevant insight before asking for a call.',
+    'Content and SEO / AI search': 'Publish answer pages for the questions buyers ask, plus comparison pages against alternatives; these compound over months.',
+    'Partners and referrals': 'List 10 companies that already sell to your buyer and propose a referral or co-selling deal.',
+    'Paid ads': 'Start with search ads on high-intent terms only, with a landing page that converts, and cap the test budget.',
+    'Events': 'Pick one or two events your buyers attend and book meetings before the event, not at it.',
+    'Product-led (free trial)': 'Make first value possible in one session, then add sales outreach to accounts that show usage.'
+  };
+  function v(n) { return (f[n].value || '').trim(); }
+  function render() {
+    var product = v('product') || '[your product]', buyer = v('buyer') || '[the buyer]', company = v('company_type') || '[company type]',
+        problem = v('problem') || '[the problem]', proof = v('proof') || '[your proof]', alt = v('alternative') || '[the alternative they use today]',
+        market = f.market.value, price = v('price') || '[price]', goal = v('goal') || '[meetings per month]';
+    var chans = Array.prototype.filter.call(f.querySelectorAll('input[name="channel"]'), function (c) { return c.checked; }).map(function (c) { return c.value; }).slice(0, 2);
+    if (!chans.length) chans = ['Outbound email'];
+    out.textContent = '';
+    var card = el('div', 'plan');
+    card.appendChild(el('h3', null, 'One-page GTM plan: ' + product));
+    function sec(h, lines) { card.appendChild(el('h4', null, h)); var u = el('ul'); lines.forEach(function (l) { u.appendChild(el('li', null, l)); }); card.appendChild(u); }
+    sec('1. Market', [market + '. ' + (MARKET_NOTES[market] || '')]);
+    sec('2. Ideal customer', ['Who: ' + buyer + ' at ' + company + '.', 'Trigger to watch: new funding, hiring for related roles, a new leader in the seat, or expansion.']);
+    sec('3. Positioning', ['For ' + buyer + ' who struggle with ' + problem + ', ' + product + ' replaces ' + alt + '.', 'Proof: ' + proof + '.']);
+    sec('4. Pricing', ['Starting price: ' + price + '. Check that it matches how buyers budget (per seat, per month, per project or per result).']);
+    sec('5. Channels (start with at most two)', chans.map(function (c) { return c + ': ' + CHANNEL_STEPS[c]; }));
+    sec('6. First 90 days', ['Weeks 1-2: confirm the ICP with 5-10 buyer conversations; write messaging; set up tools and sending infrastructure.', 'Weeks 3-6: launch ' + chans.join(' and ') + '; review replies weekly; rewrite what does not get answers.', 'Weeks 7-12: double down on the segment and message that book calls; add the next channel only after the first works.']);
+    sec('7. Metrics to review weekly', ['Goal: ' + goal + ' qualified meetings per month.', 'Track: replies, positive replies, meetings booked, meetings held, pipeline value and win rate. Ignore opens and clicks.']);
+    out.appendChild(card);
+    var bar = el('div', 'plan-bar');
+    var copy = el('button', 'btn', 'Copy plan'); copy.type = 'button';
+    copy.addEventListener('click', function () { if (navigator.clipboard) navigator.clipboard.writeText(card.innerText).then(function () { copy.textContent = 'Copied'; }); });
+    var pr = el('button', 'btn btn-ghost', 'Print / save as PDF'); pr.type = 'button'; pr.addEventListener('click', function () { window.print(); });
+    bar.appendChild(copy); bar.appendChild(pr);
+    var a = el('a', null, 'Want a senior GTM manager to run this plan? Book a call \u2192'); a.href = '#contact';
+    bar.appendChild(a);
+    out.appendChild(bar);
+  }
+  f.addEventListener('submit', function (e) { e.preventDefault(); render(); out.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+})();
