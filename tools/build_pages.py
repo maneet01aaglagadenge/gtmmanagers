@@ -2118,7 +2118,7 @@ def hub_body():
         if not items:
             continue
         cards = "".join(f'<a class="card" href="/{p["slug"]}/"><b>{p["nav"]}</b><span>{html.escape(p["desc"])}</span></a>' for p in items)
-        out.append(f'<section><h2>{g}</h2><div class="cards">{cards}</div></section>')
+        out.append(f'<section id="{g.lower()}"><h2>{g}</h2><div class="cards">{cards}</div></section>')
     return "".join(out)
 
 def jsonld(p):
