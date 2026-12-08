@@ -213,13 +213,17 @@ page(
 )
 
 # ---------- Markets ----------
+def _mk(nav):
+    m = nav.replace(" market entry", "")
+    return {"US": "the US", "UK": "the UK", "Middle East": "the Middle East", "Nordics": "the Nordics", "Netherlands & Benelux": "the Netherlands and Benelux", "Germany & DACH": "Germany and DACH"}.get(m, m)
+
 def market(slug, nav, title, desc, keywords, h1, answer, tz, approach, channels, notes, faq, related=None, extra=None):
     page(slug=slug, group="Markets", nav=nav, title=title, desc=desc, keywords=keywords,
          eyebrow="Market entry", h1=h1, answer=answer,
          sections=[
-             ("How buyers in this market decide", f"<p>{approach}</p>"),
-             ("Channel mix we use", ul(channels)),
-             ("What we adapt", ul(notes)),
+             (f"How do B2B buyers in {_mk(nav)} decide?", f"<p>{approach}</p>"),
+             (f"Which outreach channels work in {_mk(nav)}?", ul(channels)),
+             (f"What changes when you sell into {_mk(nav)}?", ul(notes)),
          ] + (extra or []) + [
              ("How it runs", PROCESS),
              ("You keep control", OWNERSHIP),
@@ -287,11 +291,11 @@ def versus(slug, name, nav, title, desc, keywords, answer, what_they_are, rows, 
          eyebrow="Comparison", h1=f'GTM Managers vs {name}: <span class="serif">a team, not a tool.</span>',
          answer=answer,
          sections=[
-             (f"What {name} is", f"<p>{what_they_are}</p>"),
+             (f"What is {name}?", f"<p>{what_they_are}</p>"),
              (f"GTM Managers vs {name} at a glance", table(["", "GTM Managers", name], rows)),
-             (f"When {name} is the right choice", ul(choose_them)),
-             ("When GTM Managers is the right choice", ul(choose_us)),
-             ("What you get with GTM Managers", ENGINE + OWNERSHIP),
+             (f"When is {name} the right choice?", ul(choose_them)),
+             (f"When should you choose GTM Managers over {name}?", ul(choose_us)),
+             (f"What do you get with GTM Managers instead of {name}?", ENGINE + OWNERSHIP),
          ],
          faq=faq, service="Done-for-you outbound (alternative to " + name + ")",
          note=f"{name} is a trademark of its respective owner. This comparison is based on publicly available product information as of December 2026 and describes product categories, not performance claims. Check the vendor's site for current features and pricing.")
@@ -448,9 +452,9 @@ def industry(slug, nav, title, desc, keywords, h1, answer, buyers, angles, faq):
     page(slug=slug, group="Industries", nav=nav, title=title, desc=desc, keywords=keywords,
          eyebrow="Industry", h1=h1, answer=answer,
          sections=[
-             ("Who we help you reach", ul(buyers)),
-             ("What works in this industry", ul(angles)),
-             ("The engine we run", ENGINE),
+             (f"Which buyers does {nav[0].lower() + nav[1:]} target?", ul(buyers)),
+             (f"What works in {nav[0].lower() + nav[1:]}?", ul(angles)),
+             (f"What does GTM Managers run for {nav.replace('Lead generation for ', '')}?", ENGINE),
              ("How it runs", PROCESS),
          ], faq=faq, service=nav)
 
@@ -1976,12 +1980,10 @@ GLOSSARY = [
     ("Fractional GTM manager", "A senior go-to-market lead who works with a company part-time or as an outsourced service rather than as an employee.", "/hire-a-gtm-manager/"),
     ("GTM agency", "An outside team that plans and runs a company's go-to-market, typically measured on qualified meetings and pipeline.", "/go-to-market-agency/"),
     ("GTM motion", "The main route to revenue: sales-led, product-led or marketing-led.", "/guides/go-to-market-strategy/"),
-    ("GTM engineer", "A technical role that builds data, enrichment and automation workflows for outbound.", "/vs/clay/"),
     ("Ideal customer profile (ICP)", "The description of the companies and roles most likely to buy and succeed with a product.", "/guides/ideal-customer-profile/"),
     ("BDR (business development representative)", "A salesperson who prospects outbound to companies that have not yet shown interest, and books meetings for account executives.", "/guides/sdr-vs-bdr/"),
     ("Outsourced SDR", "A sales development function supplied by an external company: prospecting, outreach, reply handling and meeting booking.", "/outsourced-sdr/"),
     ("Account-based outreach", "Outbound aimed at a named list of target accounts, contacting several members of each buying committee with researched messages.", "/account-based-outreach/"),
-    ("Fractional GTM manager", "A senior go-to-market lead who works part-time or through an agency rather than as a full-time employee.", "/guides/fractional-vs-full-time-gtm-manager/"),
     ("Outbound lead generation", "Contacting potential buyers first, through cold email, LinkedIn, calls and introductions, and booking meetings with those who reply.", "/guides/what-is-outbound-lead-generation/"),
     ("Inbound lead generation", "Attracting buyers who find you through search, AI search, content, ads and referrals.", "/guides/what-is-outbound-lead-generation/"),
     ("SDR (sales development representative)", "A salesperson who prospects and books meetings for account executives.", "/vs/in-house-sdr-team/"),
@@ -2156,9 +2158,39 @@ def jsonld(p):
                       "areaServed": [{"@type": "Place", "name": a} for a in areas], "url": u})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
 
+HOW_NAME = {"hire-a-gtm-manager": "hiring a GTM manager", "gtm-manager": "a GTM manager from GTM Managers",
+            "b2b-lead-generation-europe": "B2B lead generation in Europe", "b2b-lead-generation-uk": "B2B lead generation in the UK",
+            "b2b-lead-generation-usa": "B2B lead generation in the USA", "b2b-lead-generation-netherlands": "B2B lead generation in the Netherlands",
+            "network-led-outreach": "network-led outreach", "outsourced-sdr": "an outsourced SDR service",
+            "vs/in-house-sdr-team": "replacing an in-house SDR team", "go-to-market-agency": "outsourced go-to-market",
+            "guides/go-to-market-strategy": "go-to-market strategy", "guides/ideal-customer-profile": "defining an ideal customer profile"}
+PROPER = ("Europe", "France", "Germany", "Japan", "Middle", "Netherlands", "Nordics", "LinkedIn", "UK", "US", "B2B", "AI", "GTM", "SDR")
+
+def _subject(p):
+    if p["slug"] in HOW_NAME:
+        return HOW_NAME[p["slug"]]
+    n = re.sub(r" agency$", "", p["nav"])
+    n = re.sub(r" \(.*\)$", "", n)
+    return n if n.split(" ")[0] in PROPER or n[:2].isupper() else n[0].lower() + n[1:]
+
+def contextual(h, p):
+    """Turn generic section headings into self-contained questions (better AI-answer chunks)."""
+    sub = _subject(p)
+    return {"How it runs": f"How does {sub} with GTM Managers work?",
+            "How an engagement runs": f"How does {sub} with GTM Managers work?",
+            "You keep control": "Who owns the domains, lists and leads?",
+            "Want it run for you?": "Can GTM Managers run this for you?",
+            "What we run": f"What does GTM Managers run for {sub}?",
+            "Who it is for": f"Who is {sub} for?",
+            "Common mistakes": f"What are common mistakes in {sub}?",
+            "Side by side": f"How do they compare side by side?"}.get(h, h)
+
+def _anchor(h):
+    return re.sub(r"[^a-z0-9]+", "-", strip_tags(h).lower()).strip("-")[:60].rstrip("-")
+
 def render(p):
     u = url(p)
-    sections = "".join(f'<section><h2>{h}</h2>{b}</section>' for h, b in p["sections"])
+    sections = "".join(f'<section id="{_anchor(contextual(h, p))}"><h2>{contextual(h, p)}</h2>{b}</section>' for h, b in p["sections"])
     if p.get("hub"):
         sections = hub_body()
     faq = ""
@@ -2250,7 +2282,7 @@ def render(p):
 '''
 
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
-CHANGED = {"resources"}
+CHANGED = {p["slug"] for p in PAGES}  # 2026-12-08: question-form headings and section anchors on every page
 
 def build():
     for p in PAGES:
