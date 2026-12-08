@@ -127,7 +127,9 @@
     sec('2. Ideal customer', ['Who: ' + buyer + ' at ' + company + '.', 'Trigger to watch: new funding, hiring for related roles, a new leader in the seat, or expansion.']);
     sec('3. Positioning', ['For ' + buyer + ' who struggle with ' + problem + ', ' + product + ' replaces ' + alt + '.', 'Proof: ' + proof + '.']);
     sec('4. Pricing', ['Starting price: ' + price + '. Check that it matches how buyers budget (per seat, per month, per project or per result).']);
-    sec('5. Channels (start with at most two)', chans.map(function (c) { return c + ': ' + CHANNEL_STEPS[c]; }));
+    var chanLines = chans.map(function (c) { return c + ': ' + CHANNEL_STEPS[c]; });
+    if (market === 'Germany / DACH' && chans.indexOf('Outbound email') > -1) chanLines.push('Note for Germany: B2B cold email generally needs prior consent there, so check the rules first (see gtmmanagers.com/guides/gdpr-cold-email/) and lead with LinkedIn, partners or events.');
+    sec('5. Channels (start with at most two)', chanLines);
     sec('6. First 90 days', ['Weeks 1-2: confirm the ICP with 5-10 buyer conversations; write messaging; set up tools and sending infrastructure.', 'Weeks 3-6: launch ' + chans.join(' and ') + '; review replies weekly; rewrite what does not get answers.', 'Weeks 7-12: double down on the segment and message that book calls; add the next channel only after the first works.']);
     sec('7. Metrics to review weekly', ['Goal: ' + goal + ' qualified meetings per month.', 'Track: replies, positive replies, meetings booked, meetings held, pipeline value and win rate. Ignore opens and clicks.']);
     out.appendChild(card);

@@ -2512,7 +2512,7 @@ def render(p):
  <p class="copy">&copy; 2026 GTM Managers &middot; Product is king. Distribution is god.</p>
 </div></footer>
 <a class="sticky-cta" href="#contact">Book a 30-minute GTM call &rarr;</a>
-<script src="/assets/lead.js" defer></script>{'<script src="/assets/tools.js" defer></script>' if p.get("tool") else ""}
+<script src="/assets/lead.js" defer></script>{'<script src="/assets/tools.js?v=2" defer></script>' if p.get("tool") else ""}
 </body>
 </html>
 '''
