@@ -207,6 +207,30 @@ A: It is the outbound part of account-based marketing (ABM). ABM can also includ
 Q: How many accounts should an ABM list have?
 A: It depends on deal size and team capacity. Many B2B companies start with a few dozen top-tier accounts and a larger second tier with lighter personalisation.
 
+## Free tools
+
+### Cold email domain checker
+URL: https://gtmmanagers.com/free-tools/cold-email-domain-checker/
+Enter a domain to check its four email authentication basics: MX records, one valid SPF record, a DKIM key and a DMARC policy. Gmail and Yahoo require SPF, DKIM and DMARC from bulk senders, and missing records are a common reason cold email lands in spam. The check runs in your browser using public DNS; nothing is stored.
+Q: How do I check if my domain has SPF, DKIM and DMARC?
+A: Enter the domain in the checker above. It looks up the MX, SPF and DMARC records and tries common DKIM selectors through public DNS, then tells you what is missing and how to fix it.
+Q: What are the Gmail and Yahoo bulk sender requirements?
+A: Since February 2024, Gmail and Yahoo require bulk senders to authenticate with SPF and DKIM, publish a DMARC policy (p=none is the minimum), make unsubscribing easy and keep spam complaints low.
+Q: Why does the checker not find my DKIM key?
+A: DKIM keys sit under a selector chosen by your email provider. The checker tries common selectors such as google, selector1 and selector2. If your provider uses a custom selector, check its admin console.
+Q: Should I send cold email from my main domain?
+A: No. Use separate sending domains so that any deliverability problem from outbound cannot affect your main domain's everyday email.
+
+### Outbound pipeline calculator
+URL: https://gtmmanagers.com/free-tools/outbound-pipeline-calculator/
+Enter the meetings you want each month and your own rates for replies, positive replies and booking. The calculator works backwards to the prospects to contact, the emails to send, and the mailboxes and sending domains that volume needs. The starting values are examples, not benchmarks: replace them with your own numbers.
+Q: How many leads do I need to book one meeting?
+A: Divide one by the product of your reply rate, positive-reply share and booking rate. With a 3% reply rate, 30% positive and 60% booking, that is about 185 prospects per meeting (1 / (0.03 × 0.30 × 0.60)). Use your own rates in the calculator.
+Q: How many cold emails can one mailbox send per day?
+A: There is no official number. Many teams keep cold email per mailbox low and spread volume over more mailboxes and separate domains to protect deliverability. Enter the limit you use.
+Q: How many mailboxes should one sending domain have?
+A: A common setup is two to three mailboxes per sending domain, so that a problem on one domain affects only a small share of sending. The calculator assumes three.
+
 ## Regions
 
 ### B2B lead generation agency UK

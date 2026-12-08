@@ -34,6 +34,10 @@ Key facts:
 - [GTM consulting](https://gtmmanagers.com/gtm-consulting/): GTM consulting that goes past the plan: a senior consultant defines your market, ICP, positioning and channels, then runs the outbound that proves it.
 - [Account-based outreach (ABM)](https://gtmmanagers.com/account-based-outreach/): Account-based outreach for B2B: named target accounts, several decision-makers each, researched email and LinkedIn messages, and meetings with buying committees.
 
+## Free tools
+- [Cold email domain checker](https://gtmmanagers.com/free-tools/cold-email-domain-checker/): Free cold email domain checker. Test SPF, DKIM, DMARC and MX records in seconds and see what to fix before you send outbound email.
+- [Outbound pipeline calculator](https://gtmmanagers.com/free-tools/outbound-pipeline-calculator/): Free outbound calculator: work back from the meetings you want to the prospects, emails, mailboxes and sending domains you need each month.
+
 ## Regions
 - [B2B lead generation agency UK](https://gtmmanagers.com/b2b-lead-generation-uk/): UK B2B lead generation agency: outbound email, LinkedIn and AI search within PECR and UK GDPR, booking qualified calls in the UK, Europe and the US.
 - [B2B lead generation agency USA](https://gtmmanagers.com/b2b-lead-generation-usa/): US B2B lead generation agency: outcome-first email, LinkedIn, buying signals and AI search, with qualified calls booked in ET, CT, MT and PT.

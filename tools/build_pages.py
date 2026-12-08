@@ -138,6 +138,7 @@ page(
             "<b>Verified lists</b> to keep bounce rates low.",
             "<b>Sensible volumes per mailbox</b> and sending in the recipient's time zone.",
             "<b>Bounces and opt-outs closed</b> on every campaign.",
+            "Check any domain's SPF, DKIM and DMARC with our free <a href=\"/free-tools/cold-email-domain-checker/\">cold email domain checker</a>.",
         ])),
         ("Copy written for the market", "<p>A message that books meetings in Austin can stall in Osaka. US buyers respond to a concrete outcome in the first line; UK buyers to plain claims and relevant references; German buyers to detail and local-language materials; Japanese buyers to introductions and Japanese-language materials; Middle East buyers to senior-to-senior relationships. In much of Europe, national law also decides whether B2B email needs prior consent; see our <a href=\"/guides/gdpr-cold-email/\">GDPR cold email guide</a>. See our pages on <a href=\"/us-market-entry/\">US</a>, <a href=\"/uk-market-entry/\">UK</a>, <a href=\"/europe-market-entry/\">Europe</a>, <a href=\"/japan-market-entry/\">Japan</a> and <a href=\"/middle-east-market-entry/\">Middle East</a> go-to-market.</p>"),
         ("Cold email agency vs. cold email software", "<p>Platforms such as <a href=\"/vs/smartlead/\">Smartlead</a> and <a href=\"/vs/instantly/\">Instantly</a> are good sending software. They do not choose your market, write your copy, answer your replies or book your meetings. A cold email agency does. Many agencies, including ours, use sending platforms like these under the hood; the difference is who is accountable for the result.</p>"),
@@ -791,7 +792,7 @@ page(
             "Process opt-outs and bounces on every campaign.",
         ])),
         ("Rules are not only technical", "<p>Inbox rules sit alongside the law: CAN-SPAM in the US, and PECR, GDPR and national ePrivacy laws in the UK and Europe. See <a href=\"/guides/gdpr-cold-email/\">Is cold email legal under GDPR?</a></p>"),
-        ("Want it run for you?", "<p>Deliverability is built into our <a href=\"/cold-email-agency/\">cold email service</a>, for the <a href=\"/b2b-lead-generation-usa/\">US</a>, <a href=\"/b2b-lead-generation-uk/\">UK</a> and <a href=\"/b2b-lead-generation-europe/\">Europe</a>.</p>"),
+        ("Want it run for you?", "<p>Check your own domain first with the free <a href=\"/free-tools/cold-email-domain-checker/\">cold email domain checker</a>. Deliverability is built into our <a href=\"/cold-email-agency/\">cold email service</a>, for the <a href=\"/b2b-lead-generation-usa/\">US</a>, <a href=\"/b2b-lead-generation-uk/\">UK</a> and <a href=\"/b2b-lead-generation-europe/\">Europe</a>.</p>"),
     ],
     faq=[
         ("What is the spam rate limit for Gmail?", "Google asks senders to keep the spam rate reported in Postmaster Tools below 0.3%, and recommends staying under 0.1%."),
@@ -2094,8 +2095,78 @@ LEAD_FORM = """<form class="form" id="lead-form" aria-label="Book a GTM call" no
    <p class="form-status" role="status" aria-live="polite" hidden></p>
   </form>"""
 
-CSS_HREF = "/assets/pages.css?v=3"
-GROUP_ORDER = ["Services", "Regions", "Industries", "Markets", "Compare", "Guides", "Company"]
+CSS_HREF = "/assets/pages.css?v=4"
+
+# ---------- Free tools (linkable assets + lead capture; all logic runs in the browser) ----------
+R10 = "2026-12-08"
+def _app(slug, name, desc):
+    return {"@type": "WebApplication", "@id": f"{SITE}/{slug}/#app", "name": name, "description": desc,
+            "url": f"{SITE}/{slug}/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+            "provider": {"@id": ORG_ID}}
+
+page(
+    slug="free-tools/cold-email-domain-checker", group="Free tools", nav="Cold email domain checker", published=R10, tool=True,
+    title="Cold Email Domain Checker: SPF, DKIM, DMARC, MX | Free",
+    desc="Free cold email domain checker. Test SPF, DKIM, DMARC and MX records in seconds and see what to fix before you send outbound email.",
+    keywords="cold email domain checker, SPF checker, DMARC checker, DKIM checker, email authentication check, check domain before cold email, Gmail bulk sender requirements check, email deliverability test",
+    eyebrow="Free tool",
+    h1='Is your domain ready for <span class="serif">cold email?</span>',
+    answer="Enter a domain to check its four email authentication basics: MX records, one valid SPF record, a DKIM key and a DMARC policy. Gmail and Yahoo require SPF, DKIM and DMARC from bulk senders, and missing records are a common reason cold email lands in spam. The check runs in your browser using public DNS; nothing is stored.",
+    sections=[
+        ("Check a domain", '<form id="dns-form" class="tool" autocomplete="off"><label for="dns-d">Domain<input id="dns-d" name="domain" type="text" inputmode="url" placeholder="company.com" required maxlength="253"></label><button class="btn" type="submit">Check domain &rarr;</button></form><div id="dns-out" class="tool-out" aria-live="polite"></div>'),
+        ("What each check means", table(["Record", "What it does", "What good looks like"], [
+            ["MX", "Tells the internet which servers receive mail for the domain", "At least one MX record, so replies and bounces arrive"],
+            ["SPF", "Lists the services allowed to send as the domain", "Exactly one TXT record starting v=spf1, ending ~all or -all, under 10 DNS lookups"],
+            ["DKIM", "Signs each email so receivers can verify it was not altered", "A published key for the selector your email provider uses"],
+            ["DMARC", "Tells receivers what to do when SPF or DKIM fail, and where to send reports", "One record at _dmarc with p=none at minimum, moving to quarantine or reject, plus a rua report address"]])),
+        ("Why authentication is not enough", "<p>Passing these checks is the minimum. Inbox placement for cold email also depends on sending from <b>separate domains</b> rather than your main one, warming new mailboxes, verifying lists, keeping volume per mailbox low and writing messages people want to reply to. See the <a href=\"/guides/cold-email-deliverability/\">cold email deliverability guide</a> and <a href=\"/guides/email-warmup/\">email warm-up guide</a>.</p>"),
+    ],
+    faq=[
+        ("How do I check if my domain has SPF, DKIM and DMARC?", "Enter the domain in the checker above. It looks up the MX, SPF and DMARC records and tries common DKIM selectors through public DNS, then tells you what is missing and how to fix it."),
+        ("What are the Gmail and Yahoo bulk sender requirements?", "Since February 2024, Gmail and Yahoo require bulk senders to authenticate with SPF and DKIM, publish a DMARC policy (p=none is the minimum), make unsubscribing easy and keep spam complaints low."),
+        ("Why does the checker not find my DKIM key?", "DKIM keys sit under a selector chosen by your email provider. The checker tries common selectors such as google, selector1 and selector2. If your provider uses a custom selector, check its admin console."),
+        ("Should I send cold email from my main domain?", "No. Use separate sending domains so that any deliverability problem from outbound cannot affect your main domain's everyday email."),
+    ],
+    extra_ld=[_app("free-tools/cold-email-domain-checker", "Cold email domain checker", "Free browser tool that checks a domain's MX, SPF, DKIM and DMARC records before cold email.")],
+    related=["guides/cold-email-deliverability", "guides/email-warmup", "cold-email-agency", "free-tools/outbound-pipeline-calculator"],
+)
+
+page(
+    slug="free-tools/outbound-pipeline-calculator", group="Free tools", nav="Outbound pipeline calculator", published=R10, tool=True,
+    title="Outbound Pipeline Calculator: Leads, Emails and Mailboxes",
+    desc="Free outbound calculator: work back from the meetings you want to the prospects, emails, mailboxes and sending domains you need each month.",
+    keywords="outbound calculator, cold email calculator, how many leads do I need, sales meeting calculator, outbound pipeline calculator, how many mailboxes for cold email, lead generation calculator",
+    eyebrow="Free tool",
+    h1='How much outbound do you need for <span class="serif">your number?</span>',
+    answer="Enter the meetings you want each month and your own rates for replies, positive replies and booking. The calculator works backwards to the prospects to contact, the emails to send, and the mailboxes and sending domains that volume needs. The starting values are examples, not benchmarks: replace them with your own numbers.",
+    sections=[
+        ("Calculate your outbound volume", '<form id="calc-form" class="tool calc" autocomplete="off">'
+            '<label>Meetings wanted per month<input name="meetings" type="number" min="1" step="1" value="10"></label>'
+            '<label>Reply rate (% of prospects)<input name="reply" type="number" min="0.1" step="0.1" value="3"></label>'
+            '<label>Positive replies (% of replies)<input name="positive" type="number" min="1" step="1" value="30"></label>'
+            '<label>Positive replies that book (%)<input name="book" type="number" min="1" step="1" value="60"></label>'
+            '<label>Emails per mailbox per day<input name="perbox" type="number" min="1" step="1" value="30"></label>'
+            '<label>Emails per prospect (sequence steps)<input name="steps" type="number" min="1" step="1" value="3"></label>'
+            '<label>Sending days per month<input name="days" type="number" min="1" step="1" value="22"></label>'
+            '</form><div id="calc-out" class="tool-out calc-out" aria-live="polite"></div>'
+            '<p class="note">Example inputs only; they are not GTM Managers results or industry benchmarks. Mailbox and domain counts assume each mailbox sends every step to its own prospects and three mailboxes share one domain.</p>'),
+        ("How to use the result", ul([
+            "<b>Prospects</b> is the size of the verified list you need each month. If your market is smaller, raise reply and booking rates through better targeting and copy rather than sending more.",
+            "<b>Mailboxes and domains</b> tell you the sending infrastructure to set up and warm before launch. New mailboxes need a warm-up period first; see the <a href=\"/guides/email-warmup/\">warm-up guide</a>.",
+            "<b>Improve the rates, not the volume.</b> Better lists and <a href=\"/guides/buying-signals/\">buying signals</a> raise reply rates; <a href=\"/guides/cold-email-copywriting/\">sharper copy</a> raises positive replies.",
+        ])),
+    ],
+    faq=[
+        ("How many leads do I need to book one meeting?", "Divide one by the product of your reply rate, positive-reply share and booking rate. With a 3% reply rate, 30% positive and 60% booking, that is about 185 prospects per meeting (1 / (0.03 × 0.30 × 0.60)). Use your own rates in the calculator."),
+        ("How many cold emails can one mailbox send per day?", "There is no official number. Many teams keep cold email per mailbox low and spread volume over more mailboxes and separate domains to protect deliverability. Enter the limit you use."),
+        ("How many mailboxes should one sending domain have?", "A common setup is two to three mailboxes per sending domain, so that a problem on one domain affects only a small share of sending. The calculator assumes three."),
+    ],
+    extra_ld=[_app("free-tools/outbound-pipeline-calculator", "Outbound pipeline calculator", "Free calculator that works back from meetings wanted to prospects, emails, mailboxes and sending domains needed.")],
+    related=["free-tools/cold-email-domain-checker", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/lead-generation-agency-pricing"],
+)
+
+GROUP_ORDER = ["Services", "Free tools", "Regions", "Industries", "Markets", "Compare", "Guides", "Company"]
 
 def url(p):
     return f"{SITE}/{p['slug']}/"
@@ -2276,7 +2347,7 @@ def render(p):
  <p class="copy">&copy; 2026 GTM Managers &middot; Product is king. Distribution is god.</p>
 </div></footer>
 <a class="sticky-cta" href="#contact">Book a 30-minute GTM call &rarr;</a>
-<script src="/assets/lead.js" defer></script>
+<script src="/assets/lead.js" defer></script>{'<script src="/assets/tools.js" defer></script>' if p.get("tool") else ""}
 </body>
 </html>
 '''
