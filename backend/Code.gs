@@ -37,7 +37,9 @@ function doPost(e) {
       company: clean_(p.company, 160),
       market: clean_(p.market, 80),
       message: clean_(p.message, 4000),
+      type: clean_(p.type, 20),
     };
+    const isTestimonial = lead.type === 'testimonial';
     if (!lead.name || !lead.company || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email)) {
       return json_({ ok: false, error: 'Please add your name, a valid work email and your company.' });
     }
@@ -65,7 +67,7 @@ function doPost(e) {
     // 1) Internal lead notification — team only.
     GmailApp.sendEmail(
       CONFIG.LEAD_TO,
-      'New lead: ' + lead.name + ', ' + lead.company + ' (' + (lead.market || 'n/a') + ')',
+      (isTestimonial ? 'New testimonial / client feedback: ' : 'New lead: ') + lead.name + ', ' + lead.company + ' (' + (lead.market || 'n/a') + ')',
       leadText_(lead, submittedAt),
       {
         name: CONFIG.SENDER_NAME + ' Website',
@@ -76,7 +78,15 @@ function doPost(e) {
     );
 
     // 2) Client confirmation — only to the person who signed up (skipped if hourly cap is hit).
-    if (sendClient) GmailApp.sendEmail(
+    if (sendClient && isTestimonial) GmailApp.sendEmail(
+      lead.email,
+      'Thank you for your feedback | GTM Managers',
+      'Thanks, ' + lead.name + '. The team has your feedback. If you agreed to let us publish it, we will email you the exact wording for approval before anything goes live.
+
+The GTM Managers team',
+      { name: CONFIG.SENDER_NAME, replyTo: CONFIG.CLIENT_REPLY_TO }
+    );
+    else if (sendClient) GmailApp.sendEmail(
       lead.email,
       'We received your request | GTM Managers',
       'Thanks, ' + lead.name + '. We have your request. A GTM manager will email you to arrange a time.\n\n' +

@@ -2499,7 +2499,7 @@ LEAD_FORM = """<form class="form" id="lead-form" aria-label="Book a GTM call" no
    <p class="form-status" role="status" aria-live="polite" hidden></p>
   </form>"""
 
-CSS_HREF = "/assets/pages.css?v=5"
+CSS_HREF = "/assets/pages.css?v=6"
 
 # ---------- Free tools (linkable assets + lead capture; all logic runs in the browser) ----------
 R10 = "2026-12-08"
@@ -2837,7 +2837,7 @@ def render(p):
  <p class="copy">&copy; 2026 GTM Managers &middot; Product is king. Distribution is god.</p>
 </div></footer>
 <a class="sticky-cta" href="#contact">Book a 30-minute GTM call &rarr;</a>
-<script src="/assets/lead.js" defer></script>{'<script src="/assets/tools.js?v=2" defer></script>' if p.get("tool") else ""}
+<script src="/assets/lead.js?v=2" defer></script>{'<script src="/assets/tools.js?v=2" defer></script>' if p.get("tool") else ""}
 </body>
 </html>
 '''
@@ -3330,6 +3330,77 @@ for _p in PAGES:
         _p["answer"] = _p["answer"].replace(old, new, 1)
 R16_CHANGED = set(H1_FIX) | set(ANSWER_FIX)
 
+# ---------- Round 17 (2026-12-09): /testimonials/ page (not linked from the homepage) ----------
+# Add ONLY real client quotes, word for word, with the client's written permission (keep their approval email).
+# While this list is empty the page is built as noindex and kept out of the sitemap, llms files, footer and hubs,
+# so it works as a private feedback-collection link you can send to clients. Add the first quote and rebuild:
+# the page then becomes indexable and is listed everywhere automatically.
+TESTIMONIALS = [
+    # dict(quote="Exact words the client approved.", name="Jane Smith", role="VP Sales", company="Acme GmbH",
+    #      result="Optional: result in the client's own words, e.g. '14 qualified meetings in the first 60 days'",
+    #      service="Cold email agency", date="2026-12-09"),
+]
+
+def _testimonial_cards():
+    out = []
+    for t in TESTIMONIALS:
+        res = f'<p class="t-result"><b>Result:</b> {html.escape(t["result"])}</p>' if t.get("result") else ""
+        svc = f' &middot; {html.escape(t["service"])}' if t.get("service") else ""
+        out.append(f'<figure class="testimonial"><blockquote><p>&ldquo;{html.escape(t["quote"])}&rdquo;</p></blockquote>{res}'
+                   f'<figcaption><b>{html.escape(t["name"])}</b>, {html.escape(t["role"])}, {html.escape(t["company"])}{svc}</figcaption></figure>')
+    return '<div class="testimonials">' + "".join(out) + "</div>"
+
+TESTIMONIAL_FORM = """<form class="form" id="testimonial-form" aria-label="Share your feedback" novalidate>
+   <div class="two">
+    <label for="t-name">Your name<input id="t-name" name="name" type="text" autocomplete="name" required maxlength="120"></label>
+    <label for="t-email">Work email<input id="t-email" name="email" type="email" autocomplete="email" required maxlength="200"></label>
+   </div>
+   <div class="two">
+    <label for="t-role">Your role<input id="t-role" name="role" type="text" autocomplete="organization-title" maxlength="120" placeholder="e.g. Head of Sales"></label>
+    <label for="t-co">Company<input id="t-co" name="company" type="text" autocomplete="organization" required maxlength="160"></label>
+   </div>
+   <label for="t-quote">Your feedback, in your own words<textarea id="t-quote" name="quote" required maxlength="1500" placeholder="What was it like working with us, and what changed?"></textarea></label>
+   <label for="t-result">A result you are happy to share (optional)<input id="t-result" name="result" type="text" maxlength="200" placeholder="e.g. qualified meetings booked, new market opened"></label>
+   <label class="consent"><input type="checkbox" name="consent" value="yes"> GTM Managers may publish this feedback with my name, role and company. We will email you the final wording before it goes live.</label>
+   <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+   <button class="btn" type="submit">Send feedback &rarr;</button>
+   <p class="form-status" role="status" aria-live="polite" hidden></p>
+  </form>"""
+
+_T_SECTIONS = []
+if TESTIMONIALS:
+    _T_SECTIONS.append(("What clients say", _testimonial_cards()))
+_T_SECTIONS += [
+    ("How we publish testimonials", ul([
+        "<b>Real clients only.</b> Every testimonial comes from a company we have worked with.",
+        "<b>Word for word.</b> We publish the client's own words; we only fix typing errors, and the client approves the final wording.",
+        "<b>Named, with permission.</b> Each quote shows the person's name, role and company, published only with their written permission.",
+        "<b>Results as the client states them.</b> Any number is the client's own figure, not an estimate or a benchmark.",
+        "<b>No paid or incentivised reviews.</b> We do not offer discounts or gifts in exchange for feedback.",
+    ])),
+    ("Clients: share your feedback", "<p>Worked with GTM Managers? Tell us how it went. Good or bad, the team reads every message. Tick the box only if you are happy for us to publish it; we will email you the exact wording first.</p>"
+     '<div class="cta feedback">' + TESTIMONIAL_FORM + "</div>"),
+]
+page(
+    slug="testimonials", group="Company", nav="Client testimonials", published="2026-12-09",
+    title="GTM Managers Reviews and Client Testimonials",
+    desc="What clients say about GTM Managers, the go-to-market and B2B lead generation agency: named testimonials, published word for word with permission.",
+    keywords="GTM Managers reviews, GTM Managers testimonials, gtmmanagers.com reviews, GTM agency reviews, lead generation agency testimonials",
+    eyebrow="Testimonials",
+    h1=f'GTM Managers reviews: {S}what clients say.</span>',
+    answer="This page publishes testimonials from GTM Managers clients, word for word, with each person's name, role and company, and only with their written permission. Results are stated in the client's own words. Clients can also share feedback with the form on this page.",
+    sections=_T_SECTIONS,
+    faq=[
+        ("Are these testimonials real?", "Yes. We publish only feedback from real clients, word for word, with their name, role and company, and only after they approve the final wording in writing."),
+        ("Do you pay for reviews?", "No. We do not offer discounts, gifts or payment in exchange for testimonials or reviews."),
+        ("Can I talk to a client before hiring GTM Managers?", "Yes. Ask on your first call and, where a client has agreed, we will introduce you so you can ask them directly."),
+    ],
+    related=["about", "go-to-market-agency", "b2b-lead-generation-agency", "guides/how-to-choose-a-gtm-agency"],
+)
+TESTIMONIALS_PAGE = PAGES[-1]
+if not TESTIMONIALS:
+    PAGES.remove(TESTIMONIALS_PAGE)  # built separately as noindex until the first real quote is added
+
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
 CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/how-to-get-recommended-by-chatgpt", "go-to-market-agency", "guides/how-to-choose-a-gtm-agency", "guides/how-to-get-leads-for-your-business"} | set(TITLE_FIX) | set(DESC_FIX) | set(EXTRA_FAQ) | set(('guides/go-to-market-strategy', 'guides/types-of-go-to-market-strategy', 'guides/gtm-metrics', 'guides/go-to-market-team', 'guides/go-to-market-vs-marketing-strategy', 'guides/go-to-market-plan-template', 'guides/ideal-customer-profile', 'gtm-manager'))
 
@@ -3387,6 +3458,11 @@ def build():
             f'  <language>en</language>\n  <lastBuildDate>{rfc(TODAY)}</lastBuildDate>\n'
             + items + '</channel>\n</rss>\n')
     open(os.path.join(root, "feed.xml"), "w", encoding="utf-8", newline="\n").write(feed)
+    # Testimonials page: noindex and unlisted until TESTIMONIALS has at least one real quote
+    if not TESTIMONIALS:
+        d = os.path.join(root, "testimonials"); os.makedirs(d, exist_ok=True)
+        tp = render(TESTIMONIALS_PAGE).replace('<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex, follow">')
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8", newline="\n").write(tp)
     # Custom 404 that routes lost visitors and crawlers to the hub (noindex, no canonical/schema)
     nf = dict(slug="404", group="Company", nav="Page not found", title="Page Not Found | GTM Managers",
               desc="This page does not exist. Browse GTM Managers resources on go-to-market, outbound lead generation and AI search.",
