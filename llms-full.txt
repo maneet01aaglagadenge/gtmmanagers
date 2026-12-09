@@ -702,6 +702,14 @@ Q: Is a GTM manager the same as Google Tag Manager?
 A: No. A GTM manager is a person who runs go-to-market. Google Tag Manager is free Google software for managing tracking tags on websites.
 Q: What does a GTM manager do?
 A: A GTM manager decides which market and buyers to target, shapes the positioning, runs channels such as outbound email and LinkedIn, coordinates product, marketing and sales on launches, and owns the pipeline that results.
+Q: What is a GTM lead?
+A: A GTM lead is a senior go-to-market role that owns GTM for a product, segment or region, often leading a small team. In startups, the GTM lead may be the first and only go-to-market hire, reporting to the founder.
+Q: What is a GTM lead manager?
+A: Usually a senior GTM manager who leads other people, the same as a GTM lead. The term is also used for the manager responsible for lead generation within go-to-market, measured on qualified leads and meetings.
+Q: Is a GTM lead the same as a GTM manager?
+A: They overlap. GTM lead usually signals more seniority or team leadership than GTM manager, but companies use the titles differently, so check the scope and targets in the job description.
+Q: What does a head of GTM do?
+A: A head of GTM, or GTM leader, owns the whole go-to-market: strategy, the team across marketing, sales development and sales, and the pipeline and revenue targets. They usually report to the CEO or chief revenue officer.
 Q: What is a GTM role in tech?
 A: In tech companies, GTM roles take software products to market. The main ones are GTM manager (strategy and pipeline), GTM engineer (data and automation) and GTM operations (tools and process).
 Q: What skills does a GTM manager need?

@@ -2375,6 +2375,7 @@ GLOSSARY = [
     ("Go-to-market (GTM)", "The plan and day-to-day work that take a product to the buyers who will pay for it: market, ideal customer, positioning, channels, pricing and sales.", "/guides/what-is-gtm/"),
     ("GTM strategy", "The plan for which market and customer to target, what to say, which channels to use and how success is measured.", "/guides/go-to-market-strategy/"),
     ("GTM manager", "Go-to-market manager: the person who plans and runs go-to-market: audience, positioning, channels and pipeline. Can be full-time or fractional. Not the same as Google Tag Manager.", "/gtm-manager/"),
+    ("GTM lead / head of GTM", "Senior go-to-market roles. A GTM lead owns GTM for a product, segment or region, often leading a small team; a head of GTM owns the whole go-to-market and its pipeline targets.", "/gtm-manager/"),
     ("GTM engineer", "A technical go-to-market role that builds the data, enrichment, signal tracking and outbound automation behind pipeline.", "/guides/what-is-a-gtm-engineer/"),
     ("Fractional GTM manager", "A senior go-to-market lead who works with a company part-time or as an outsourced service rather than as an employee.", "/hire-a-gtm-manager/"),
     ("GTM agency", "An outside team that plans and runs a company's go-to-market, typically measured on qualified meetings and pipeline.", "/go-to-market-agency/"),
@@ -3056,6 +3057,31 @@ page(
     ],
     related=["go-to-market", "guides/saas-go-to-market-strategy", "guides/types-of-go-to-market-strategy", "guides/go-to-market-strategy"],
 )
+
+# ---------- Round 15 (2026-12-09): "GTM lead", "GTM leader", "head of GTM", "GTM lead manager" on the /gtm-manager/ pillar ----------
+GTM_LEAD_SECTION = ("GTM lead, GTM leader, head of GTM: the titles compared", table(["Title", "Typical scope", "Usually reports to"], [
+    ["GTM manager", "Plans and runs go-to-market for one product, segment or market", "Head of GTM, VP, or a founder"],
+    ["GTM lead / senior GTM manager", "Owns GTM for a product line or region, often leading a small team", "Head of GTM or a VP"],
+    ["Head of GTM / GTM leader", "Owns the whole go-to-market: strategy, team and pipeline targets across marketing, sales development and sales", "CEO, CRO or COO"],
+    ["VP or Chief GTM / revenue officer (CRO)", "Owns revenue across sales, marketing and customer success", "CEO"]])
+    + "<p>Titles vary by company: in a startup, the 'GTM lead' may be the only GTM person and report to the founder; in a large company, it may be a team lead under a head of GTM. Read the scope and the targets in the <a href=\"/guides/gtm-manager-job-description/\">job description</a>, not just the title.</p>"
+    + "<p><b>GTM lead manager</b> is used in two ways. Most often it means a senior GTM manager who leads others: a GTM lead. Sometimes it means the person who manages <i>lead generation</i> inside go-to-market, also called a demand generation or lead generation manager, measured on qualified leads and meetings. GTM Managers covers both for clients: a <a href=\"/hire-a-gtm-manager/\">senior GTM manager</a> who leads the plan, and a <a href=\"/b2b-lead-generation-agency/\">lead generation engine</a> that books qualified calls.</p>")
+
+GTM_LEAD_FAQ = [
+    ("What is a GTM lead?", "A GTM lead is a senior go-to-market role that owns GTM for a product, segment or region, often leading a small team. In startups, the GTM lead may be the first and only go-to-market hire, reporting to the founder."),
+    ("What is a GTM lead manager?", "Usually a senior GTM manager who leads other people, the same as a GTM lead. The term is also used for the manager responsible for lead generation within go-to-market, measured on qualified leads and meetings."),
+    ("Is a GTM lead the same as a GTM manager?", "They overlap. GTM lead usually signals more seniority or team leadership than GTM manager, but companies use the titles differently, so check the scope and targets in the job description."),
+    ("What does a head of GTM do?", "A head of GTM, or GTM leader, owns the whole go-to-market: strategy, the team across marketing, sales development and sales, and the pipeline and revenue targets. They usually report to the CEO or chief revenue officer."),
+]
+
+for _p in PAGES:
+    if _p["slug"] == "gtm-manager":
+        _p["title"] = "GTM Manager / GTM Lead: Meaning, Role, Skills, Full Form"
+        _p["desc"] = "GTM manager means go-to-market manager. Role, full form, skills, GTM lead and head of GTM compared, jobs, and how it differs from Google Tag Manager."
+        _p["keywords"] += ", GTM lead, GTM lead manager, GTM leader, head of GTM, GTM lead vs GTM manager, go-to-market lead"
+        _i = [h for h, _ in _p["sections"]].index("GTM manager full form") + 1
+        _p["sections"].insert(_i, GTM_LEAD_SECTION)
+        _p["faq"] = _p["faq"][:4] + GTM_LEAD_FAQ + _p["faq"][4:]
 
 # ---------- Round 13 (2026-12-09): shorter titles and extra question-form answers on thin pages ----------
 TITLE_FIX = {
