@@ -146,6 +146,10 @@ Q: Is LinkedIn outreach better than cold email?
 A: Neither is always better. Most B2B products start with email and LinkedIn together in one market, then shift effort to whichever books more qualified calls.
 Q: Who owns the conversations?
 A: You do. Conversations live in your LinkedIn account, and every qualified lead is logged in your CRM.
+Q: What does a LinkedIn outreach agency do?
+A: It finds the decision-makers you want to reach on LinkedIn, writes connection requests and messages in your voice, manages the conversations and books meetings with those who are interested.
+Q: What should a LinkedIn connection message say?
+A: Keep it short and specific: why you are connecting with this person, based on their role or a recent event, with no pitch in the first message. See LinkedIn prospecting messages.
 
 ### AI search optimization (GEO / AEO)
 URL: https://gtmmanagers.com/ai-search-optimization/
@@ -158,6 +162,12 @@ Q: How do I get my company mentioned by ChatGPT?
 A: Publish clear, factual pages that answer buyer questions directly, make sure AI crawlers are allowed in robots.txt, add structured data, and earn mentions on independent sites such as directories, reviews and press that assistants already trust.
 Q: Can you guarantee ChatGPT will recommend us?
 A: No one can guarantee that. We build the pages and signals that make citations far more likely and track mentions over time.
+Q: How is GEO different from SEO?
+A: SEO aims to rank pages in search results. GEO aims to get your company named and cited inside AI-written answers. They share foundations, such as crawlable pages, clear answers and trusted mentions, but GEO puts more weight on direct answers, consistent facts about your company and third-party mentions.
+Q: Which AI assistants does AI search optimization cover?
+A: The assistants B2B buyers use to research providers: ChatGPT, Claude, Gemini, Perplexity, Microsoft Copilot and Google's AI Overviews and AI Mode.
+Q: How do you measure AI search visibility?
+A: By asking the assistants a fixed set of real buyer questions on a regular schedule and recording whether your company is mentioned or cited, and by tracking referral visits from AI assistants in your analytics.
 
 ### Appointment setting agency
 URL: https://gtmmanagers.com/appointment-setting-agency/
@@ -224,6 +234,10 @@ Q: When should you hire a go-to-market consultant?
 A: Before entering a new market, launching a new product, or when founder-led sales has stalled and you need a repeatable channel.
 Q: What is the difference between a GTM consultant and a GTM agency?
 A: A consultant advises; an agency executes. GTM Managers does both: strategy from a senior GTM manager, and a team that runs the campaigns.
+Q: How is GTM consulting priced?
+A: Common models are a fixed fee for a defined project such as a market-entry plan, a monthly retainer for ongoing advice, and hourly advisory. Execution, such as running outbound, is usually priced separately. See pricing models.
+Q: What does a GTM consulting engagement deliver?
+A: Usually a written go-to-market plan: target market, ideal customer profile, positioning, GTM motion, channels, a launch timeline, owners and the metrics to review. See the GTM plan template.
 
 ### Account-based outreach (ABM)
 URL: https://gtmmanagers.com/account-based-outreach/
@@ -234,6 +248,10 @@ Q: Is account-based outreach the same as ABM?
 A: It is the outbound part of account-based marketing (ABM). ABM can also include ads, events and content aimed at the same accounts; GTM Managers runs the outreach and meeting side.
 Q: How many accounts should an ABM list have?
 A: It depends on deal size and team capacity. Many B2B companies start with a few dozen top-tier accounts and a larger second tier with lighter personalisation.
+Q: What is a buying committee?
+A: The group of people who influence or approve a B2B purchase, such as the economic buyer, the day-to-day users, IT or security, finance and procurement. Account-based outreach contacts several of them in each target account.
+Q: How long does account-based outreach take to work?
+A: First conversations can start within weeks of launch, but enterprise deals usually take months to close because several people must agree. Measure meetings and engaged accounts first, then pipeline.
 
 ## Free tools
 
@@ -420,6 +438,10 @@ Q: Which US time zones do you cover?
 A: All of them. Calls are booked in the buyer's time zone, typically ET, CT, MT or PT.
 Q: Do we need a US entity first?
 A: Not to start conversations. Many companies validate US demand with outbound before setting up locally.
+Q: Is cold email legal in the US?
+A: Yes. B2B cold email is allowed under the US CAN-SPAM Act, provided headers and subject lines are not misleading, the message includes a valid postal address and a clear way to opt out, and opt-out requests are honoured promptly. This is general information, not legal advice.
+Q: Which US cities should we target first?
+A: Pick by where your buyers cluster rather than by city size: for example, a vertical's industry hubs or the regions where your existing customers' peers operate. Outreach itself can cover all US time zones from the start.
 
 ### UK market entry
 URL: https://gtmmanagers.com/uk-market-entry/
@@ -440,6 +462,8 @@ Q: Do you help find distributors in Japan?
 A: Yes. Partner and distributor channels are a core part of our Japan playbook.
 Q: How long does Japan go-to-market take?
 A: Longer than the US or UK. Expect a slower, relationship-led cycle; we plan for it from the start.
+Q: Do we need Japanese-language materials to sell in Japan?
+A: In most cases, yes. Many Japanese B2B buyers expect Japanese-language websites, proposals and documentation, and an introduction through a trusted partner or contact usually helps more than cold outreach alone.
 
 ### Middle East market entry
 URL: https://gtmmanagers.com/middle-east-market-entry/
@@ -876,6 +900,12 @@ Q: Which is more senior, SDR or BDR?
 A: Neither is inherently more senior. Both are usually entry or early-career sales roles that lead to account executive positions.
 Q: Can you outsource SDRs and BDRs?
 A: Yes. An outsourced SDR team, such as GTM Managers provides, runs prospecting, outreach and meeting booking for you.
+Q: What does SDR stand for?
+A: SDR stands for sales development representative: a salesperson who qualifies leads and books meetings for account executives.
+Q: What does BDR stand for?
+A: BDR stands for business development representative: a salesperson who prospects outbound to new companies and books meetings for account executives.
+Q: What comes after an SDR or BDR role?
+A: The usual next step is account executive, closing deals rather than booking them. Other paths include SDR team lead or manager, and moves into marketing, partnerships or revenue operations.
 
 ### How to define your ideal customer profile (ICP)
 URL: https://gtmmanagers.com/guides/ideal-customer-profile/

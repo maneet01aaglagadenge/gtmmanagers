@@ -2498,7 +2498,7 @@ LEAD_FORM = """<form class="form" id="lead-form" aria-label="Book a GTM call" no
    <p class="form-status" role="status" aria-live="polite" hidden></p>
   </form>"""
 
-CSS_HREF = "/assets/pages.css?v=4"
+CSS_HREF = "/assets/pages.css?v=5"
 
 # ---------- Free tools (linkable assets + lead capture; all logic runs in the browser) ----------
 R10 = "2026-12-08"
@@ -2709,6 +2709,12 @@ def render(p):
     sections = "".join(f'<section id="{_anchor(contextual(h, p))}"><h2>{contextual(h, p)}</h2>{b}</section>' for h, b in p["sections"])
     if p["slug"] != "gtm-manager" and 'href="/gtm-manager/"' not in sections:
         sections = link_first_gtm_manager(sections)
+    toc = ""
+    if not p.get("hub") and not p.get("tool") and len(p["sections"]) >= 4:
+        items = [(_anchor(contextual(h, p)), strip_tags(contextual(h, p))) for h, _ in p["sections"]]
+        if p.get("faq"):
+            items.append(("faq", "Frequently asked questions"))
+        toc = '<nav class="toc" aria-label="On this page"><b>On this page</b><ol>' + "".join(f'<li><a href="#{a}">{html.escape(t)}</a></li>' for a, t in items) + "</ol></nav>"
     if p.get("hub"):
         sections = hub_body()
     faq = ""
@@ -2778,7 +2784,7 @@ def render(p):
  <h1>{p["h1"]}</h1>
  <p class="answer">{p["answer"]}</p>
  <p class="cta-row"><a class="btn" href="{CONTACT}">Book a 30-minute GTM call &rarr;</a> <span>Updated {datetime.date.fromisoformat(modified(p)).strftime("%-d %B %Y") if os.name != "nt" else datetime.date.fromisoformat(modified(p)).strftime("%#d %B %Y")}</span></p>
- {sections}
+ {toc}{sections}
  {faq}
  <section class="cta" id="contact">
   <h2>Your product deserves <span class="serif">an audience.</span></h2>
@@ -2803,8 +2809,78 @@ for _p in PAGES:
     if _p["slug"] == "guides/how-to-get-recommended-by-chatgpt":
         _p["related"] = ["ai-search-optimization", "guides/chatgpt-for-lead-generation", "guides/how-to-get-leads-for-your-business", "b2b-lead-generation-agency"]
 
+# ---------- Round 13 (2026-12-09): shorter titles and extra question-form answers on thin pages ----------
+TITLE_FIX = {
+    "lead-generation-for-ai-companies": "Lead Generation for AI Companies and AI Startups",
+    "vs/clay": "Clay Alternative: GTM Managers vs Clay (Done-for-You)",
+    "guides/what-is-outbound-lead-generation": "What Is Outbound Lead Generation? How It Works for B2B",
+    "guides/lead-generation-agency-pricing": "How Much Does a B2B Lead Generation Agency Cost? (Pricing)",
+    "guides/gtm-agency-vs-marketing-agency": "GTM Agency vs Marketing Agency vs Lead Gen Agency",
+    "outsourced-sdr": "Outsourced SDR Services: SDR-as-a-Service for B2B",
+    "guides/go-to-market-vs-marketing-strategy": "Go-To-Market vs Marketing Strategy, Sales and RTM",
+    "guides/ideal-customer-profile": "Ideal Customer Profile (ICP): How to Define One + Template",
+    "guides/how-to-choose-a-gtm-agency": "How to Choose a GTM Agency: Checklist and Red Flags",
+}
+DESC_FIX = {
+    "guides/go-to-market-team": "Who is on a go-to-market (GTM) team: product marketing, marketing, SDRs, sales, customer success, RevOps and GTM engineering, by company stage.",
+}
+EXTRA_FAQ = {
+    "ai-search-optimization": [
+        ("How is GEO different from SEO?", "SEO aims to rank pages in search results. GEO aims to get your company named and cited inside AI-written answers. They share foundations, such as crawlable pages, clear answers and trusted mentions, but GEO puts more weight on direct answers, consistent facts about your company and third-party mentions."),
+        ("Which AI assistants does AI search optimization cover?", "The assistants B2B buyers use to research providers: ChatGPT, Claude, Gemini, Perplexity, Microsoft Copilot and Google's AI Overviews and AI Mode."),
+        ("How do you measure AI search visibility?", "By asking the assistants a fixed set of real buyer questions on a regular schedule and recording whether your company is mentioned or cited, and by tracking referral visits from AI assistants in your analytics."),
+    ],
+    "linkedin-outreach-agency": [
+        ("What does a LinkedIn outreach agency do?", "It finds the decision-makers you want to reach on LinkedIn, writes connection requests and messages in your voice, manages the conversations and books meetings with those who are interested."),
+        ("What should a LinkedIn connection message say?", "Keep it short and specific: why you are connecting with this person, based on their role or a recent event, with no pitch in the first message. See <a href=\"/guides/linkedin-prospecting/\">LinkedIn prospecting messages</a>."),
+    ],
+    "account-based-outreach": [
+        ("What is a buying committee?", "The group of people who influence or approve a B2B purchase, such as the economic buyer, the day-to-day users, IT or security, finance and procurement. Account-based outreach contacts several of them in each target account."),
+        ("How long does account-based outreach take to work?", "First conversations can start within weeks of launch, but enterprise deals usually take months to close because several people must agree. Measure meetings and engaged accounts first, then pipeline."),
+    ],
+    "guides/sdr-vs-bdr": [
+        ("What does SDR stand for?", "SDR stands for sales development representative: a salesperson who qualifies leads and books meetings for account executives."),
+        ("What does BDR stand for?", "BDR stands for business development representative: a salesperson who prospects outbound to new companies and books meetings for account executives."),
+        ("What comes after an SDR or BDR role?", "The usual next step is account executive, closing deals rather than booking them. Other paths include SDR team lead or manager, and moves into marketing, partnerships or revenue operations."),
+    ],
+    "gtm-consulting": [
+        ("How is GTM consulting priced?", "Common models are a fixed fee for a defined project such as a market-entry plan, a monthly retainer for ongoing advice, and hourly advisory. Execution, such as running outbound, is usually priced separately. See <a href=\"/guides/lead-generation-agency-pricing/\">pricing models</a>."),
+        ("What does a GTM consulting engagement deliver?", "Usually a written go-to-market plan: target market, ideal customer profile, positioning, GTM motion, channels, a launch timeline, owners and the metrics to review. See the <a href=\"/guides/go-to-market-plan-template/\">GTM plan template</a>."),
+    ],
+    "us-market-entry": [
+        ("Is cold email legal in the US?", "Yes. B2B cold email is allowed under the US CAN-SPAM Act, provided headers and subject lines are not misleading, the message includes a valid postal address and a clear way to opt out, and opt-out requests are honoured promptly. This is general information, not legal advice."),
+        ("Which US cities should we target first?", "Pick by where your buyers cluster rather than by city size: for example, a vertical's industry hubs or the regions where your existing customers' peers operate. Outreach itself can cover all US time zones from the start."),
+    ],
+    "japan-market-entry": [
+        ("Do we need Japanese-language materials to sell in Japan?", "In most cases, yes. Many Japanese B2B buyers expect Japanese-language websites, proposals and documentation, and an introduction through a trusted partner or contact usually helps more than cold outreach alone."),
+    ],
+}
+for _p in PAGES:
+    if _p["slug"] in TITLE_FIX:
+        _p["title"] = TITLE_FIX[_p["slug"]]
+    if _p["slug"] in DESC_FIX:
+        _p["desc"] = DESC_FIX[_p["slug"]]
+    if _p["slug"] in EXTRA_FAQ:
+        _p["faq"] = list(_p.get("faq", [])) + EXTRA_FAQ[_p["slug"]]
+
+# ---------- Hub sections: in-content links to every industry, region, market and comparison page ----------
+def _links(group, exclude=()):
+    return ", ".join(f'<a href="/{q["slug"]}/">{q["nav"]}</a>' for q in PAGES if q["group"] == group and q["slug"] not in exclude)
+
+for _p in PAGES:
+    if _p["slug"] == "b2b-lead-generation-agency":
+        _p["sections"].insert(-1, ("B2B lead generation by industry and region", "<p><b>Industries:</b> " + _links("Industries") + ".</p><p><b>Regions:</b> " + _links("Regions") + ".</p><p><b>Compared with tools and in-house teams:</b> " + _links("Compare") + ".</p>"))
+    elif _p["slug"] == "go-to-market-agency":
+        _p["sections"].insert(-1, ("Go-to-market by market", "<p>Each market buys differently, so the plan, message and channels change: " + _links("Markets") + ". For lead generation by region: " + _links("Regions") + ". Learn more <a href=\"/about/\">about GTM Managers</a> or read <a href=\"/guides/how-to-choose-a-gtm-agency/\">how to choose a GTM agency</a>.</p>"))
+    elif _p["slug"] == "guides/how-to-get-leads-for-your-business":
+        _p["sections"].insert(-1, ("B2B leads in your industry", "<p>Buyers, signals and messages differ by industry: " + _links("Industries") + ".</p>"))
+    elif _p["slug"] == "guides/how-to-choose-a-gtm-agency":
+        _p["sections"].insert(-1, ("Agency or software?", "<p>Many teams compare a done-for-you agency with self-serve data and sending tools. See the side-by-side comparisons: " + _links("Compare") + ".</p>"))
+    elif _p["slug"] == "guides/what-is-gtm":
+        _p["sections"].insert(-1, ("More GTM definitions", "<p>For plain definitions of more than 30 go-to-market, outbound and AI-search terms, see the <a href=\"/glossary/\">GTM glossary</a>.</p>"))
+
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
-CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/how-to-get-recommended-by-chatgpt"}
+CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/how-to-get-recommended-by-chatgpt", "go-to-market-agency", "guides/how-to-choose-a-gtm-agency", "guides/how-to-get-leads-for-your-business"} | set(TITLE_FIX) | set(DESC_FIX) | set(EXTRA_FAQ)
 
 def build():
     for p in PAGES:
