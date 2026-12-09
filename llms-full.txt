@@ -624,6 +624,12 @@ URL: https://gtmmanagers.com/guides/go-to-market-strategy/
 A go-to-market (GTM) strategy is the plan for bringing a product to the buyers who will pay for it. For B2B, it means choosing a market and ideal customer, writing positioning that buyer cares about, picking one or two channels, launching, and measuring pipeline weekly. Start narrow, prove one channel in one market, then expand.
 Q: What is a GTM strategy?
 A: A GTM strategy is the plan for how a product reaches the buyers who will pay for it: which market, which customer, what message, which channels and how success is measured.
+Q: What does go-to-market mean?
+A: Go-to-market means bringing a product to the buyers who will pay for it. It is used for a new product launch, entering a new market, or changing how a company sells, and it coordinates product, marketing, sales and operations.
+Q: What are the key components of a go-to-market strategy?
+A: Five building blocks: the target market and ideal customer profile, the value proposition and positioning, pricing and packaging, sales and distribution channels, and the owners and metrics that show whether it works.
+Q: What is the difference between a GTM strategy and a marketing strategy?
+A: A GTM strategy is a cross-functional plan for one launch or market move. A marketing strategy is the ongoing plan for brand and demand across the business. See GTM vs marketing.
 Q: What are good GTM strategies for B2B?
 A: Starting with one market and one well-defined buyer; leading with a concrete outcome and proof; running outbound email and LinkedIn timed by buying signals; publishing comparison and answer pages buyers and AI assistants find; and measuring qualified meetings weekly.
 Q: What is GTM in a company?
@@ -642,6 +648,12 @@ URL: https://gtmmanagers.com/guides/what-is-gtm/
 GTM stands for go-to-market. In sales and marketing, it means the plan and day-to-day work that take a product to the people who buy it: choosing the market and customer, positioning, channels, pricing, sales and launch. A GTM strategy is that plan; a GTM manager or GTM agency runs it. In web analytics, GTM can also mean Google Tag Manager.
 Q: What is the full form of GTM?
 A: In business, GTM stands for go-to-market. In web analytics it can also stand for Google Tag Manager.
+Q: What does 'to go to market' mean?
+A: To go to market means to launch a product and start selling it, for the first time or in a new market. With hyphens, go-to-market describes the plan and teams behind that launch, as in go-to-market strategy.
+Q: What does a go-to-market do?
+A: Go-to-market work takes a product to buyers: choosing the market and customer, positioning and pricing the product, creating demand, selling and measuring results. It is done by a go-to-market team.
+Q: What is GTM vs sales?
+A: GTM is the whole plan for reaching buyers, including market, positioning, pricing and channels. Sales is the part that wins deals inside that plan. See GTM vs marketing, sales and RTM.
 Q: What is GTM in sales?
 A: GTM in sales is the way a company finds, reaches and wins customers: target accounts, outreach channels, sales process and pipeline.
 Q: What is a GTM team?
@@ -796,6 +808,32 @@ Q: What is a good LTV to CAC ratio?
 A: A ratio of about 3:1 is an often-cited rule of thumb for SaaS, meaning a customer is worth three times what it cost to acquire. The right target depends on margins, cash and growth goals.
 Q: How do you calculate CAC payback?
 A: Divide customer acquisition cost by the monthly revenue per customer multiplied by gross margin. The result is the number of months it takes to earn back what you spent to win the customer.
+
+### Go-to-market vs marketing strategy
+URL: https://gtmmanagers.com/guides/go-to-market-vs-marketing-strategy/
+A go-to-market (GTM) strategy is a cross-functional plan for one launch or market move: which buyers, what message, what price, which channels and how success is measured. A marketing strategy is the ongoing plan for building demand and brand across the whole business. A sales strategy covers how deals are won. Route to market (RTM) is the distribution path a product takes to the buyer.
+Q: What is the difference between go-to-market and marketing?
+A: Go-to-market is a cross-functional plan for launching one product or entering one market, covering buyer, positioning, pricing, channels, sales and metrics. Marketing is the ongoing work of building awareness and demand for the whole company. Marketing is one part of a GTM strategy.
+Q: What is GTM vs sales?
+A: GTM decides who to sell to, what to offer, at what price and through which channels. Sales is the team and process that wins deals within that plan. In a sales-led GTM motion, sales does most of the execution.
+Q: What is GTM and RTM?
+A: GTM (go-to-market) is the full plan for bringing a product to buyers. RTM (route to market) is the distribution path within it, such as direct sales, distributors, resellers or marketplaces.
+Q: What does 'to go to market' mean?
+A: To go to market means to launch a product and begin selling it to customers, either for the first time or in a new market.
+Q: Is a go-to-market strategy short-term or long-term?
+A: A GTM strategy is usually tied to a specific launch or market move and its first months, while a marketing strategy is ongoing. Successful GTM plans are then folded into the regular marketing and sales plans.
+
+### Go-to-market team
+URL: https://gtmmanagers.com/guides/go-to-market-team/
+A go-to-market (GTM) team is the group of people who take a product to its buyers and turn demand into revenue. It usually spans product marketing, marketing, sales development, sales, customer success and revenue operations, often led by a GTM manager or head of GTM. Startups often start with a founder and one GTM lead; larger companies have a team per function.
+Q: What does a go-to-market team do?
+A: A go-to-market team takes a product to its buyers: it chooses the market and customer, positions and prices the product, creates demand, converts it into deals, keeps customers and measures the results.
+Q: Who is on a GTM team?
+A: Typically product marketing, marketing, sales development (SDRs or BDRs), sales (account executives), customer success and revenue operations, often with a GTM manager or head of GTM leading the plan.
+Q: What is a go-to-market role?
+A: A go-to-market role is any job focused on bringing a product to buyers and turning demand into revenue, such as GTM manager, product marketing manager, SDR, account executive, RevOps or GTM engineer.
+Q: Who leads go-to-market in a startup?
+A: Usually a founder, often with one GTM lead or a fractional GTM manager, until there is enough pipeline to hire dedicated sales and marketing people.
 
 ### SDR vs BDR
 URL: https://gtmmanagers.com/guides/sdr-vs-bdr/

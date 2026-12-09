@@ -978,13 +978,20 @@ page(
 
 page(
     slug="guides/go-to-market-strategy", group="Guides", nav="How to build a go-to-market strategy",
-    title="GTM Strategy for Your Company: Steps, Examples, Template",
+    title="Go-To-Market (GTM) Strategy for Your Company, With Examples",
     desc="How to build a B2B go-to-market (GTM) strategy in seven steps, with a worked example, the common GTM motions and the mistakes that stall pipeline.",
     keywords="go-to-market strategy, GTM strategy, GTM strategy example, B2B go-to-market strategy, how to build a GTM strategy, GTM framework, go-to-market plan, what are good GTM strategies, GTM plan template",
     eyebrow="Guide",
     h1='How to build a go-to-market <span class="serif">strategy.</span>',
     answer="A go-to-market (GTM) strategy is the plan for bringing a product to the buyers who will pay for it. For B2B, it means choosing a market and ideal customer, writing positioning that buyer cares about, picking one or two channels, launching, and measuring pipeline weekly. Start narrow, prove one channel in one market, then expand.",
     sections=[
+        ("What a go-to-market strategy includes", table(["Component", "The question it answers", "Go deeper"], [
+            ["Target market and ICP", "Who has the most urgent problem we solve and can buy soon?", "<a href=\"/guides/ideal-customer-profile/\">Ideal customer profile</a>"],
+            ["Value proposition and positioning", "What problem do we fix, and why us rather than the alternatives?", "<a href=\"/guides/cold-email-copywriting/\">Messaging that gets replies</a>"],
+            ["Pricing and packaging", "What do we charge, how do we bill, and what makes buyers upgrade?", "Set per product; test with first buyers"],
+            ["Sales and distribution channels", "How do buyers discover, evaluate and buy: self-serve, sales, partners or a marketplace?", "<a href=\"/guides/types-of-go-to-market-strategy/\">8 GTM motions</a>"],
+            ["Owners and metrics", "Who leads each part, and which numbers show it is working?", "<a href=\"/guides/go-to-market-team/\">GTM team</a>, <a href=\"/guides/gtm-metrics/\">GTM metrics</a>"]])
+            + "<p>A GTM strategy is cross-functional and tied to one launch or market move, unlike an ongoing marketing strategy. See <a href=\"/guides/go-to-market-vs-marketing-strategy/\">go-to-market vs marketing strategy</a>.</p>"),
         ("The seven steps", ol([
             "<b>Pick the market.</b> One country or region first: the US, the UK, a European country, Japan or the Middle East. Each buys differently.",
             "<b>Define the ideal customer profile.</b> Company type, size, roles that sign, and the buying signals that show a need now.",
@@ -1027,6 +1034,9 @@ page(
     ],
     faq=[
         ("What is a GTM strategy?", "A GTM strategy is the plan for how a product reaches the buyers who will pay for it: which market, which customer, what message, which channels and how success is measured."),
+        ("What does go-to-market mean?", "Go-to-market means bringing a product to the buyers who will pay for it. It is used for a new product launch, entering a new market, or changing how a company sells, and it coordinates product, marketing, sales and operations."),
+        ("What are the key components of a go-to-market strategy?", "Five building blocks: the target market and ideal customer profile, the value proposition and positioning, pricing and packaging, sales and distribution channels, and the owners and metrics that show whether it works."),
+        ("What is the difference between a GTM strategy and a marketing strategy?", "A GTM strategy is a cross-functional plan for one launch or market move. A marketing strategy is the ongoing plan for brand and demand across the business. See <a href=\"/guides/go-to-market-vs-marketing-strategy/\">GTM vs marketing</a>."),
         ("What are good GTM strategies for B2B?", "Starting with one market and one well-defined buyer; leading with a concrete outcome and proof; running outbound email and LinkedIn timed by buying signals; publishing comparison and answer pages buyers and AI assistants find; and measuring qualified meetings weekly."),
         ("What is GTM in a company?", "In a company, GTM (go-to-market) is the plan and work that take a product to the customers who will pay for it: market, ideal customer, positioning, pricing, channels, sales process and launch."),
         ("What are the top GTM tools?", "Most B2B GTM stacks combine a CRM (HubSpot or Salesforce), contact data (Apollo.io or Cognism), enrichment (Clay), cold email sending (Smartlead, Instantly or lemlist), LinkedIn Sales Navigator, and a planning tool such as Asana or Notion."),
@@ -1055,12 +1065,17 @@ page(
             ["GTM motion", "Sales-led, product-led or marketing-led route to revenue (<a href=\"/guides/types-of-go-to-market-strategy/\">all 8 types</a>)"],
             ["GTM engineer", "A technical role building data and automation for outbound (<a href=\"/guides/what-is-a-gtm-engineer/\">guide</a>)"],
             ["GTM agency", "An outside team that runs go-to-market for a company (<a href=\"/go-to-market-agency/\">example</a>)"],
-            ["ICP", "Ideal customer profile: the companies and roles a GTM plan targets"]])),
+            ["ICP", "Ideal customer profile: the companies and roles a GTM plan targets"],
+            ["GTM team", "The people who run go-to-market across marketing, sales and customer success (<a href=\"/guides/go-to-market-team/\">guide</a>)"],
+            ["RTM", "Route to market: the distribution path, such as direct, distributors or marketplaces (<a href=\"/guides/go-to-market-vs-marketing-strategy/\">GTM vs RTM</a>)"]])),
         ("GTM in software and tech companies", "<p>In software and tech companies, GTM means go-to-market for a software product: which customers to target, how the product is priced and packaged, whether growth is sales-led or product-led, and how outbound, content and partners create pipeline. Tech companies often have dedicated GTM roles such as <a href=\"/gtm-manager/\">GTM manager</a>, GTM engineer and GTM operations. In web development, GTM can instead mean Google Tag Manager.</p>"),
         ("GTM vs Google Tag Manager", "<p>Google Tag Manager, also abbreviated GTM, is a free Google tool for adding tracking tags to a website. It is unrelated to go-to-market. If you meant the tracking tool, see Google's own documentation.</p>"),
     ],
     faq=[
         ("What is the full form of GTM?", "In business, GTM stands for go-to-market. In web analytics it can also stand for Google Tag Manager."),
+        ("What does 'to go to market' mean?", "To go to market means to launch a product and start selling it, for the first time or in a new market. With hyphens, go-to-market describes the plan and teams behind that launch, as in go-to-market strategy."),
+        ("What does a go-to-market do?", "Go-to-market work takes a product to buyers: choosing the market and customer, positioning and pricing the product, creating demand, selling and measuring results. It is done by a <a href=\"/guides/go-to-market-team/\">go-to-market team</a>."),
+        ("What is GTM vs sales?", "GTM is the whole plan for reaching buyers, including market, positioning, pricing and channels. Sales is the part that wins deals inside that plan. See <a href=\"/guides/go-to-market-vs-marketing-strategy/\">GTM vs marketing, sales and RTM</a>."),
         ("What is GTM in sales?", "GTM in sales is the way a company finds, reaches and wins customers: target accounts, outreach channels, sales process and pipeline."),
         ("What is a GTM team?", "The people responsible for taking a product to market, typically spanning marketing, sales, sales development, customer success and revenue operations."),
         ("What is GTM in software?", "In a software business, GTM is go-to-market: how a software product is targeted, priced, positioned and sold. In web development, GTM usually means Google Tag Manager, a tool for adding tracking tags to websites."),
@@ -1898,6 +1913,80 @@ page(
 )
 
 page(
+    slug="guides/go-to-market-vs-marketing-strategy", group="Guides", nav="Go-to-market vs marketing strategy", published=R11,
+    title="Go-To-Market vs Marketing Strategy, Sales and RTM: Differences",
+    desc="How a go-to-market strategy differs from a marketing strategy, a sales strategy, route to market (RTM) and a business plan, with a side-by-side table.",
+    keywords="go-to-market vs marketing, GTM vs marketing strategy, GTM vs sales, go-to-market vs sales strategy, GTM and RTM, route to market vs go to market, GTM vs business plan, difference between GTM and marketing",
+    eyebrow="Guide",
+    h1='Go-to-market vs marketing, sales <span class="serif">and RTM.</span>',
+    answer="A go-to-market (GTM) strategy is a cross-functional plan for one launch or market move: which buyers, what message, what price, which channels and how success is measured. A marketing strategy is the ongoing plan for building demand and brand across the whole business. A sales strategy covers how deals are won. Route to market (RTM) is the distribution path a product takes to the buyer.",
+    sections=[
+        ("Side by side", table(["", "Scope", "Time frame", "Owned by", "Answers"], [
+            ["Go-to-market strategy", "One product, launch, market or new way of selling", "A defined launch and the months after it", "Product, marketing, sales and operations together", "Who buys, why, at what price, through which channels, measured how"],
+            ["Marketing strategy", "The whole company and brand", "Ongoing, usually annual", "Marketing", "How we build awareness and demand over time"],
+            ["Sales strategy", "Pipeline and deals", "Ongoing, usually quarterly", "Sales", "Which accounts, which process, which quotas"],
+            ["Route to market (RTM)", "The distribution path", "Changes rarely", "Commercial or channel teams", "Direct, distributors, resellers, marketplaces or retail"],
+            ["Business plan", "The whole business", "Multi-year", "Founders and leadership", "Why the business exists and how it makes money"]])),
+        ("GTM vs marketing strategy", "<p>A marketing strategy is the long-running plan for the brand: audiences, positioning, content and demand generation across every product. A GTM strategy is narrower and more time-bound: it takes one product or move into one market and coordinates product, marketing, sales and operations around it. Marketing is one input to GTM, alongside pricing, sales process and channels.</p>"),
+        ("GTM vs sales strategy", "<p>A sales strategy decides how the sales team creates and closes deals: territories, target accounts, sales process and quotas. GTM sits above it and decides whether the product should be sold by a sales team at all, or through self-serve, partners or a marketplace. When the GTM motion is <a href=\"/guides/types-of-go-to-market-strategy/\">sales-led or outbound-led</a>, the sales strategy is the part of GTM that does most of the work.</p>"),
+        ("GTM and RTM: what is the difference?", "<p>Route to market (RTM) is the path a product takes to the buyer: direct sales, distributors, resellers, retail, marketplaces or partners. The term is common in consumer goods and manufacturing. GTM includes the RTM choice, but also covers the buyer, positioning, pricing, launch and metrics. In short: RTM is <i>how the product gets there</i>; GTM is <i>the whole plan for winning buyers</i>. See <a href=\"/lead-generation-for-manufacturers/\">lead generation for manufacturers</a> for a partner- and distributor-led example.</p>"),
+        ("What 'go to market' means as a verb", "<p>To <i>go to market</i> means to launch a product, or a new version of it, and start selling to customers. A company that is 'going to market in Germany' is starting to sell there. As an adjective, written with hyphens, <i>go-to-market</i> describes the plan and the teams involved: a go-to-market strategy, a go-to-market team. See <a href=\"/guides/what-is-gtm/\">what GTM means</a>.</p>"),
+        ("Where to start", "<p>If you have a product and a market in mind, draft the plan with the free <a href=\"/free-tools/gtm-plan-generator/\">GTM plan generator</a>, then follow the <a href=\"/guides/go-to-market-strategy/\">seven-step GTM strategy guide</a>.</p>"),
+    ],
+    faq=[
+        ("What is the difference between go-to-market and marketing?", "Go-to-market is a cross-functional plan for launching one product or entering one market, covering buyer, positioning, pricing, channels, sales and metrics. Marketing is the ongoing work of building awareness and demand for the whole company. Marketing is one part of a GTM strategy."),
+        ("What is GTM vs sales?", "GTM decides who to sell to, what to offer, at what price and through which channels. Sales is the team and process that wins deals within that plan. In a sales-led GTM motion, sales does most of the execution."),
+        ("What is GTM and RTM?", "GTM (go-to-market) is the full plan for bringing a product to buyers. RTM (route to market) is the distribution path within it, such as direct sales, distributors, resellers or marketplaces."),
+        ("What does 'to go to market' mean?", "To go to market means to launch a product and begin selling it to customers, either for the first time or in a new market."),
+        ("Is a go-to-market strategy short-term or long-term?", "A GTM strategy is usually tied to a specific launch or market move and its first months, while a marketing strategy is ongoing. Successful GTM plans are then folded into the regular marketing and sales plans."),
+    ],
+    related=["guides/go-to-market-strategy", "guides/what-is-gtm", "guides/go-to-market-team", "guides/gtm-agency-vs-marketing-agency"],
+)
+
+page(
+    slug="guides/go-to-market-team", group="Guides", nav="Go-to-market team", published=R11,
+    title="Go-To-Market Team: Roles, Structure and Who Does What",
+    desc="Who is on a go-to-market (GTM) team: product marketing, marketing, sales development, sales, customer success, RevOps and GTM engineering, and how small teams structure it.",
+    keywords="go-to-market team, GTM team, go-to-market roles, GTM team structure, what does a go-to-market team do, go-to-market role, GTM org chart, GTM team for startups",
+    eyebrow="Guide",
+    h1='The go-to-market team: <span class="serif">who does what.</span>',
+    answer="A go-to-market (GTM) team is the group of people who take a product to its buyers and turn demand into revenue. It usually spans product marketing, marketing, sales development, sales, customer success and revenue operations, often led by a GTM manager or head of GTM. Startups often start with a founder and one GTM lead; larger companies have a team per function.",
+    sections=[
+        ("GTM roles and what they own", table(["Role", "Owns", "Measured on"], [
+            ["GTM manager or head of GTM", "The GTM plan: market, buyer, positioning, channels and pipeline", "Qualified pipeline and revenue (<a href=\"/gtm-manager/\">role guide</a>)"],
+            ["Product marketing", "Positioning, messaging, launches and sales materials", "Launch adoption, win rate"],
+            ["Marketing (demand generation)", "Content, search, AI search, ads and events", "Pipeline from inbound"],
+            ["Sales development (SDR/BDR)", "Prospecting and booking first meetings", "Qualified meetings held (<a href=\"/guides/sdr-vs-bdr/\">SDR vs BDR</a>)"],
+            ["Sales (account executives)", "Discovery, demos, proposals and closing", "Win rate, revenue, sales cycle"],
+            ["Customer success", "Onboarding, retention and expansion", "Net revenue retention, churn"],
+            ["Revenue operations (RevOps)", "CRM, data, reporting and process", "Data quality, forecast accuracy"],
+            ["GTM engineering", "Enrichment, signals and outbound automation", "System reliability, speed (<a href=\"/guides/what-is-a-gtm-engineer/\">guide</a>)"]])),
+        ("What a go-to-market team does", ol([
+            "<b>Chooses the market and buyer</b> and writes down the <a href=\"/guides/ideal-customer-profile/\">ideal customer profile</a>.",
+            "<b>Positions and prices</b> the product for that buyer.",
+            "<b>Creates demand</b> through outbound, content, AI search, partners and events.",
+            "<b>Converts it</b> into meetings, opportunities and closed deals.",
+            "<b>Keeps and grows customers</b> through onboarding and expansion.",
+            "<b>Measures it</b> with the <a href=\"/guides/gtm-metrics/\">GTM metrics</a> that matter at each stage.",
+        ])),
+        ("GTM team structure by company stage", table(["Stage", "Typical team", "Common gap"], [
+            ["Pre-launch or first customers", "Founder plus one GTM lead or outside help", "Time to prospect consistently"],
+            ["Early traction", "GTM lead, one or two SDRs or AEs, part-time marketing", "Repeatable outbound and reporting"],
+            ["Scaling", "Separate marketing, SDR, sales, customer success and RevOps teams", "Alignment between teams on one ICP and one definition of qualified"],
+            ["Entering a new region", "Existing team plus local partners or an outside team", "Local market knowledge and language"]])),
+        ("In-house, fractional or outsourced?", "<p>Companies that cannot yet justify a full team often hire a <a href=\"/hire-a-gtm-manager/\">fractional GTM manager</a> or an <a href=\"/outsourced-sdr/\">outsourced SDR service</a> to cover strategy and sales development, then hire in-house once a channel is proven. See <a href=\"/guides/fractional-vs-full-time-gtm-manager/\">fractional vs full-time</a> and <a href=\"/gtm-as-a-service/\">GTM as a service</a>.</p>"),
+    ],
+    faq=[
+        ("What does a go-to-market team do?", "A go-to-market team takes a product to its buyers: it chooses the market and customer, positions and prices the product, creates demand, converts it into deals, keeps customers and measures the results."),
+        ("Who is on a GTM team?", "Typically product marketing, marketing, sales development (SDRs or BDRs), sales (account executives), customer success and revenue operations, often with a GTM manager or head of GTM leading the plan."),
+        ("What is a go-to-market role?", "A go-to-market role is any job focused on bringing a product to buyers and turning demand into revenue, such as GTM manager, product marketing manager, SDR, account executive, RevOps or GTM engineer."),
+        ("Who leads go-to-market in a startup?", "Usually a founder, often with one GTM lead or a fractional GTM manager, until there is enough pipeline to hire dedicated sales and marketing people."),
+    ],
+    related=["gtm-manager", "guides/go-to-market-vs-marketing-strategy", "hire-a-gtm-manager", "guides/what-is-a-gtm-engineer"],
+)
+
+
+page(
     slug="guides/sdr-vs-bdr", group="Guides", nav="SDR vs BDR", published=R7,
     title="SDR vs BDR: Differences, Roles and Which You Need",
     desc="SDR vs BDR: SDRs qualify inbound leads, BDRs prospect outbound. How the two sales roles differ and which one your company needs.",
@@ -2186,7 +2275,9 @@ GLOSSARY = [
     ("GTM engineer", "A technical go-to-market role that builds the data, enrichment, signal tracking and outbound automation behind pipeline.", "/guides/what-is-a-gtm-engineer/"),
     ("Fractional GTM manager", "A senior go-to-market lead who works with a company part-time or as an outsourced service rather than as an employee.", "/hire-a-gtm-manager/"),
     ("GTM agency", "An outside team that plans and runs a company's go-to-market, typically measured on qualified meetings and pipeline.", "/go-to-market-agency/"),
-    ("GTM motion", "The main route to revenue: sales-led, product-led or marketing-led.", "/guides/go-to-market-strategy/"),
+    ("GTM motion", "The main route to revenue, such as sales-led, product-led, marketing-led or partner-led.", "/guides/types-of-go-to-market-strategy/"),
+    ("Go-to-market team", "The people who take a product to buyers: product marketing, marketing, sales development, sales, customer success and revenue operations.", "/guides/go-to-market-team/"),
+    ("Route to market (RTM)", "The distribution path a product takes to the buyer, such as direct sales, distributors, resellers, retail or marketplaces. Part of a GTM strategy.", "/guides/go-to-market-vs-marketing-strategy/"),
     ("Ideal customer profile (ICP)", "The description of the companies and roles most likely to buy and succeed with a product.", "/guides/ideal-customer-profile/"),
     ("BDR (business development representative)", "A salesperson who prospects outbound to companies that have not yet shown interest, and books meetings for account executives.", "/guides/sdr-vs-bdr/"),
     ("Outsourced SDR", "A sales development function supplied by an external company: prospecting, outreach, reply handling and meeting booking.", "/outsourced-sdr/"),
@@ -2604,7 +2695,7 @@ def render(p):
 '''
 
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
-CHANGED = {"guides/go-to-market-strategy", "gtm-manager", "guides/what-is-gtm", "resources", "glossary"}
+CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager"}
 
 def build():
     for p in PAGES:
