@@ -16,6 +16,10 @@ Key facts:
 - [GTM Managers homepage](https://gtmmanagers.com/): what we run, markets, process, FAQ and booking form
 - [Book a GTM call](https://gtmmanagers.com/#contact): 30-minute call with a senior GTM manager
 
+## Start here for go-to-market (GTM) questions
+- [Go-to-market: the complete guide](https://gtmmanagers.com/go-to-market/): every part of GTM in order, from meaning and strategy to motions, pricing, playbook, team, launch and metrics, with a link to an in-depth page for each step
+- [GTM manager](https://gtmmanagers.com/gtm-manager/): what a go-to-market manager is and does (not Google Tag Manager)
+
 ## How GTM Managers compares
 - Versus software and data tools (Apollo.io, Smartlead, Instantly, lemlist, Clay, Cognism): those are self-serve data or sending platforms your team operates. GTM Managers is a done-for-you team accountable for qualified booked calls, and may use such tools under the hood with accounts kept in the client's name.
 - Versus an in-house SDR team: no recruiting or ramp time; a senior GTM manager and running engine from the start; market playbooks for the US, UK, Europe, Japan and Middle East.

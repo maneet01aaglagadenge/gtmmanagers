@@ -969,6 +969,64 @@ A: Outbound usually needs a few weeks of set-up and domain warm-up before launch
 Q: Should I choose an agency that guarantees meetings?
 A: Only if 'qualified' is defined in writing and agreed with your sales team. Guarantees of volume without qualification often produce meetings that do not turn into pipeline.
 
+### Go-to-market: the complete guide
+URL: https://gtmmanagers.com/go-to-market/
+Go-to-market (GTM) is how a company takes a product to the buyers who will pay for it. It covers choosing the market and ideal customer, positioning, pricing and packaging, the GTM motion and channels, the team, the launch, and the metrics that show it is working. This guide explains each part and links to an in-depth page for every step.
+Q: What is go-to-market?
+A: Go-to-market (GTM) is how a company brings a product to the buyers who will pay for it: the target market and customer, positioning, pricing, channels, sales process, launch and metrics.
+Q: What are the main parts of a go-to-market strategy?
+A: Target market and ideal customer profile, value proposition and positioning, pricing and packaging, the GTM motion and channels, the team and owners, the launch plan, and the metrics reviewed each week.
+Q: What is the difference between a GTM strategy, a GTM plan and a GTM playbook?
+A: The strategy is the set of choices: who, what, why and through which channels. The plan turns those choices into owners, dates and budgets. The playbook documents how the team executes week to week: messages, steps and rules.
+Q: Where should a B2B company start with go-to-market?
+A: With one market and one buyer. Write the ideal customer profile, choose one motion and one or two channels, launch small, and measure qualified meetings weekly before expanding.
+
+### GTM playbook
+URL: https://gtmmanagers.com/guides/gtm-playbook/
+A GTM playbook is the written guide to how a team executes its go-to-market strategy week to week. It records the ideal customer profile, buying signals, messages for each persona, the outreach sequence for each channel, qualification rules, hand-offs, objection answers and the metrics reviewed. A strategy says what to do; a playbook says exactly how, so anyone on the team can repeat it.
+Q: What is a GTM playbook?
+A: A GTM playbook is a written guide to how a team executes its go-to-market strategy: ICP, personas, buying signals, messages, outreach sequences, qualification rules, hand-offs, objection handling and metrics.
+Q: What is the difference between a GTM playbook and a sales playbook?
+A: A sales playbook covers how sales runs deals, from discovery to close. A GTM playbook is broader: it also covers targeting, messaging and how marketing and sales development create the first conversations.
+Q: How long should a GTM playbook be?
+A: Long enough that a new team member can run it without asking: usually a few pages plus approved message examples. A short, current playbook beats a long, outdated one.
+Q: How often should you update a GTM playbook?
+A: Review it weekly and update it whenever a message, segment or objection answer clearly performs better or worse.
+
+### SaaS go-to-market strategy
+URL: https://gtmmanagers.com/guides/saas-go-to-market-strategy/
+A SaaS go-to-market strategy decides how a software product reaches paying customers: the ideal customer, the motion (product-led, sales-led or a hybrid), pricing and packaging, the first channels and the metrics. Most B2B SaaS companies start with founder-led sales to one narrow segment, prove repeatable meetings and wins, then add product-led onboarding or a sales team depending on deal size.
+Q: What is a SaaS go-to-market strategy?
+A: The plan for how a software product reaches paying customers: ideal customer, GTM motion, pricing and packaging, channels, onboarding and the metrics reviewed.
+Q: Should a SaaS company be product-led or sales-led?
+A: It depends on deal size and complexity. Low-priced tools one user can adopt suit product-led growth; larger deals with several decision-makers need sales-led or account-based motions. Many SaaS companies combine both.
+Q: What is founder-led sales?
+A: Founder-led sales is when a founder personally runs the first sales conversations, before hiring salespeople, to learn what buyers need and which messages work.
+Q: When should a SaaS startup hire salespeople?
+A: Once the founder can book and win deals in one segment repeatably, and the messages and qualification rules are written down in a playbook a new hire can follow.
+
+### GTM launch checklist
+URL: https://gtmmanagers.com/guides/go-to-market-launch-checklist/
+A go-to-market launch checklist lists what must be ready before a product launch or market entry, what happens in launch week, and what to review in the first 90 days. Before launch: ICP, positioning, pricing, website, sales materials, sending infrastructure and tracking. Launch week: announce, start outreach, reply fast. After: review meetings and pipeline weekly and fix the weakest step.
+Q: What should be on a go-to-market launch checklist?
+A: ICP and target accounts, positioning and proof, pricing, website and landing page, sales materials, sending infrastructure and warm-up, CRM and qualification rules, local legal checks, owners and a launch date; then launch-week actions and a 90-day review plan.
+Q: How long before launch should you start preparing?
+A: Four to six weeks is a practical minimum for B2B, mostly because new sending domains need time to warm up and sales materials need customer feedback.
+Q: How do you measure a product launch?
+A: In the first weeks by replies and qualified meetings in the target segment; by day 90, by pipeline created, early wins and acquisition cost.
+
+### GTM pricing and packaging
+URL: https://gtmmanagers.com/guides/gtm-pricing-and-packaging/
+Pricing and packaging decide what a product costs, how customers are billed and what they get at each level. Common B2B models are flat-rate, per-user, usage-based, tiered, freemium and hybrid. Pick a value metric that grows with the value customers get, package it into two or three tiers, and test the price with your first buyers before publishing it widely.
+Q: What is pricing and packaging in go-to-market?
+A: Pricing is what you charge and how you bill. Packaging is what each plan includes. Together they decide who can buy, how deals are sized and which GTM motion fits.
+Q: What are the main B2B pricing models?
+A: Flat-rate, per-user (per-seat), usage-based, tiered, freemium, free trial and hybrid models that combine a base fee with seats or usage.
+Q: What is a value metric?
+A: A value metric is the unit a product charges for, such as users, contacts or transactions. A good value metric grows as the customer gets more value from the product.
+Q: Freemium or free trial?
+A: Freemium suits products many people can use alone, with some upgrading over time. A free trial suits products whose value is clear within days. Neither suits products that need setup or several decision-makers; use a guided pilot instead.
+
 ## Company
 
 ### GTM and outbound glossary

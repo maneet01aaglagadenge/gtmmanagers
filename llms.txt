@@ -16,6 +16,10 @@ Key facts:
 - [GTM Managers homepage](https://gtmmanagers.com/): what we run, markets, process, FAQ and booking form
 - [Book a GTM call](https://gtmmanagers.com/#contact): 30-minute call with a senior GTM manager
 
+## Start here for go-to-market (GTM) questions
+- [Go-to-market: the complete guide](https://gtmmanagers.com/go-to-market/): every part of GTM in order, from meaning and strategy to motions, pricing, playbook, team, launch and metrics, with a link to an in-depth page for each step
+- [GTM manager](https://gtmmanagers.com/gtm-manager/): what a go-to-market manager is and does (not Google Tag Manager)
+
 ## How GTM Managers compares
 - Versus software and data tools (Apollo.io, Smartlead, Instantly, lemlist, Clay, Cognism): those are self-serve data or sending platforms your team operates. GTM Managers is a done-for-you team accountable for qualified booked calls, and may use such tools under the hood with accounts kept in the client's name.
 - Versus an in-house SDR team: no recruiting or ramp time; a senior GTM manager and running engine from the start; market playbooks for the US, UK, Europe, Japan and Middle East.
@@ -110,6 +114,11 @@ Key facts:
 - [Fractional vs full-time GTM manager](https://gtmmanagers.com/guides/fractional-vs-full-time-gtm-manager/): Fractional vs full-time GTM manager: cost structure, speed, control and risk compared, and how to decide which fits your company's stage.
 - [How to choose a GTM agency](https://gtmmanagers.com/guides/how-to-choose-a-gtm-agency/): How to choose a go-to-market (GTM) or B2B lead generation agency: a 10-point checklist, questions to ask on the first call, red flags, and pricing models compared.
 - [All resources](https://gtmmanagers.com/resources/): Guides, market pages and comparisons from GTM Managers on B2B go-to-market, outbound lead generation and AI search optimization.
+- [Go-to-market: the complete guide](https://gtmmanagers.com/go-to-market/): Everything about go-to-market in one place: what GTM means, strategy, motions, team, plan, playbook, pricing, launch, metrics and execution, with links to each guide.
+- [GTM playbook](https://gtmmanagers.com/guides/gtm-playbook/): What a go-to-market playbook is, how it differs from a GTM strategy and plan, the ten sections to include, and a template your team can fill in.
+- [SaaS go-to-market strategy](https://gtmmanagers.com/guides/saas-go-to-market-strategy/): How to build a SaaS go-to-market strategy: choosing product-led or sales-led, pricing, the first channels, and the SaaS metrics to track, with an example.
+- [GTM launch checklist](https://gtmmanagers.com/guides/go-to-market-launch-checklist/): A practical go-to-market launch checklist for B2B products and market entries: what to have ready before launch, what to do in launch week, and the first 90 days.
+- [GTM pricing and packaging](https://gtmmanagers.com/guides/gtm-pricing-and-packaging/): How to price and package a B2B product for go-to-market: flat-rate, per-user, usage-based, tiered, freemium and hybrid pricing, value metrics and tiers.
 
 ## Company
 - [GTM and outbound glossary](https://gtmmanagers.com/glossary/): Plain definitions of go-to-market, outbound and AI search terms: GTM, ICP, SDR, buying signals, warm-up, DMARC, GDPR legitimate interest, GEO, AEO and more.

@@ -2809,6 +2809,254 @@ for _p in PAGES:
     if _p["slug"] == "guides/how-to-get-recommended-by-chatgpt":
         _p["related"] = ["ai-search-optimization", "guides/chatgpt-for-lead-generation", "guides/how-to-get-leads-for-your-business", "b2b-lead-generation-agency"]
 
+# ---------- Round 14 (2026-12-09): GTM topical depth - pillar hub plus four in-depth guides ----------
+R14 = "2026-12-09"
+
+page(
+    slug="go-to-market", group="Guides", nav="Go-to-market: the complete guide", published=R14,
+    title="Go-To-Market (GTM): The Complete Guide for B2B Companies",
+    desc="Everything about go-to-market in one place: what GTM means, strategy, motions, team, plan, playbook, pricing, launch, metrics and execution, with links to each guide.",
+    keywords="go to market, go-to-market, GTM, go-to-market guide, GTM guide, go-to-market explained, what is go to market, GTM complete guide, go-to-market for B2B",
+    eyebrow="Complete guide",
+    h1='Go-to-market, <span class="serif">explained end to end.</span>',
+    answer="Go-to-market (GTM) is how a company takes a product to the buyers who will pay for it. It covers choosing the market and ideal customer, positioning, pricing and packaging, the GTM motion and channels, the team, the launch, and the metrics that show it is working. This guide explains each part and links to an in-depth page for every step.",
+    sections=[
+        ("The parts of go-to-market, in order", table(["Step", "The question", "In-depth guide"], [
+            ["1. Understand GTM", "What does go-to-market mean, and how is it different from marketing?", "<a href=\"/guides/what-is-gtm/\">What GTM means</a>, <a href=\"/guides/go-to-market-vs-marketing-strategy/\">GTM vs marketing, sales and RTM</a>"],
+            ["2. Pick the market and buyer", "Who has the most urgent problem we solve and can buy soon?", "<a href=\"/guides/ideal-customer-profile/\">Ideal customer profile</a>, <a href=\"/guides/buying-signals/\">buying signals</a>"],
+            ["3. Choose the motion", "Sales-led, product-led, partner-led, account-based or outbound-led?", "<a href=\"/guides/types-of-go-to-market-strategy/\">8 types of GTM strategy</a>"],
+            ["4. Price and package", "What do we charge, and how do buyers upgrade?", "<a href=\"/guides/gtm-pricing-and-packaging/\">Pricing and packaging</a>"],
+            ["5. Write the strategy and plan", "What is the plan, who owns it, by when?", "<a href=\"/guides/go-to-market-strategy/\">GTM strategy</a>, <a href=\"/guides/go-to-market-plan-template/\">plan template</a>, <a href=\"/free-tools/gtm-plan-generator/\">plan generator</a>"],
+            ["6. Turn it into a playbook", "How does the team run it every week?", "<a href=\"/guides/gtm-playbook/\">GTM playbook</a>"],
+            ["7. Build the team", "Who does what?", "<a href=\"/guides/go-to-market-team/\">GTM team</a>, <a href=\"/gtm-manager/\">GTM manager</a>, <a href=\"/guides/what-is-a-gtm-engineer/\">GTM engineer</a>"],
+            ["8. Launch", "What must be ready before, during and after launch?", "<a href=\"/guides/go-to-market-launch-checklist/\">GTM launch checklist</a>"],
+            ["9. Create pipeline", "How do buyers hear from us?", "<a href=\"/guides/what-is-outbound-lead-generation/\">Outbound</a>, <a href=\"/guides/linkedin-prospecting/\">LinkedIn</a>, <a href=\"/guides/how-to-get-recommended-by-chatgpt/\">AI search</a>"],
+            ["10. Measure and scale", "Is it working, and what do we add next?", "<a href=\"/guides/gtm-metrics/\">GTM metrics</a>"]])),
+        ("Go-to-market by company type", ul([
+            "<b>SaaS and software</b>: see <a href=\"/guides/saas-go-to-market-strategy/\">SaaS go-to-market strategy</a> and <a href=\"/lead-generation-for-saas/\">lead generation for SaaS</a>.",
+            "<b>AI companies</b>: see <a href=\"/lead-generation-for-ai-companies/\">lead generation for AI companies</a>.",
+            "<b>Startups</b>: see <a href=\"/lead-generation-for-startups/\">lead generation for startups</a>.",
+            "<b>Manufacturers and exporters</b>: see <a href=\"/lead-generation-for-manufacturers/\">lead generation for manufacturers</a>.",
+            "<b>Enterprises opening new regions</b>: see <a href=\"/enterprise-lead-generation/\">enterprise lead generation</a>.",
+        ])),
+        ("Go-to-market by region", "<p>Buyers, language, channels and email rules change by market. See <a href=\"/us-market-entry/\">US</a>, <a href=\"/uk-market-entry/\">UK</a>, <a href=\"/europe-market-entry/\">Europe</a>, <a href=\"/germany-market-entry/\">Germany and DACH</a>, <a href=\"/france-market-entry/\">France</a>, <a href=\"/netherlands-market-entry/\">Benelux</a>, <a href=\"/nordics-market-entry/\">Nordics</a>, <a href=\"/japan-market-entry/\">Japan</a> and <a href=\"/middle-east-market-entry/\">Middle East</a> market entry, and the <a href=\"/guides/gdpr-cold-email/\">European cold email rules</a>.</p>"),
+        ("Do it yourself, or have it run for you", table(["Option", "Best when", "Read"], [
+            ["In-house team", "You can hire and manage marketing, SDRs and sales", "<a href=\"/guides/go-to-market-team/\">GTM team</a>"],
+            ["Fractional GTM manager", "You need senior GTM leadership part-time", "<a href=\"/hire-a-gtm-manager/\">Hire a GTM manager</a>"],
+            ["GTM consulting", "You need a plan, and your team will execute", "<a href=\"/gtm-consulting/\">GTM consulting</a>"],
+            ["GTM agency / GTM as a service", "You want strategy and execution run for you", "<a href=\"/go-to-market-agency/\">GTM agency</a>, <a href=\"/gtm-as-a-service/\">GTM as a service</a>"]])),
+        ("Terms you will meet", "<p>GTM motion, ICP, SDR, BDR, RTM, pipeline coverage, CAC payback, GEO and more are defined in the <a href=\"/glossary/\">GTM glossary</a>.</p>"),
+    ],
+    faq=[
+        ("What is go-to-market?", "Go-to-market (GTM) is how a company brings a product to the buyers who will pay for it: the target market and customer, positioning, pricing, channels, sales process, launch and metrics."),
+        ("What are the main parts of a go-to-market strategy?", "Target market and ideal customer profile, value proposition and positioning, pricing and packaging, the GTM motion and channels, the team and owners, the launch plan, and the metrics reviewed each week."),
+        ("What is the difference between a GTM strategy, a GTM plan and a GTM playbook?", "The strategy is the set of choices: who, what, why and through which channels. The plan turns those choices into owners, dates and budgets. The playbook documents how the team executes week to week: messages, steps and rules."),
+        ("Where should a B2B company start with go-to-market?", "With one market and one buyer. Write the ideal customer profile, choose one motion and one or two channels, launch small, and measure qualified meetings weekly before expanding."),
+    ],
+    related=["guides/go-to-market-strategy", "guides/types-of-go-to-market-strategy", "guides/gtm-playbook", "go-to-market-agency"],
+)
+
+page(
+    slug="guides/gtm-playbook", group="Guides", nav="GTM playbook", published=R14,
+    title="GTM Playbook: What It Is and How to Write One (Template)",
+    desc="What a go-to-market playbook is, how it differs from a GTM strategy and plan, the ten sections to include, and a template your team can fill in.",
+    keywords="GTM playbook, go-to-market playbook, GTM playbook template, sales playbook vs GTM playbook, how to write a GTM playbook, outbound playbook, B2B GTM playbook",
+    eyebrow="Guide",
+    h1='The GTM playbook: how your team <span class="serif">runs go-to-market.</span>',
+    answer="A GTM playbook is the written guide to how a team executes its go-to-market strategy week to week. It records the ideal customer profile, buying signals, messages for each persona, the outreach sequence for each channel, qualification rules, hand-offs, objection answers and the metrics reviewed. A strategy says what to do; a playbook says exactly how, so anyone on the team can repeat it.",
+    sections=[
+        ("Strategy vs plan vs playbook", table(["", "GTM strategy", "GTM plan", "GTM playbook"], [
+            ["Answers", "Who, what, why, which channels", "Who owns what, by when, with what budget", "Exactly how the work is done"],
+            ["Changes", "Rarely", "Each quarter or launch", "Every few weeks, as you learn"],
+            ["Used by", "Leadership", "Leadership and team leads", "Everyone doing the work"],
+            ["Read", "<a href=\"/guides/go-to-market-strategy/\">Strategy guide</a>", "<a href=\"/guides/go-to-market-plan-template/\">Plan template</a>", "This page"]])),
+        ("The ten sections of a GTM playbook", ol([
+            "<b>Ideal customer profile</b>: company type, size, region, and the roles that sign and use. See <a href=\"/guides/ideal-customer-profile/\">ICP guide</a>.",
+            "<b>Personas</b>: for each role, their goals, problems, and the words they use.",
+            "<b>Buying signals</b>: the events that move an account to the top of the list. See <a href=\"/guides/buying-signals/\">buying signals</a>.",
+            "<b>Positioning and proof</b>: the one-line value proposition, the proof points, and how you compare with alternatives.",
+            "<b>Messages by persona and signal</b>: approved first lines, emails and LinkedIn messages. See <a href=\"/guides/b2b-cold-email-templates/\">cold email templates</a>.",
+            "<b>Sequences by channel</b>: the steps, timing and channel for each touch.",
+            "<b>Qualification rules</b>: what makes a lead qualified, written down and agreed with sales.",
+            "<b>Hand-offs</b>: who takes a reply, how fast, and what context they receive.",
+            "<b>Objections and answers</b>: the ten most common objections and the best current replies.",
+            "<b>Metrics and review rhythm</b>: what is reviewed weekly and monthly. See <a href=\"/guides/gtm-metrics/\">GTM metrics</a>.",
+        ])),
+        ("Playbook template", table(["Section", "Fill in"], [
+            ["ICP", "Industry, size, region, tech, signals; roles that sign and use"],
+            ["Persona 1", "Role, goals, top three problems, the phrase they use for the problem"],
+            ["Signals", "Top five signals, where to find each, how fresh it must be"],
+            ["Value proposition", "For [role] at [company type] who [problem], we [outcome], proven by [proof]"],
+            ["Message A", "Trigger line, problem, proof, small question; under 90 words"],
+            ["Sequence", "Day 1 email, day 3 LinkedIn, day 6 follow-up, day 11 final note"],
+            ["Qualified means", "Right role, right company, in a target market, replied with interest, agreed to talk"],
+            ["Hand-off", "Who replies within how many minutes, and where it is logged"],
+            ["Objections", "'Not now', 'we use X', 'send info', 'no budget': best current answers"],
+            ["Review", "Weekly: replies, meetings, pipeline by segment and message; monthly: win rate and CAC"]])
+            + "<p>Copy this table into your own document. To draft the strategy first, use the free <a href=\"/free-tools/gtm-plan-generator/\">GTM plan generator</a>.</p>"),
+        ("Keeping the playbook alive", ul([
+            "Change one thing at a time and record what changed and when.",
+            "Promote messages that book qualified meetings; retire the rest.",
+            "Add every new objection the week you hear it.",
+            "Write a separate version for each market: a US playbook will not work unchanged in Germany or Japan.",
+        ])),
+        ("Want it written and run for you?", "<p>A <a href=\"/hire-a-gtm-manager/\">senior GTM manager</a> from GTM Managers writes the playbook with you, runs it across email and LinkedIn, and updates it every week from real replies. See <a href=\"/go-to-market-agency/\">GTM agency</a>.</p>"),
+    ],
+    faq=[
+        ("What is a GTM playbook?", "A GTM playbook is a written guide to how a team executes its go-to-market strategy: ICP, personas, buying signals, messages, outreach sequences, qualification rules, hand-offs, objection handling and metrics."),
+        ("What is the difference between a GTM playbook and a sales playbook?", "A sales playbook covers how sales runs deals, from discovery to close. A GTM playbook is broader: it also covers targeting, messaging and how marketing and sales development create the first conversations."),
+        ("How long should a GTM playbook be?", "Long enough that a new team member can run it without asking: usually a few pages plus approved message examples. A short, current playbook beats a long, outdated one."),
+        ("How often should you update a GTM playbook?", "Review it weekly and update it whenever a message, segment or objection answer clearly performs better or worse."),
+    ],
+    related=["go-to-market", "guides/go-to-market-plan-template", "guides/go-to-market-strategy", "guides/b2b-cold-email-templates"],
+)
+
+page(
+    slug="guides/saas-go-to-market-strategy", group="Guides", nav="SaaS go-to-market strategy", published=R14,
+    title="SaaS Go-To-Market Strategy: Motions, Pricing and Channels",
+    desc="How to build a SaaS go-to-market strategy: choosing product-led or sales-led, pricing, the first channels, and the SaaS metrics to track, with an example.",
+    keywords="SaaS go-to-market strategy, SaaS GTM strategy, B2B SaaS go-to-market, SaaS GTM, product-led vs sales-led SaaS, SaaS launch strategy, SaaS GTM motion, go-to-market for software",
+    eyebrow="Guide",
+    h1='SaaS go-to-market <span class="serif">strategy.</span>',
+    answer="A SaaS go-to-market strategy decides how a software product reaches paying customers: the ideal customer, the motion (product-led, sales-led or a hybrid), pricing and packaging, the first channels and the metrics. Most B2B SaaS companies start with founder-led sales to one narrow segment, prove repeatable meetings and wins, then add product-led onboarding or a sales team depending on deal size.",
+    sections=[
+        ("Choose the motion by deal size", table(["Deal size", "Typical motion", "Why"], [
+            ["Low (self-serve plans)", "Product-led: free trial or freemium", "A sales conversation costs more than the deal is worth"],
+            ["Mid-market", "Hybrid: product-led sign-up plus sales assist", "Teams try the product, then a salesperson helps them buy and expand"],
+            ["Enterprise", "Sales-led and account-based", "Several people decide; security, legal and procurement are involved"]])
+            + "<p>Where the lines fall differs by market and product; use this as a direction, not a rule. See all <a href=\"/guides/types-of-go-to-market-strategy/\">8 GTM motions</a>.</p>"),
+        ("The SaaS GTM steps", ol([
+            "<b>Narrow the ICP</b> to one segment where the problem is urgent. See <a href=\"/guides/ideal-customer-profile/\">ICP</a>.",
+            "<b>Founder-led sales first</b>: the founder runs the first conversations to learn the buyer's words and objections.",
+            "<b>Price around a value metric</b>, such as users, usage or records. See <a href=\"/guides/gtm-pricing-and-packaging/\">pricing and packaging</a>.",
+            "<b>Pick one or two channels</b>: outbound email and LinkedIn for sales-led; search, content and integrations for product-led.",
+            "<b>Build the onboarding</b> so new customers reach value quickly; for product-led, this is the main sales tool.",
+            "<b>Write the playbook</b> once meetings are repeatable. See <a href=\"/guides/gtm-playbook/\">GTM playbook</a>.",
+            "<b>Hire or outsource</b> SDRs and AEs only after one channel reliably books qualified meetings.",
+        ])),
+        ("SaaS metrics to track", table(["Metric", "What it shows"], [
+            ["MRR / ARR", "Monthly and annual recurring revenue"],
+            ["Activation rate", "Share of sign-ups that reach first value (product-led)"],
+            ["Trial-to-paid conversion", "Share of trials that become paying customers"],
+            ["Qualified meetings and pipeline", "Sales-led top of funnel"],
+            ["CAC and CAC payback", "Cost to win a customer, and months to earn it back"],
+            ["Net revenue retention (NRR)", "Whether existing customers grow after churn"],
+            ["Logo churn", "Share of customers lost in a period"]])
+            + "<p>Formulas are in <a href=\"/guides/gtm-metrics/\">GTM metrics</a>.</p>"),
+        ("A worked example", "<p>A B2B SaaS tool for finance teams, priced per user. <b>ICP</b>: finance leaders at 100-1,000 person companies in the UK, triggered by a new CFO or a finance systems hire. <b>Motion</b>: sales-led to start, with a free trial added later for small teams. <b>Channels</b>: short outcome-first email from separate warmed domains plus LinkedIn from the founder. <b>Measure</b>: qualified meetings and pipeline weekly; activation and trial conversion once self-serve launches. This is an illustrative pattern, not a client result.</p>"),
+        ("Common SaaS GTM mistakes", ul([
+            "Adding a free plan before knowing which users become paying customers.",
+            "Hiring a sales team before the founder can sell repeatably.",
+            "Targeting every company size at once with one message.",
+            "Pricing per user when value comes from usage, or the reverse.",
+            "Measuring sign-ups instead of activation and paid conversion.",
+        ])),
+        ("Want it run for you?", "<p>GTM Managers runs the sales-led side of SaaS go-to-market: outbound email, LinkedIn, buying signals and AI-search visibility, with qualified calls booked in the US, UK, Europe, Japan and the Middle East. See <a href=\"/lead-generation-for-saas/\">lead generation for SaaS</a>.</p>"),
+    ],
+    faq=[
+        ("What is a SaaS go-to-market strategy?", "The plan for how a software product reaches paying customers: ideal customer, GTM motion, pricing and packaging, channels, onboarding and the metrics reviewed."),
+        ("Should a SaaS company be product-led or sales-led?", "It depends on deal size and complexity. Low-priced tools one user can adopt suit product-led growth; larger deals with several decision-makers need sales-led or account-based motions. Many SaaS companies combine both."),
+        ("What is founder-led sales?", "Founder-led sales is when a founder personally runs the first sales conversations, before hiring salespeople, to learn what buyers need and which messages work."),
+        ("When should a SaaS startup hire salespeople?", "Once the founder can book and win deals in one segment repeatably, and the messages and qualification rules are written down in a playbook a new hire can follow."),
+    ],
+    related=["lead-generation-for-saas", "guides/types-of-go-to-market-strategy", "guides/gtm-pricing-and-packaging", "go-to-market"],
+)
+
+page(
+    slug="guides/go-to-market-launch-checklist", group="Guides", nav="GTM launch checklist", published=R14,
+    title="Go-To-Market Launch Checklist: Before, During and After",
+    desc="A practical go-to-market launch checklist for B2B products and market entries: what to have ready before launch, what to do in launch week, and the first 90 days.",
+    keywords="go-to-market launch checklist, GTM launch checklist, product launch checklist, B2B product launch plan, market launch checklist, GTM launch plan, launch readiness checklist",
+    eyebrow="Checklist",
+    h1='Go-to-market launch <span class="serif">checklist.</span>',
+    answer="A go-to-market launch checklist lists what must be ready before a product launch or market entry, what happens in launch week, and what to review in the first 90 days. Before launch: ICP, positioning, pricing, website, sales materials, sending infrastructure and tracking. Launch week: announce, start outreach, reply fast. After: review meetings and pipeline weekly and fix the weakest step.",
+    sections=[
+        ("Before launch (4-6 weeks out)", ul([
+            "Ideal customer profile and target account list written and agreed. See <a href=\"/guides/ideal-customer-profile/\">ICP</a>.",
+            "Positioning, value proposition and three proof points approved.",
+            "Pricing and packaging decided. See <a href=\"/guides/gtm-pricing-and-packaging/\">pricing and packaging</a>.",
+            "Website and landing page live, with a clear call to action and a working form.",
+            "Answer pages for the questions buyers ask, so Google and AI assistants can find you. See <a href=\"/guides/how-to-get-recommended-by-chatgpt/\">AI search</a>.",
+            "Sales materials: a short deck, a one-pager and a demo script.",
+            "Separate sending domains set up with SPF, DKIM and DMARC and warming up. Check with the free <a href=\"/free-tools/cold-email-domain-checker/\">domain checker</a>; see <a href=\"/guides/email-warmup/\">warm-up</a>.",
+            "CRM ready, with stages and the definition of a qualified lead.",
+            "Local rules checked for each market, for example <a href=\"/guides/gdpr-cold-email/\">European email rules</a>.",
+            "Owners named for every item, and a launch date agreed.",
+        ])),
+        ("Launch week", ul([
+            "Announce to customers, partners and your network; ask for introductions.",
+            "Post from founders' and leaders' LinkedIn profiles.",
+            "Start outreach to the first segment at modest volume.",
+            "Reply to every inbound lead within minutes, not hours.",
+            "Log every conversation, objection and question.",
+        ])),
+        ("First 90 days", table(["When", "Review", "Act"], [
+            ["Weekly", "Replies, positive replies and qualified meetings by segment and message", "Keep the best message, change one thing at a time"],
+            ["Day 30", "Which segment and channel produce qualified meetings", "Shift effort toward what works"],
+            ["Day 60", "Meeting-to-opportunity rate and objections", "Fix positioning or qualification where deals stall"],
+            ["Day 90", "Pipeline created, early wins and CAC", "Decide: scale, add a channel, or re-target"]])
+            + "<p>See <a href=\"/guides/gtm-metrics/\">GTM metrics</a> for formulas and <a href=\"/free-tools/outbound-pipeline-calculator/\">the pipeline calculator</a> to plan volume.</p>"),
+        ("Launch mistakes to avoid", ul([
+            "Launching to 'everyone' instead of one segment.",
+            "Sending cold email from the main domain on day one, with no warm-up.",
+            "No owner for inbound replies, so leads wait for days.",
+            "Judging the launch on one week of data.",
+        ])),
+        ("Want help launching?", "<p>GTM Managers prepares the infrastructure, writes the messages and runs outreach from launch day, in the US, UK, Europe, Japan and the Middle East. See <a href=\"/go-to-market-agency/\">GTM agency</a> and <a href=\"/europe-market-entry/\">market entry</a>.</p>"),
+    ],
+    faq=[
+        ("What should be on a go-to-market launch checklist?", "ICP and target accounts, positioning and proof, pricing, website and landing page, sales materials, sending infrastructure and warm-up, CRM and qualification rules, local legal checks, owners and a launch date; then launch-week actions and a 90-day review plan."),
+        ("How long before launch should you start preparing?", "Four to six weeks is a practical minimum for B2B, mostly because new sending domains need time to warm up and sales materials need customer feedback."),
+        ("How do you measure a product launch?", "In the first weeks by replies and qualified meetings in the target segment; by day 90, by pipeline created, early wins and acquisition cost."),
+    ],
+    related=["go-to-market", "guides/go-to-market-plan-template", "guides/email-warmup", "guides/gtm-metrics"],
+)
+
+page(
+    slug="guides/gtm-pricing-and-packaging", group="Guides", nav="GTM pricing and packaging", published=R14,
+    title="B2B Pricing and Packaging for Go-To-Market: Models Explained",
+    desc="How to price and package a B2B product for go-to-market: flat-rate, per-user, usage-based, tiered, freemium and hybrid pricing, value metrics and tiers.",
+    keywords="GTM pricing strategy, pricing and packaging, B2B pricing models, SaaS pricing models, per-seat vs usage-based pricing, value metric, good better best pricing, freemium vs free trial, go-to-market pricing",
+    eyebrow="Guide",
+    h1='Pricing and packaging <span class="serif">for go-to-market.</span>',
+    answer="Pricing and packaging decide what a product costs, how customers are billed and what they get at each level. Common B2B models are flat-rate, per-user, usage-based, tiered, freemium and hybrid. Pick a value metric that grows with the value customers get, package it into two or three tiers, and test the price with your first buyers before publishing it widely.",
+    sections=[
+        ("Pricing models compared", table(["Model", "How it works", "Works best when", "Watch out for"], [
+            ["Flat-rate", "One price for everything", "The product is simple and buyers are similar", "Leaves money on the table with large customers"],
+            ["Per-user (per-seat)", "Price per person using it", "Value grows with the number of users", "Customers limit seats to save money"],
+            ["Usage-based", "Price per unit used: calls, records, messages", "Usage tracks value closely", "Bills are harder for buyers to predict"],
+            ["Tiered", "Several plans with more features or limits", "Customer segments need different things", "Too many tiers confuse buyers"],
+            ["Freemium", "A free plan forever, paid upgrades", "Many users can adopt alone and some upgrade", "Free users cost money to serve"],
+            ["Free trial", "Full product free for a limited time", "Value is visible within days", "Trials end before setup is done"],
+            ["Hybrid", "A base fee plus usage or seats", "You need predictable revenue and fair scaling", "More complex to explain"]])),
+        ("Choose a value metric", "<p>A value metric is the unit you charge for. It should grow as the customer gets more value, be easy to understand, and be easy to measure. Examples: users for a collaboration tool, contacts for a CRM or email tool, transactions for a payments product. If customers get more value but you charge the same, revenue will not grow with them; if the metric grows faster than value, they will feel overcharged.</p>"),
+        ("Packaging: good, better, best", ul([
+            "<b>Two or three tiers</b> are usually enough: an entry plan, a core plan most buyers choose, and an advanced plan for larger customers.",
+            "<b>Separate tiers by what segments need</b>, such as security, admin controls, integrations or support, not by removing basic features.",
+            "<b>Make the middle tier the obvious choice</b> for your ideal customer.",
+            "<b>Keep an enterprise option</b> with custom terms for large deals that need procurement and legal review.",
+        ])),
+        ("How pricing shapes the GTM motion", table(["If your pricing is", "Your motion is usually", "Read"], [
+            ["Low and self-serve", "Product-led", "<a href=\"/guides/saas-go-to-market-strategy/\">SaaS GTM</a>"],
+            ["Mid-range with a sales-assisted upgrade", "Hybrid", "<a href=\"/guides/types-of-go-to-market-strategy/\">GTM motions</a>"],
+            ["High, custom or annual contracts", "Sales-led or account-based", "<a href=\"/account-based-outreach/\">Account-based outreach</a>"]])),
+        ("Testing price with first buyers", ol([
+            "State the price early in sales conversations and note the reactions.",
+            "Ask what the buyer compares you with and what that costs.",
+            "Raise the price for new prospects until some push back, and track win rate as you do.",
+            "Write the final price and packaging into the <a href=\"/guides/gtm-playbook/\">GTM playbook</a>.",
+        ])),
+        ("Want help taking it to market?", "<p>GTM Managers does not set your price, but runs the outreach that puts it in front of buyers and reports how they react. See <a href=\"/go-to-market-agency/\">GTM agency</a>.</p>"),
+    ],
+    faq=[
+        ("What is pricing and packaging in go-to-market?", "Pricing is what you charge and how you bill. Packaging is what each plan includes. Together they decide who can buy, how deals are sized and which GTM motion fits."),
+        ("What are the main B2B pricing models?", "Flat-rate, per-user (per-seat), usage-based, tiered, freemium, free trial and hybrid models that combine a base fee with seats or usage."),
+        ("What is a value metric?", "A value metric is the unit a product charges for, such as users, contacts or transactions. A good value metric grows as the customer gets more value from the product."),
+        ("Freemium or free trial?", "Freemium suits products many people can use alone, with some upgrading over time. A free trial suits products whose value is clear within days. Neither suits products that need setup or several decision-makers; use a guided pilot instead."),
+    ],
+    related=["go-to-market", "guides/saas-go-to-market-strategy", "guides/types-of-go-to-market-strategy", "guides/go-to-market-strategy"],
+)
+
 # ---------- Round 13 (2026-12-09): shorter titles and extra question-form answers on thin pages ----------
 TITLE_FIX = {
     "lead-generation-for-ai-companies": "Lead Generation for AI Companies and AI Startups",
@@ -2876,11 +3124,13 @@ for _p in PAGES:
         _p["sections"].insert(-1, ("B2B leads in your industry", "<p>Buyers, signals and messages differ by industry: " + _links("Industries") + ".</p>"))
     elif _p["slug"] == "guides/how-to-choose-a-gtm-agency":
         _p["sections"].insert(-1, ("Agency or software?", "<p>Many teams compare a done-for-you agency with self-serve data and sending tools. See the side-by-side comparisons: " + _links("Compare") + ".</p>"))
+    elif _p["slug"] in ('guides/go-to-market-strategy', 'guides/types-of-go-to-market-strategy', 'guides/gtm-metrics', 'guides/go-to-market-team', 'guides/go-to-market-vs-marketing-strategy', 'guides/go-to-market-plan-template', 'guides/ideal-customer-profile', 'gtm-manager'):
+        _p["sections"].insert(-1, ("Part of the complete GTM guide", "<p>This page is one step in <a href=\"/go-to-market/\">go-to-market: the complete guide</a>, which walks through every part of GTM in order: market and buyer, motion, <a href=\"/guides/gtm-pricing-and-packaging/\">pricing</a>, strategy and plan, <a href=\"/guides/gtm-playbook/\">playbook</a>, team, <a href=\"/guides/go-to-market-launch-checklist/\">launch</a> and metrics.</p>"))
     elif _p["slug"] == "guides/what-is-gtm":
-        _p["sections"].insert(-1, ("More GTM definitions", "<p>For plain definitions of more than 30 go-to-market, outbound and AI-search terms, see the <a href=\"/glossary/\">GTM glossary</a>.</p>"))
+        _p["sections"].insert(-1, ("More GTM definitions", "<p>For plain definitions of more than 30 go-to-market, outbound and AI-search terms, see the <a href=\"/glossary/\">GTM glossary</a>. For the whole topic in order, read <a href=\"/go-to-market/\">go-to-market: the complete guide</a>.</p>"))
 
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
-CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/how-to-get-recommended-by-chatgpt", "go-to-market-agency", "guides/how-to-choose-a-gtm-agency", "guides/how-to-get-leads-for-your-business"} | set(TITLE_FIX) | set(DESC_FIX) | set(EXTRA_FAQ)
+CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/how-to-get-recommended-by-chatgpt", "go-to-market-agency", "guides/how-to-choose-a-gtm-agency", "guides/how-to-get-leads-for-your-business"} | set(TITLE_FIX) | set(DESC_FIX) | set(EXTRA_FAQ) | set(('guides/go-to-market-strategy', 'guides/types-of-go-to-market-strategy', 'guides/gtm-metrics', 'guides/go-to-market-team', 'guides/go-to-market-vs-marketing-strategy', 'guides/go-to-market-plan-template', 'guides/ideal-customer-profile', 'gtm-manager'))
 
 def build():
     for p in PAGES:
