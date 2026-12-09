@@ -195,6 +195,7 @@ page(
         ("What does a B2B lead generation agency do?", "It finds the right buyers, contacts them through channels such as cold email and LinkedIn, handles the replies and books sales meetings. GTM Managers does all of this as a done-for-you service and reports results as qualified booked calls."),
         ("Will cold email put our main domain at risk?", "No. We send from separate domains set up and warmed for the purpose, so your own domain never sends cold email."),
         ("Who owns the lists, leads and accounts?", "You do. The domains, mailboxes, contact lists, replies and CRM records belong to your company from day one."),
+        ("How can a B2B company get leads for its business?", "By defining one market and buyer, contacting them through targeted cold email and LinkedIn timed by buying signals, adding warm introductions, and replying to every enquiry fast. GTM Managers runs this for you; to do it yourself, see <a href=\"/guides/how-to-get-leads-for-your-business/\">how to get leads for your business</a>."),
         ("Is this an SDR outsourcing service?", "Yes, in effect. We replace the need to hire, train and manage SDRs for top-of-funnel outreach, and hand qualified conversations to your team. See our comparison with an <a href=\"/vs/in-house-sdr-team/\">in-house SDR team</a>."),
     ],
     service="B2B lead generation and appointment setting",
@@ -1400,12 +1401,14 @@ page(
             ["Sending", "High volume, spam risk", "Modest volume from warmed domains"],
             ["Metric", "Opens and clicks", "Qualified meetings and pipeline"],
             ["Result", "Busy reports, little revenue", "Fewer, better conversations that close"]])),
+        ("Not B2B, or just starting?", "<p>For free and paid ways to get leads for any business, including local ones, and the 5-minute rule for replying to enquiries, see <a href=\"/guides/how-to-get-leads-for-your-business/\">how to get leads for your business</a>. To use AI tools in prospecting, see <a href=\"/guides/chatgpt-for-lead-generation/\">ChatGPT for lead generation</a>.</p>"),
         ("Test small, then scale", "<p>Run short campaigns to a few hundred well-chosen contacts, compare reply and meeting rates across messages and segments, keep the winner and expand. Scale only what already books qualified calls.</p>"),
         ("Want it run for you?", "<p>GTM Managers runs every lever above as one engine for the <a href=\"/b2b-lead-generation-usa/\">US</a>, <a href=\"/b2b-lead-generation-uk/\">UK</a>, <a href=\"/b2b-lead-generation-europe/\">Europe</a>, Japan and the Middle East, and books qualified calls.</p>"),
     ],
     faq=[
         ("What is the fastest way to get more B2B leads?", "Targeted outbound email and LinkedIn to a well-defined buyer, timed by buying signals, usually produces conversations fastest. Search and AI-search visibility build more slowly but compound."),
         ("Why are my leads low quality?", "Usually because targeting is too broad or success is measured by clicks and form fills. Define who qualifies before launch and count only replies from the right people who agree to talk."),
+        ("Where can I find B2B leads for my business?", "In LinkedIn and contact-data tools filtered by industry, role and location, in your own network and past customers, and from buying signals such as hiring and funding news. Verify every email before sending."),
         ("How do I increase revenue from lead generation?", "Track every lead through to closed revenue, find where they drop off, and invest in the segments and messages that produce opportunities, not just meetings."),
     ],
     service="B2B lead generation",
@@ -1985,6 +1988,106 @@ page(
     related=["gtm-manager", "guides/go-to-market-vs-marketing-strategy", "hire-a-gtm-manager", "guides/what-is-a-gtm-engineer"],
 )
 
+R12 = "2026-12-09"
+
+page(
+    slug="guides/how-to-get-leads-for-your-business", group="Guides", nav="How to get leads for your business", published=R12,
+    title="How to Get Leads for Your Business: Free and Paid Ways",
+    desc="How to get leads for your business: free and paid lead generation for B2B and local companies, the 5-minute rule, follow-ups, and free lead generation tools.",
+    keywords="leads for my business, how to get leads for my business, get leads for my business free, find leads for my business, how to generate leads for my business, free lead generation, leads for my business online, 5 minute rule for leads, B2B lead generation tools free",
+    eyebrow="Guide",
+    h1='How to get leads for <span class="serif">your business.</span>',
+    answer="To get leads for your business, first decide who buys from you. Local and consumer businesses get most leads from Google Business Profile, local ads, referrals and social content. B2B companies get them from targeted cold email, LinkedIn outreach, warm introductions and search visibility. Pick one or two channels, reply to every enquiry within minutes, and follow up until each lead says yes or no.",
+    sections=[
+        ("Do you sell to businesses or local customers?", table(["", "Local and consumer (B2C)", "B2B"], [
+            ["Who buys", "People near you or online shoppers", "Companies, through one or more decision-makers"],
+            ["Best free channels", "Google Business Profile, reviews, referrals, social posts", "LinkedIn, warm introductions, answer pages for Google and AI assistants"],
+            ["Best paid channels", "Local search ads, social ads", "Outbound email and LinkedIn, run in-house or by an agency"],
+            ["What a lead looks like", "A call, message or booking", "A reply from the right role who agrees to a meeting"]])
+            + "<p>GTM Managers works with B2B companies only. If you sell to consumers nearby, start with Google Business Profile and Google's own guide to local lead generation.</p>"),
+        ("How do I get leads for free?", ol([
+            "<b>Ask past customers for referrals</b> and introductions, with a specific request: who, and why now.",
+            "<b>Follow up old enquiries and lost quotes</b> every few months with a clear reason to talk again.",
+            "<b>Use your network</b>: a short list of people who know your buyers can open doors cold outreach cannot. See <a href=\"/network-led-outreach/\">network-led outreach</a>.",
+            "<b>Post on LinkedIn</b> from the founder's profile about the problems your buyers have, then message people who engage. See <a href=\"/guides/linkedin-prospecting/\">LinkedIn prospecting</a>.",
+            "<b>Publish answer pages</b> for the questions buyers type into Google and AI assistants. See <a href=\"/guides/how-to-get-recommended-by-chatgpt/\">how to get recommended by ChatGPT</a>.",
+            "<b>Keep a listing up to date</b>: Google Business Profile for local, directories and review sites for B2B.",
+        ])),
+        ("Paid ways to get leads", table(["Option", "How it works", "Best for"], [
+            ["Search ads", "Pay per click on searches with buying intent", "Categories buyers already search for"],
+            ["Social and LinkedIn ads", "Pay to show offers to a targeted audience", "Building awareness with a defined audience"],
+            ["Outbound email and LinkedIn", "Contact a defined list of decision-makers first", "B2B buyers who do not search for you yet (<a href=\"/guides/what-is-outbound-lead-generation/\">guide</a>)"],
+            ["Lead generation agency", "An outside team finds buyers and books meetings", "Teams without time to prospect (<a href=\"/guides/lead-generation-agency-pricing/\">pricing models</a>)"],
+            ["Bought lead lists", "A list of contacts for sale", "Rarely worth it: often outdated, unverified, and risky under GDPR in Europe"]])),
+        ("What is the 5-minute rule for leads?", "<p>The 5-minute rule is a sales guideline: reply to a new inbound lead within five minutes, while the person is still at their desk and still thinking about the problem. The longer you wait, the more likely they talk to a competitor or forget they asked. Route every form, call and message to one person, reply by phone or email straight away, and offer a time to talk.</p>"),
+        ("Follow up until you get an answer", ul([
+            "Keep every lead in one place: a free CRM is enough to start.",
+            "Most buyers do not reply to the first message. Plan several useful follow-ups over a few weeks.",
+            "Stop when someone says no or asks you to, and record it.",
+            "Measure meetings and sales, not form fills or clicks. See <a href=\"/guides/gtm-metrics/\">GTM metrics</a>.",
+        ])),
+        ("Free lead generation tools", table(["Tool type", "What it does", "Free options"], [
+            ["CRM", "Tracks leads, follow-ups and deals", "HubSpot's free CRM; free tiers of other CRMs"],
+            ["Contact data", "Finds B2B decision-makers and emails", "Free plans from Apollo.io and Hunter, with monthly limits"],
+            ["LinkedIn", "Finds and messages buyers", "A free LinkedIn profile and company page"],
+            ["Local listing", "Shows your business in Google Search and Maps", "Google Business Profile"],
+            ["Search visibility", "Shows which searches find your site", "Google Search Console, Bing Webmaster Tools"],
+            ["Outbound planning", "Checks domains and plans volume", "Our free <a href=\"/free-tools/cold-email-domain-checker/\">cold email domain checker</a> and <a href=\"/free-tools/outbound-pipeline-calculator/\">pipeline calculator</a>"]])
+            + "<p>Free plans and limits change; check each vendor's current pricing. Always verify emails before sending to protect deliverability.</p>"),
+        ("Want B2B leads done for you?", "<p>GTM Managers is a <a href=\"/b2b-lead-generation-agency/\">B2B lead generation agency</a>: a senior GTM manager finds your buyers, runs outbound email and LinkedIn from warmed domains, answers replies and books qualified calls in the <a href=\"/b2b-lead-generation-usa/\">US</a>, <a href=\"/b2b-lead-generation-uk/\">UK</a>, <a href=\"/b2b-lead-generation-europe/\">Europe</a>, Japan and the Middle East.</p>"),
+    ],
+    faq=[
+        ("How can I get leads for my business?", "Decide whether you sell to local consumers or to businesses, then pick one or two matching channels: Google Business Profile, referrals and local ads for local businesses; targeted cold email, LinkedIn and warm introductions for B2B. Reply fast and follow up consistently."),
+        ("How do I get leads for my business for free?", "Ask past customers for referrals, follow up old enquiries, use your network for introductions, post on LinkedIn, keep Google Business Profile or directory listings current, and publish pages that answer your buyers' questions in Google and AI assistants."),
+        ("What is the 5 minute rule for leads?", "The 5-minute rule says to respond to a new inbound lead within five minutes of the enquiry, while their interest is highest. Fast replies make it more likely you reach the person before they move on or contact a competitor."),
+        ("Can ChatGPT generate leads?", "ChatGPT does not have its own database of contacts, but it can help research target companies, draft outreach and define your ideal customer. It can also send you leads when it recommends your business in answers. See <a href=\"/guides/chatgpt-for-lead-generation/\">ChatGPT for lead generation</a>."),
+        ("Should I buy leads for my business?", "Usually not. Bought lists are often outdated and unverified, they hurt email deliverability, and in Europe they can be hard to use lawfully under GDPR. Building a targeted list yourself or with an agency is safer."),
+        ("What are the best free lead generation websites?", "For B2B: LinkedIn, the free plans of contact-data tools such as Apollo.io and Hunter, and a free CRM such as HubSpot. For local businesses: Google Business Profile and review sites."),
+    ],
+    service="B2B lead generation",
+    related=["guides/how-to-get-more-b2b-leads", "guides/chatgpt-for-lead-generation", "b2b-lead-generation-agency", "guides/what-is-outbound-lead-generation"],
+)
+
+page(
+    slug="guides/chatgpt-for-lead-generation", group="Guides", nav="ChatGPT for lead generation", published=R12,
+    title="Can ChatGPT Generate Leads? Using AI for Lead Generation",
+    desc="What ChatGPT and other AI assistants can and cannot do for lead generation: research, ICPs, outreach drafts, and getting your business recommended in AI answers.",
+    keywords="can ChatGPT generate leads, ChatGPT lead generation, AI lead generation, leads AI, how to use ChatGPT for lead generation, ChatGPT prompts for lead generation, AI for B2B prospecting, get leads from ChatGPT",
+    eyebrow="Guide",
+    h1='Can ChatGPT <span class="serif">generate leads?</span>',
+    answer="ChatGPT cannot hand you a verified list of leads: it has no contact database of its own, and names or emails it suggests must be checked. It is useful for lead generation in two other ways. It speeds up research, ideal customer profiles and outreach drafts. And it can become a lead source itself when it recommends your company to buyers asking for a provider like you.",
+    sections=[
+        ("What ChatGPT can and cannot do", table(["Task", "Useful?", "Notes"], [
+            ["Define your ideal customer profile", "Yes", "Give it your best customers and ask what they have in common (<a href=\"/guides/ideal-customer-profile/\">ICP guide</a>)"],
+            ["Research target companies", "Yes, with checking", "Versions with web search can summarise public information; verify every fact"],
+            ["Draft cold emails and LinkedIn messages", "Yes", "Edit for your voice and one specific trigger (<a href=\"/guides/cold-email-copywriting/\">copywriting guide</a>)"],
+            ["Find contact emails", "No", "Use a contact-data tool and verify addresses before sending"],
+            ["Send outreach at volume", "No", "Needs warmed domains and a sending tool (<a href=\"/guides/email-warmup/\">warm-up</a>)"],
+            ["Recommend your business to buyers", "Yes, if you are visible", "Depends on clear, consistent information about you across the web"]])),
+        ("Prompts that help", ol([
+            "<b>ICP</b>: \"Here are my five best customers and why they bought. What do they have in common, and which other company types share those traits?\"",
+            "<b>Account research</b>: \"Summarise what [company] does, who it sells to and any recent public news. List your sources.\"",
+            "<b>Buying signals</b>: \"Which public events suggest a [company type] needs [your product] now?\" See <a href=\"/guides/buying-signals/\">buying signals</a>.",
+            "<b>First draft</b>: \"Write a cold email under 90 words to a [role] at a [company type] that just [signal]. One problem, one proof point, one question.\"",
+        ])),
+        ("Getting leads from ChatGPT answers", "<p>Buyers increasingly ask AI assistants questions like \"best B2B lead generation agency for the UK\". To be named in those answers, publish clear pages that answer the questions buyers ask, keep your company description consistent across your site and profiles, and earn mentions on sites the assistants read. This is called generative engine optimization (GEO). See <a href=\"/guides/how-to-get-recommended-by-chatgpt/\">how to get recommended by ChatGPT</a> and <a href=\"/ai-search-optimization/\">AI search optimization</a>.</p>"),
+        ("Rules to follow", ul([
+            "Do not paste customer or prospect personal data into AI tools without checking your company's policy and GDPR obligations.",
+            "Never send AI-written messages unread: check facts, names and tone.",
+            "Do not let AI invent emails or names; verify everything against a real source.",
+        ])),
+        ("Want it run for you?", "<p>GTM Managers uses AI for research and drafting, with a senior GTM manager checking every list and message, and builds the AI-search visibility that gets you recommended. See <a href=\"/b2b-lead-generation-agency/\">B2B lead generation</a>.</p>"),
+    ],
+    faq=[
+        ("Can ChatGPT generate leads?", "Not directly: ChatGPT has no verified contact database. It helps with research, ideal customer profiles and outreach drafts, and it can send you leads when it recommends your company in its answers."),
+        ("Can ChatGPT find email addresses?", "No reliable way. It may produce addresses that look plausible but are wrong. Use a contact-data tool and verify every address before sending."),
+        ("How do I get ChatGPT to recommend my business?", "Publish clear pages that answer your buyers' questions, describe your company consistently everywhere, and earn mentions on trusted sites. See <a href=\"/guides/how-to-get-recommended-by-chatgpt/\">our guide</a>."),
+        ("What is AI lead generation?", "AI lead generation uses AI tools to find, research, prioritise and contact potential buyers, for example by summarising company news, scoring accounts on buying signals or drafting personalised outreach."),
+    ],
+    related=["guides/how-to-get-recommended-by-chatgpt", "ai-search-optimization", "guides/how-to-get-leads-for-your-business", "guides/buying-signals"],
+)
+
+
 
 page(
     slug="guides/sdr-vs-bdr", group="Guides", nav="SDR vs BDR", published=R7,
@@ -2289,6 +2392,8 @@ GLOSSARY = [
     ("Qualified meeting", "A meeting with someone who matches the agreed role, company and market, who has replied with interest and agreed to talk.", "/b2b-lead-generation-agency/"),
     ("Account-based outbound", "Outreach to a defined list of target accounts, reaching several decision-makers in each.", "/enterprise-lead-generation/"),
     ("Multi-threading", "Building contact with several people in one target account, such as the economic buyer, users, IT and procurement.", "/enterprise-lead-generation/"),
+    ("Speed to lead (5-minute rule)", "How fast a company responds to a new inbound enquiry. The 5-minute rule says to reply within five minutes, while interest is highest.", "/guides/how-to-get-leads-for-your-business/"),
+    ("AI lead generation", "Using AI tools to research, prioritise and draft outreach to potential buyers. Contact details still need a verified data source.", "/guides/chatgpt-for-lead-generation/"),
     ("Buying signals", "Public events suggesting a company may need a product now, such as hiring, funding, a new leader or expansion.", "/guides/buying-signals/"),
     ("Intent data", "Data about research behaviour, such as topics a company reads about online, used to prioritise accounts.", "/guides/buying-signals/"),
     ("Warm introduction", "An introduction to a target buyer through someone they already know and trust.", "/network-led-outreach/"),
@@ -2560,7 +2665,7 @@ HOW_NAME = {"hire-a-gtm-manager": "hiring a GTM manager", "gtm-manager": "a GTM 
             "b2b-lead-generation-usa": "B2B lead generation in the USA", "b2b-lead-generation-netherlands": "B2B lead generation in the Netherlands",
             "network-led-outreach": "network-led outreach", "outsourced-sdr": "an outsourced SDR service",
             "vs/in-house-sdr-team": "replacing an in-house SDR team", "go-to-market-agency": "outsourced go-to-market",
-            "guides/go-to-market-strategy": "go-to-market strategy", "guides/ideal-customer-profile": "defining an ideal customer profile"}
+            "guides/go-to-market-strategy": "go-to-market strategy", "guides/how-to-get-leads-for-your-business": "getting leads for your business", "guides/chatgpt-for-lead-generation": "using ChatGPT for lead generation", "guides/ideal-customer-profile": "defining an ideal customer profile"}
 PROPER = ("Europe", "France", "Germany", "Japan", "Middle", "Netherlands", "Nordics", "LinkedIn", "UK", "US", "B2B", "AI", "GTM", "SDR")
 
 def _subject(p):
@@ -2694,8 +2799,12 @@ def render(p):
 </html>
 '''
 
+for _p in PAGES:
+    if _p["slug"] == "guides/how-to-get-recommended-by-chatgpt":
+        _p["related"] = ["ai-search-optimization", "guides/chatgpt-for-lead-generation", "guides/how-to-get-leads-for-your-business", "b2b-lead-generation-agency"]
+
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
-CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager"}
+CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/how-to-get-recommended-by-chatgpt"}
 
 def build():
     for p in PAGES:

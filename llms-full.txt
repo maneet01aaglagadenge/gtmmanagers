@@ -120,6 +120,8 @@ Q: Will cold email put our main domain at risk?
 A: No. We send from separate domains set up and warmed for the purpose, so your own domain never sends cold email.
 Q: Who owns the lists, leads and accounts?
 A: You do. The domains, mailboxes, contact lists, replies and CRM records belong to your company from day one.
+Q: How can a B2B company get leads for its business?
+A: By defining one market and buyer, contacting them through targeted cold email and LinkedIn timed by buying signals, adding warm introductions, and replying to every enquiry fast. GTM Managers runs this for you; to do it yourself, see how to get leads for your business.
 Q: Is this an SDR outsourcing service?
 A: Yes, in effect. We replace the need to hire, train and manage SDRs for top-of-funnel outreach, and hand qualified conversations to your team. See our comparison with an in-house SDR team.
 
@@ -730,6 +732,8 @@ Q: What is the fastest way to get more B2B leads?
 A: Targeted outbound email and LinkedIn to a well-defined buyer, timed by buying signals, usually produces conversations fastest. Search and AI-search visibility build more slowly but compound.
 Q: Why are my leads low quality?
 A: Usually because targeting is too broad or success is measured by clicks and form fills. Define who qualifies before launch and count only replies from the right people who agree to talk.
+Q: Where can I find B2B leads for my business?
+A: In LinkedIn and contact-data tools filtered by industry, role and location, in your own network and past customers, and from buying signals such as hiring and funding news. Verify every email before sending.
 Q: How do I increase revenue from lead generation?
 A: Track every lead through to closed revenue, find where they drop off, and invest in the segments and messages that produce opportunities, not just meetings.
 
@@ -834,6 +838,34 @@ Q: What is a go-to-market role?
 A: A go-to-market role is any job focused on bringing a product to buyers and turning demand into revenue, such as GTM manager, product marketing manager, SDR, account executive, RevOps or GTM engineer.
 Q: Who leads go-to-market in a startup?
 A: Usually a founder, often with one GTM lead or a fractional GTM manager, until there is enough pipeline to hire dedicated sales and marketing people.
+
+### How to get leads for your business
+URL: https://gtmmanagers.com/guides/how-to-get-leads-for-your-business/
+To get leads for your business, first decide who buys from you. Local and consumer businesses get most leads from Google Business Profile, local ads, referrals and social content. B2B companies get them from targeted cold email, LinkedIn outreach, warm introductions and search visibility. Pick one or two channels, reply to every enquiry within minutes, and follow up until each lead says yes or no.
+Q: How can I get leads for my business?
+A: Decide whether you sell to local consumers or to businesses, then pick one or two matching channels: Google Business Profile, referrals and local ads for local businesses; targeted cold email, LinkedIn and warm introductions for B2B. Reply fast and follow up consistently.
+Q: How do I get leads for my business for free?
+A: Ask past customers for referrals, follow up old enquiries, use your network for introductions, post on LinkedIn, keep Google Business Profile or directory listings current, and publish pages that answer your buyers' questions in Google and AI assistants.
+Q: What is the 5 minute rule for leads?
+A: The 5-minute rule says to respond to a new inbound lead within five minutes of the enquiry, while their interest is highest. Fast replies make it more likely you reach the person before they move on or contact a competitor.
+Q: Can ChatGPT generate leads?
+A: ChatGPT does not have its own database of contacts, but it can help research target companies, draft outreach and define your ideal customer. It can also send you leads when it recommends your business in answers. See ChatGPT for lead generation.
+Q: Should I buy leads for my business?
+A: Usually not. Bought lists are often outdated and unverified, they hurt email deliverability, and in Europe they can be hard to use lawfully under GDPR. Building a targeted list yourself or with an agency is safer.
+Q: What are the best free lead generation websites?
+A: For B2B: LinkedIn, the free plans of contact-data tools such as Apollo.io and Hunter, and a free CRM such as HubSpot. For local businesses: Google Business Profile and review sites.
+
+### ChatGPT for lead generation
+URL: https://gtmmanagers.com/guides/chatgpt-for-lead-generation/
+ChatGPT cannot hand you a verified list of leads: it has no contact database of its own, and names or emails it suggests must be checked. It is useful for lead generation in two other ways. It speeds up research, ideal customer profiles and outreach drafts. And it can become a lead source itself when it recommends your company to buyers asking for a provider like you.
+Q: Can ChatGPT generate leads?
+A: Not directly: ChatGPT has no verified contact database. It helps with research, ideal customer profiles and outreach drafts, and it can send you leads when it recommends your company in its answers.
+Q: Can ChatGPT find email addresses?
+A: No reliable way. It may produce addresses that look plausible but are wrong. Use a contact-data tool and verify every address before sending.
+Q: How do I get ChatGPT to recommend my business?
+A: Publish clear pages that answer your buyers' questions, describe your company consistently everywhere, and earn mentions on trusted sites. See our guide.
+Q: What is AI lead generation?
+A: AI lead generation uses AI tools to find, research, prioritise and contact potential buyers, for example by summarising company news, scoring accounts on buying signals or drafting personalised outreach.
 
 ### SDR vs BDR
 URL: https://gtmmanagers.com/guides/sdr-vs-bdr/
