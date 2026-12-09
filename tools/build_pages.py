@@ -13,7 +13,7 @@ Content rules (keep them when editing):
 import json, html, os, datetime, re
 
 SITE = "https://gtmmanagers.com"
-TODAY = "2026-12-08"
+TODAY = "2026-12-09"
 PREV = "2026-12-05"  # publish date used for pages from earlier rounds
 
 def modified(p):
@@ -998,7 +998,7 @@ page(
             ["Sales-led", "Outbound, meetings and demos", "Higher-value B2B deals with several decision-makers"],
             ["Product-led", "Free trial or freemium, self-serve upgrade", "Products a single user can adopt and see value from quickly"],
             ["Marketing-led", "Content, search, events and inbound", "Categories buyers already search for"]])
-            + "<p>Most B2B companies combine them: product-led for small accounts, sales-led outbound for larger ones.</p>"),
+            + "<p>Most B2B companies combine them: product-led for small accounts, sales-led outbound for larger ones. See all <a href=\"/guides/types-of-go-to-market-strategy/\">8 types of GTM strategy</a> and the <a href=\"/guides/gtm-metrics/\">GTM metrics</a> to track.</p>"),
         ("Build yours in two minutes", "<p>Use the free <a href=\"/free-tools/gtm-plan-generator/\">GTM plan generator</a>: answer nine questions and get a one-page go-to-market plan for your company, with channels, a 90-day plan and metrics.</p>"),
         ("A worked example", "<p>A European B2B software company wants US customers. <b>Market</b>: the US. <b>ICP</b>: heads of operations at 200-2,000 person logistics companies, triggered by new leadership or hiring for operations roles. <b>Positioning</b>: one concrete outcome with proof from European customers. <b>Channels</b>: short outcome-first email from separate warmed domains, plus LinkedIn from the founder's profile. <b>Measure</b>: replies, qualified calls and pipeline each week; refine messages and lists; add AI-search comparison pages once the first calls show which questions buyers ask. See <a href=\"/us-market-entry/\">US market entry</a>.</p>"),
         ("GTM strategy examples by company type", table(["Company type", "Market and buyer", "Motion and first channels", "First proof point"], [
@@ -1052,7 +1052,7 @@ page(
         ("Common GTM terms", table(["Term", "Meaning"], [
             ["GTM strategy", "The plan for reaching and winning buyers (<a href=\"/guides/go-to-market-strategy/\">guide</a>)"],
             ["GTM manager", "The person who plans and runs it (<a href=\"/gtm-manager/\">GTM manager</a>)"],
-            ["GTM motion", "Sales-led, product-led or marketing-led route to revenue"],
+            ["GTM motion", "Sales-led, product-led or marketing-led route to revenue (<a href=\"/guides/types-of-go-to-market-strategy/\">all 8 types</a>)"],
             ["GTM engineer", "A technical role building data and automation for outbound (<a href=\"/guides/what-is-a-gtm-engineer/\">guide</a>)"],
             ["GTM agency", "An outside team that runs go-to-market for a company (<a href=\"/go-to-market-agency/\">example</a>)"],
             ["ICP", "Ideal customer profile: the companies and roles a GTM plan targets"]])),
@@ -1811,6 +1811,92 @@ for _p in PAGES:
     if _p["slug"] in ("lead-generation-for-logistics", "lead-generation-for-hr-tech", "lead-generation-for-consulting-firms"):
         _p["published"] = R9
 
+R11 = "2026-12-09"
+
+page(
+    slug="guides/types-of-go-to-market-strategy", group="Guides", nav="Types of GTM strategy", published=R11,
+    title="8 Types of Go-To-Market Strategy (GTM Motions) Explained",
+    desc="The eight main types of go-to-market strategy: sales-led, product-led, marketing-led, partner-led, account-based, outbound-led, community-led and ecosystem-led.",
+    keywords="types of go-to-market strategy, GTM motions, types of GTM strategy, go-to-market models, sales-led vs product-led, GTM motion examples, partner-led growth, account-based GTM, community-led growth",
+    eyebrow="Guide",
+    h1='8 types of go-to-market <span class="serif">strategy.</span>',
+    answer="The main types of go-to-market (GTM) strategy, also called GTM motions, are sales-led, product-led, marketing-led, partner-led, account-based, outbound-led, community-led and ecosystem-led. They differ in how buyers first meet the product and who does the selling. Most B2B companies run one primary motion and add a second once the first reliably produces pipeline.",
+    sections=[
+        ("The eight GTM motions compared", table(["Motion", "How buyers arrive", "Works best when", "Main risk"], [
+            ["Sales-led", "Sales conversations, demos and proposals", "Deals are large and several people decide", "High cost per deal; slow to scale"],
+            ["Product-led", "Free trial or freemium, self-serve upgrade", "One user can see value quickly without help", "Many free users who never pay"],
+            ["Marketing-led (inbound)", "Search, content, ads and events", "Buyers already search for the category", "Slow to build; competitive keywords"],
+            ["Partner-led (channel)", "Resellers, distributors, integrators and referrals", "Partners already own the buyer relationship", "Less control over message and margin"],
+            ["Account-based", "Coordinated outreach to a named list of accounts", "A small number of large accounts matter most", "Long cycles; needs tight sales and marketing"],
+            ["Outbound-led", "Cold email, LinkedIn and calls to a defined ICP", "The buyer is easy to identify but does not search for you", "Deliverability and message quality"],
+            ["Community-led", "Communities, user groups and practitioners", "Users talk to each other about the problem", "Hard to attribute; slow"],
+            ["Ecosystem-led", "Marketplaces and platforms such as app stores", "The product extends a platform buyers already use", "Platform dependency"]])),
+        ("How to choose your GTM motion", ol([
+            "<b>Start from deal size.</b> Large, multi-stakeholder deals point to sales-led, account-based or outbound-led. Low-price, single-user products point to product-led.",
+            "<b>Ask how buyers look for you today.</b> If they search for the category, invest in marketing-led and AI search. If they do not, go to them with outbound or partners.",
+            "<b>Check who already owns the relationship.</b> If distributors or platforms sit between you and the buyer, partner-led or ecosystem-led may be faster.",
+            "<b>Pick one primary motion</b>, prove it in one market, then add a second.",
+        ]) + "<p>Turn the choice into a plan with the free <a href=\"/free-tools/gtm-plan-generator/\">GTM plan generator</a>.</p>"),
+        ("Common combinations", ul([
+            "<b>Product-led + sales-led</b>: self-serve for small teams, sales for larger accounts that show usage.",
+            "<b>Outbound-led + marketing-led</b>: outbound fills the pipeline now while search and AI-search pages compound.",
+            "<b>Account-based + partner-led</b>: for enterprise deals in a new region, where local partners open doors.",
+        ])),
+        ("Can GTM Managers run it?", "<p>GTM Managers runs outbound-led, account-based and network-led motions, plus the <a href=\"/ai-search-optimization/\">AI-search</a> side of marketing-led, for B2B companies in the US, UK, Europe, Japan and the Middle East. See <a href=\"/go-to-market-agency/\">GTM agency</a>.</p>"),
+    ],
+    faq=[
+        ("What are the types of go-to-market strategy?", "The main types are sales-led, product-led, marketing-led, partner-led, account-based, outbound-led, community-led and ecosystem-led. Each describes how buyers first meet the product and who does the selling."),
+        ("What is a GTM motion?", "A GTM motion is the repeatable way a company acquires customers, such as sales-led, product-led or partner-led. A company's GTM strategy usually combines one primary motion with one secondary motion."),
+        ("What is the difference between sales-led and product-led growth?", "In sales-led growth, salespeople create and close deals. In product-led growth, the product itself drives adoption through a free trial or freemium plan, and users upgrade on their own."),
+        ("Which GTM motion is best for B2B?", "It depends on deal size and how buyers search. Larger B2B deals usually need sales-led, account-based or outbound-led motions; low-priced tools a single user can adopt suit product-led."),
+    ],
+    related=["guides/go-to-market-strategy", "free-tools/gtm-plan-generator", "account-based-outreach", "guides/what-is-outbound-lead-generation"],
+)
+
+page(
+    slug="guides/gtm-metrics", group="Guides", nav="GTM metrics and KPIs", published=R11,
+    title="GTM Metrics: 12 Go-To-Market KPIs and How to Calculate Them",
+    desc="The go-to-market metrics B2B teams track, with formulas: pipeline, meetings, reply and conversion rates, win rate, sales cycle, CAC, payback, LTV:CAC and NRR.",
+    keywords="GTM metrics, go-to-market metrics, GTM KPIs, go-to-market KPIs, how to measure GTM success, B2B sales metrics, CAC payback, LTV to CAC ratio, pipeline coverage, outbound metrics",
+    eyebrow="Guide",
+    h1='GTM metrics that show <span class="serif">what is working.</span>',
+    answer="Go-to-market (GTM) metrics measure whether a GTM strategy is producing revenue efficiently. Early on, track leading indicators: qualified meetings, reply and conversion rates, and pipeline created. As deals close, add win rate, sales cycle length, customer acquisition cost (CAC), CAC payback, LTV:CAC and net revenue retention. Opens and clicks are not GTM metrics.",
+    sections=[
+        ("The 12 GTM metrics, with formulas", table(["Metric", "Formula", "What it tells you"], [
+            ["Qualified meetings", "Count of held meetings that meet your qualification bar", "Whether the top of the funnel works"],
+            ["Reply rate", "Replies / prospects contacted", "Whether targeting and copy land"],
+            ["Positive reply rate", "Interested replies / all replies", "Whether the offer resonates"],
+            ["Meeting-to-opportunity rate", "Opportunities / qualified meetings held", "Whether meetings are with the right buyers"],
+            ["Pipeline created", "Sum of opportunity value created in a period", "Future revenue being built"],
+            ["Pipeline coverage", "Open pipeline / revenue target for the period", "Whether there is enough pipeline to hit the target"],
+            ["Win rate", "Deals won / deals closed (won + lost)", "Sales effectiveness and fit"],
+            ["Sales cycle length", "Average days from opportunity to close", "How fast revenue arrives"],
+            ["Average contract value (ACV)", "Total contract value / number of contracts, per year", "Deal size and pricing power"],
+            ["Customer acquisition cost (CAC)", "Sales and marketing cost / new customers", "What a customer costs to win"],
+            ["CAC payback", "CAC / (monthly revenue per customer x gross margin)", "Months to earn back acquisition cost"],
+            ["LTV:CAC and NRR", "Customer lifetime value / CAC; (starting revenue + expansion - churn - contraction) / starting revenue", "Whether growth is profitable and customers grow"]])),
+        ("Which metrics to watch at each stage", table(["Stage", "Focus on", "Review"], [
+            ["First 90 days in a market", "Reply rate, positive replies, qualified meetings", "Weekly"],
+            ["Pipeline building", "Pipeline created, meeting-to-opportunity, coverage", "Weekly to monthly"],
+            ["Revenue and scale", "Win rate, sales cycle, CAC, payback, LTV:CAC, NRR", "Monthly to quarterly"]])
+            + "<p>Work out the volume behind your meeting target with the free <a href=\"/free-tools/outbound-pipeline-calculator/\">outbound pipeline calculator</a>.</p>"),
+        ("Metrics that mislead", ul([
+            "<b>Email opens</b>: privacy features in mail apps make open tracking unreliable.",
+            "<b>Leads or MQLs without a qualification bar</b>: volume that sales cannot use.",
+            "<b>Meetings booked but not held</b>: count meetings that happened with the right person.",
+            "<b>Blended CAC across very different segments</b>: hides which market or channel is profitable.",
+        ])),
+        ("How GTM Managers reports", "<p>We report <a href=\"/b2b-lead-generation-agency/\">qualified booked calls</a>, replies by segment and message, and pipeline created, in a weekly review with your <a href=\"/gtm-manager/\">GTM manager</a>.</p>"),
+    ],
+    faq=[
+        ("What are GTM metrics?", "GTM metrics measure whether a go-to-market strategy works: leading indicators such as qualified meetings, reply rates and pipeline created, and outcome metrics such as win rate, sales cycle, CAC, CAC payback, LTV:CAC and net revenue retention."),
+        ("How do you measure GTM success?", "In the first months, by qualified meetings and pipeline created in the target market. Later, by revenue efficiency: win rate, CAC payback and LTV:CAC."),
+        ("What is a good LTV to CAC ratio?", "A ratio of about 3:1 is an often-cited rule of thumb for SaaS, meaning a customer is worth three times what it cost to acquire. The right target depends on margins, cash and growth goals."),
+        ("How do you calculate CAC payback?", "Divide customer acquisition cost by the monthly revenue per customer multiplied by gross margin. The result is the number of months it takes to earn back what you spent to win the customer."),
+    ],
+    related=["guides/go-to-market-strategy", "free-tools/outbound-pipeline-calculator", "guides/types-of-go-to-market-strategy", "b2b-lead-generation-agency"],
+)
+
 page(
     slug="guides/sdr-vs-bdr", group="Guides", nav="SDR vs BDR", published=R7,
     title="SDR vs BDR: Differences, Roles and Which You Need",
@@ -2518,7 +2604,7 @@ def render(p):
 '''
 
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
-CHANGED = {p["slug"] for p in PAGES}  # 2026-12-08: question-form headings and section anchors on every page
+CHANGED = {"guides/go-to-market-strategy", "gtm-manager", "guides/what-is-gtm", "resources", "glossary"}
 
 def build():
     for p in PAGES:

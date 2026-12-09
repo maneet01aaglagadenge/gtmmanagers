@@ -773,6 +773,30 @@ A: They overlap. A lead generation agency focuses on booking meetings; a GTM age
 Q: Can I use a GTM agency and a marketing agency together?
 A: Yes. Many companies use a marketing agency for brand and inbound and a GTM agency for outbound and market entry.
 
+### Types of GTM strategy
+URL: https://gtmmanagers.com/guides/types-of-go-to-market-strategy/
+The main types of go-to-market (GTM) strategy, also called GTM motions, are sales-led, product-led, marketing-led, partner-led, account-based, outbound-led, community-led and ecosystem-led. They differ in how buyers first meet the product and who does the selling. Most B2B companies run one primary motion and add a second once the first reliably produces pipeline.
+Q: What are the types of go-to-market strategy?
+A: The main types are sales-led, product-led, marketing-led, partner-led, account-based, outbound-led, community-led and ecosystem-led. Each describes how buyers first meet the product and who does the selling.
+Q: What is a GTM motion?
+A: A GTM motion is the repeatable way a company acquires customers, such as sales-led, product-led or partner-led. A company's GTM strategy usually combines one primary motion with one secondary motion.
+Q: What is the difference between sales-led and product-led growth?
+A: In sales-led growth, salespeople create and close deals. In product-led growth, the product itself drives adoption through a free trial or freemium plan, and users upgrade on their own.
+Q: Which GTM motion is best for B2B?
+A: It depends on deal size and how buyers search. Larger B2B deals usually need sales-led, account-based or outbound-led motions; low-priced tools a single user can adopt suit product-led.
+
+### GTM metrics and KPIs
+URL: https://gtmmanagers.com/guides/gtm-metrics/
+Go-to-market (GTM) metrics measure whether a GTM strategy is producing revenue efficiently. Early on, track leading indicators: qualified meetings, reply and conversion rates, and pipeline created. As deals close, add win rate, sales cycle length, customer acquisition cost (CAC), CAC payback, LTV:CAC and net revenue retention. Opens and clicks are not GTM metrics.
+Q: What are GTM metrics?
+A: GTM metrics measure whether a go-to-market strategy works: leading indicators such as qualified meetings, reply rates and pipeline created, and outcome metrics such as win rate, sales cycle, CAC, CAC payback, LTV:CAC and net revenue retention.
+Q: How do you measure GTM success?
+A: In the first months, by qualified meetings and pipeline created in the target market. Later, by revenue efficiency: win rate, CAC payback and LTV:CAC.
+Q: What is a good LTV to CAC ratio?
+A: A ratio of about 3:1 is an often-cited rule of thumb for SaaS, meaning a customer is worth three times what it cost to acquire. The right target depends on margins, cash and growth goals.
+Q: How do you calculate CAC payback?
+A: Divide customer acquisition cost by the monthly revenue per customer multiplied by gross margin. The result is the number of months it takes to earn back what you spent to win the customer.
+
 ### SDR vs BDR
 URL: https://gtmmanagers.com/guides/sdr-vs-bdr/
 An SDR (sales development representative) and a BDR (business development representative) both create sales meetings. Commonly, SDRs follow up and qualify inbound leads, while BDRs prospect outbound to companies that have not shown interest yet. Many companies use the titles interchangeably. Both hand qualified meetings to account executives, who run the sales process and close.
