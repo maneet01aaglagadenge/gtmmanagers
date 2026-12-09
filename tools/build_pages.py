@@ -2614,6 +2614,9 @@ def footer_links():
         out.append(f'<div><span>{g}</span>' + "".join(f'<a href="/{p["slug"]}/">{p["nav"]}</a>' for p in items) + "</div>")
     return "".join(out)
 
+def _gid(g):
+    return g.lower().replace(" ", "-")
+
 def hub_body():
     out = []
     for g in GROUP_ORDER:
@@ -2621,15 +2624,14 @@ def hub_body():
         if not items:
             continue
         cards = "".join(f'<a class="card" href="/{p["slug"]}/"><b>{p["nav"]}</b><span>{html.escape(p["desc"])}</span></a>' for p in items)
-        out.append(f'<section id="{g.lower()}"><h2>{g}</h2><div class="cards">{cards}</div></section>')
+        out.append(f'<section id="{_gid(g)}"><h2>{g}</h2><div class="cards">{cards}</div></section>')
     return "".join(out)
 
 def jsonld(p):
     u = url(p)
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}]
-    parts = p["slug"].split("/")
-    if len(parts) > 1:
-        crumbs.append({"@type": "ListItem", "position": 2, "name": p["group"], "item": SITE + "/resources/"})
+    if not p.get("hub"):
+        crumbs.append({"@type": "ListItem", "position": 2, "name": p["group"], "item": SITE + "/resources/#" + _gid(p["group"])})
     crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": p["nav"], "item": u})
     graph = [
         {"@type": "WebPage", "@id": u + "#webpage", "url": u, "name": p["title"], "description": p["desc"],
@@ -2705,11 +2707,38 @@ def link_first_gtm_manager(body):
             return "".join(parts)
     return body
 
+_SKIP_RE = re.compile(r"(<a.*?</a>|<h[1-6][^>]*>.*?</h[1-6]>|<th[^>]*>.*?</th>|<summary>.*?</summary>|<[^>]+>)", re.S)
+
+def auto_link(body, p):
+    """Link the first plain-text mention of key terms to the page that owns the term (contextual internal links)."""
+    have = set(re.findall(r'href="/([^"#]*?)/?(?:#[^"]*)?"', body)) | {p["slug"]}
+    added = 0
+    for pat, target in globals().get("AUTO_LINKS", []):
+        if added >= AUTO_MAX:
+            break
+        if target in have:
+            continue
+        rx = re.compile(pat) if any(c.isupper() for c in pat.replace("\b", "")) else re.compile(pat, re.I)
+        parts = _SKIP_RE.split(body)
+        for i, part in enumerate(parts):
+            if not part or part.startswith("<"):
+                continue
+            m = rx.search(part)
+            if m:
+                parts[i] = part[:m.start()] + f'<a href="/{target}/">' + m.group(0) + "</a>" + part[m.end():]
+                body = "".join(parts)
+                have.add(target)
+                added += 1
+                break
+    return body
+
 def render(p):
     u = url(p)
     sections = "".join(f'<section id="{_anchor(contextual(h, p))}"><h2>{contextual(h, p)}</h2>{b}</section>' for h, b in p["sections"])
     if p["slug"] != "gtm-manager" and 'href="/gtm-manager/"' not in sections:
         sections = link_first_gtm_manager(sections)
+    if not p.get("hub"):
+        sections = auto_link(sections, p)
     toc = ""
     if not p.get("hub") and not p.get("tool") and len(p["sections"]) >= 4:
         items = [(_anchor(contextual(h, p)), strip_tags(contextual(h, p))) for h, _ in p["sections"]]
@@ -2727,12 +2756,19 @@ def render(p):
         related = [bys[s] for s in p["related"]]
     else:
         related = [x for x in PAGES if x["group"] == p["group"] and x is not p and not x.get("hub")][:4]
+    if p["slug"] != "404":
+        bys = {x["slug"]: x for x in PAGES}
+        for s in GROUP_FILL.get(p["group"], []):
+            if len(related) >= 6:
+                break
+            if s in bys and s != p["slug"] and bys[s] not in related:
+                related.append(bys[s])
     rel = ""
     if related:
-        rel = '<section><h2>Related</h2><div class="cards">' + "".join(
+        rel = '<section id="keep-reading"><h2>Keep reading</h2><div class="cards">' + "".join(
             f'<a class="card" href="/{x["slug"]}/"><b>{x["nav"]}</b><span>{html.escape(x["desc"])}</span></a>' for x in related) + "</div></section>"
     note = f'<p class="note">{p["note"]}</p>' if p.get("note") else ""
-    crumb_mid = f'<a href="/resources/">{p["group"]}</a> / ' if "/" in p["slug"] else ""
+    crumb_mid = f'<a href="/resources/#{_gid(p["group"])}">{p["group"]}</a> / ' if not p.get("hub") else ""
     title = html.escape(p["title"])
     desc = html.escape(p["desc"])
     return f'''<!doctype html>
@@ -2777,7 +2813,7 @@ def render(p):
 <body>
 <header class="top"><div class="wrap">
  <a class="brand" href="/"><b>GTM</b> <i>Managers</i><em aria-hidden="true">&#9679;</em></a>
- <nav aria-label="Main"><a href="/go-to-market-agency/">Services</a><a href="/resources/">Resources</a><a class="btn" href="{CONTACT}">Book a GTM call &rarr;</a></nav>
+ <nav aria-label="Main"><a href="/go-to-market-agency/">Services</a><a href="/go-to-market/">GTM guide</a><a href="/resources/#free-tools">Free tools</a><a href="/resources/">Resources</a><a class="btn" href="{CONTACT}">Book a GTM call &rarr;</a></nav>
 </div></header>
 <main class="wrap">
  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / {crumb_mid}<span>{p["nav"]}</span></nav>
@@ -2787,12 +2823,12 @@ def render(p):
  <p class="cta-row"><a class="btn" href="{CONTACT}">Book a 30-minute GTM call &rarr;</a> <span>Updated {datetime.date.fromisoformat(modified(p)).strftime("%-d %B %Y") if os.name != "nt" else datetime.date.fromisoformat(modified(p)).strftime("%#d %B %Y")}</span></p>
  {toc}{sections}
  {faq}
+ {rel}
  <section class="cta" id="contact">
   <h2>Your product deserves <span class="serif">an audience.</span></h2>
   <p>A 30-minute call with a senior GTM manager: which market and channel we would start with, and what your first campaign and first month would look like. No obligation.</p>
   {LEAD_FORM}
  </section>
- {rel}
  {note}
 </main>
 <footer class="foot"><div class="wrap">
@@ -3155,10 +3191,150 @@ for _p in PAGES:
     elif _p["slug"] == "guides/what-is-gtm":
         _p["sections"].insert(-1, ("More GTM definitions", "<p>For plain definitions of more than 30 go-to-market, outbound and AI-search terms, see the <a href=\"/glossary/\">GTM glossary</a>. For the whole topic in order, read <a href=\"/go-to-market/\">go-to-market: the complete guide</a>.</p>"))
 
+# ---------- Round 16 (2026-12-09): keyword-first H1s/answers + site-wide contextual internal links ----------
+S = '<span class="serif">'
+H1_FIX = {
+    "go-to-market-agency": f'GTM agency: go-to-market that delivers {S}booked calls.</span>',
+    "gtm-as-a-service": f'GTM as a service: go-to-market, {S}fully run for you.</span>',
+    "b2b-lead-generation-agency": f'B2B lead generation agency that ends in a {S}calendar invite.</span>',
+    "cold-email-agency": f'Cold email agency: email that lands and {S}books calls.</span>',
+    "linkedin-outreach-agency": f'LinkedIn outreach agency: talk to the people {S}who sign.</span>',
+    "appointment-setting-agency": f'B2B appointment setting agency: meetings booked into {S}your calendar.</span>',
+    "outsourced-sdr": f'Outsourced SDR services: an SDR team {S}without the hiring.</span>',
+    "account-based-outreach": f'Account-based outreach: every target account, {S}one by one.</span>',
+    "enterprise-lead-generation": f'Enterprise lead generation in every region {S}you sell to.</span>',
+    "hire-a-gtm-manager": f'Hire a GTM manager: senior go-to-market, {S}without the hire.</span>',
+    "us-market-entry": f'US market entry: win buyers with speed {S}and proof.</span>',
+    "uk-market-entry": f'UK market entry: win buyers with {S}credibility.</span>',
+    "japan-market-entry": f'Japan market entry: trust comes {S}before the meeting.</span>',
+    "middle-east-market-entry": f'Middle East market entry: relationships {S}close deals.</span>',
+    "europe-market-entry": f'Europe market entry: many markets, {S}planned one by one.</span>',
+    "germany-market-entry": f'Germany market entry: in DACH, detail wins {S}the meeting.</span>',
+    "france-market-entry": f'France market entry: speak French and {S}make the case.</span>',
+    "netherlands-market-entry": f'Netherlands market entry: Dutch buyers are direct. {S}So are we.</span>',
+    "nordics-market-entry": f'Nordics market entry: plain beats {S}polished.</span>',
+    "b2b-lead-generation-uk": f'B2B lead generation agency UK: measured in {S}booked calls.</span>',
+    "b2b-lead-generation-usa": f'B2B lead generation agency USA: pipeline built on {S}speed and proof.</span>',
+    "b2b-lead-generation-europe": f'B2B lead generation agency in Europe, {S}country by country.</span>',
+    "b2b-lead-generation-netherlands": f'B2B lead generation agency Netherlands: pipeline {S}at home and abroad.</span>',
+    "lead-generation-for-saas": f'SaaS lead generation agency: more demos with {S}the buyers who sign.</span>',
+    "lead-generation-for-ai-companies": f'Lead generation for AI companies: your product deserves {S}an audience.</span>',
+    "lead-generation-for-manufacturers": f'Lead generation for manufacturers: buyers and distributors {S}abroad.</span>',
+    "lead-generation-for-it-services": f'Lead generation for IT services: clients without {S}more referrals.</span>',
+    "lead-generation-for-startups": f'Lead generation for startups: beyond {S}founder-led sales.</span>',
+    "lead-generation-for-fintech": f'Fintech lead generation: credible outreach {S}to finance buyers.</span>',
+    "lead-generation-for-cybersecurity": f'Cybersecurity lead generation: get past {S}the CISO\'s inbox.</span>',
+    "lead-generation-for-logistics": f'Logistics lead generation: reach the people who {S}move the freight.</span>',
+    "lead-generation-for-hr-tech": f'HR tech lead generation: demos with the people who {S}run people.</span>',
+    "lead-generation-for-consulting-firms": f'Lead generation for consulting firms: {S}beyond referrals.</span>',
+    "vs/apollo": f'Apollo alternative: GTM Managers vs Apollo.io, {S}a team, not a tool.</span>',
+    "vs/smartlead": f'Smartlead alternative: GTM Managers vs Smartlead, {S}a team, not a tool.</span>',
+    "vs/instantly": f'Instantly alternative: GTM Managers vs Instantly, {S}a team, not a tool.</span>',
+    "vs/lemlist": f'lemlist alternative: GTM Managers vs lemlist, {S}a team, not a tool.</span>',
+    "vs/clay": f'Clay alternative: GTM Managers vs Clay, {S}a team, not a tool.</span>',
+    "vs/cognism": f'Cognism alternative: GTM Managers vs Cognism, {S}a team, not a tool.</span>',
+    "vs/in-house-sdr-team": f'Outsourced SDR vs an in-house {S}SDR team.</span>',
+    "guides/how-to-get-recommended-by-chatgpt": f'How to get recommended by ChatGPT and other {S}AI assistants.</span>',
+    "guides/cold-email-copywriting": f'Cold email copywriting: how to write emails that {S}get replies.</span>',
+    "guides/lead-generation-agency-pricing": f'Lead generation agency cost: how agencies {S}charge.</span>',
+    "guides/fractional-vs-full-time-gtm-manager": f'Fractional GTM manager or {S}full-time hire?</span>',
+    "guides/go-to-market-plan-template": f'Go-to-market plan template: {S}one page.</span>',
+    "ai-search-optimization": f'AI search optimization (GEO and AEO): be the answer when buyers {S}ask AI.</span>',
+    "free-tools/cold-email-domain-checker": f'Cold email domain checker: is your domain {S}ready to send?</span>',
+    "glossary": f'GTM glossary: go-to-market terms, {S}defined plainly.</span>',
+}
+# Put the exact search phrase into the opening sentence of the direct answer (what AI answers and snippets quote)
+ANSWER_FIX = {
+    "go-to-market-agency": ("done-for-you go-to-market agency", "done-for-you GTM agency (go-to-market agency)"),
+    "b2b-lead-generation-agency": ("done-for-you B2B lead generation and appointment-setting agency", "done-for-you B2B lead generation agency and appointment-setting agency"),
+    "cold-email-agency": ("GTM Managers runs cold email as a done-for-you service.", "GTM Managers is a cold email agency: we run B2B cold email as a done-for-you service."),
+    "linkedin-outreach-agency": ("GTM Managers runs LinkedIn outreach for B2B companies.", "GTM Managers is a LinkedIn outreach agency for B2B companies."),
+    "us-market-entry": ("helps B2B companies enter the United States", "handles US market entry for B2B companies entering the United States"),
+    "uk-market-entry": ("helps B2B companies enter the United Kingdom", "handles UK market entry for B2B companies entering the United Kingdom"),
+    "japan-market-entry": ("helps B2B companies enter Japan", "handles Japan market entry for B2B companies"),
+    "middle-east-market-entry": ("helps B2B companies enter the Middle East", "handles Middle East market entry for B2B companies"),
+    "europe-market-entry": ("helps B2B companies enter Europe", "handles Europe market entry for B2B companies, entering Europe"),
+    "germany-market-entry": ("helps B2B companies enter Germany", "handles Germany market entry for B2B companies entering Germany"),
+    "france-market-entry": ("helps B2B companies enter France", "handles France market entry for B2B companies"),
+    "netherlands-market-entry": ("helps B2B companies enter the Netherlands", "handles Netherlands market entry for B2B companies entering the Netherlands"),
+    "nordics-market-entry": ("helps B2B companies enter Sweden", "handles Nordics market entry for B2B companies entering Sweden"),
+    "lead-generation-for-saas": ("GTM Managers runs outbound lead generation for B2B SaaS companies.", "GTM Managers is a SaaS lead generation agency: we run outbound lead generation for B2B SaaS companies."),
+    "lead-generation-for-ai-companies": ("GTM Managers helps AI companies turn", "GTM Managers runs lead generation for AI companies, helping them turn"),
+    "lead-generation-for-manufacturers": ("GTM Managers helps manufacturers and exporters find", "GTM Managers runs lead generation for manufacturers and exporters: we find"),
+    "lead-generation-for-startups": ("GTM Managers helps B2B startups turn", "GTM Managers runs lead generation for startups, helping B2B startups turn"),
+    "lead-generation-for-fintech": ("GTM Managers runs B2B lead generation for fintech companies.", "GTM Managers runs fintech lead generation for B2B fintech companies."),
+    "lead-generation-for-cybersecurity": ("GTM Managers runs lead generation for cybersecurity vendors", "GTM Managers runs cybersecurity lead generation for security vendors"),
+    "lead-generation-for-logistics": ("GTM Managers runs B2B lead generation for logistics providers", "GTM Managers runs logistics lead generation for logistics providers"),
+    "lead-generation-for-hr-tech": ("GTM Managers runs lead generation for HR software", "GTM Managers runs HR tech lead generation for HR software"),
+    "lead-generation-for-consulting-firms": ("GTM Managers runs client acquisition for consulting and advisory firms.", "GTM Managers runs lead generation for consulting firms: client acquisition for consulting and advisory firms."),
+    "hire-a-gtm-manager": ("GTM Managers gives you a named senior go-to-market manager", "To hire a GTM manager without a full-time hire, GTM Managers gives you a named senior go-to-market manager"),
+    "enterprise-lead-generation": ("GTM Managers runs account-based lead generation for enterprises", "GTM Managers runs enterprise lead generation, account-based, for enterprises"),
+    "b2b-lead-generation-europe": ("GTM Managers runs GDPR-compliant B2B lead generation across Europe.", "GTM Managers is a B2B lead generation agency for Europe, running GDPR-compliant outreach country by country."),
+    "b2b-lead-generation-netherlands": ("GTM Managers runs B2B lead generation and go-to-market for Dutch companies.", "GTM Managers is a B2B lead generation agency in the Netherlands, running lead generation and go-to-market for Dutch companies."),
+}
+GROUP_FILL = {  # extra "Keep reading" cards so every page offers a next step in each direction
+    "Services": ["go-to-market", "guides/how-to-choose-a-gtm-agency", "free-tools/outbound-pipeline-calculator"],
+    "Free tools": ["free-tools/gtm-plan-generator", "free-tools/cold-email-domain-checker", "free-tools/outbound-pipeline-calculator", "go-to-market"],
+    "Regions": ["b2b-lead-generation-agency", "guides/gdpr-cold-email", "europe-market-entry"],
+    "Industries": ["b2b-lead-generation-agency", "guides/ideal-customer-profile", "free-tools/outbound-pipeline-calculator"],
+    "Markets": ["b2b-lead-generation-europe", "b2b-lead-generation-usa", "guides/gdpr-cold-email"],
+    "Compare": ["vs/in-house-sdr-team", "guides/how-to-choose-a-gtm-agency", "guides/lead-generation-agency-pricing"],
+    "Guides": ["go-to-market", "free-tools/gtm-plan-generator", "glossary"],
+    "Company": ["go-to-market-agency", "go-to-market", "glossary"],
+}
+# Contextual links: first plain-text mention on each page links to the page that owns the term.
+# Priority order; at most AUTO_MAX per page; never self-links, never a target the page already links to.
+AUTO_LINKS = [
+    (r"go-to-market strateg(?:y|ies)", "guides/go-to-market-strategy"),
+    (r"ideal customer profile|\bICP\b", "guides/ideal-customer-profile"),
+    (r"buying signals?", "guides/buying-signals"),
+    (r"deliverability", "guides/cold-email-deliverability"),
+    (r"warm-?up|warmed", "guides/email-warmup"),
+    (r"\bGDPR\b", "guides/gdpr-cold-email"),
+    (r"\bSPF\b|\bDKIM\b|\bDMARC\b", "free-tools/cold-email-domain-checker"),
+    (r"go-to-market plan", "guides/go-to-market-plan-template"),
+    (r"GTM motions?|sales-led|product-led", "guides/types-of-go-to-market-strategy"),
+    (r"pricing and packaging", "guides/gtm-pricing-and-packaging"),
+    (r"GTM metrics|pipeline coverage|reply rates?", "guides/gtm-metrics"),
+    (r"go-to-market team|GTM team", "guides/go-to-market-team"),
+    (r"GTM engineers?", "guides/what-is-a-gtm-engineer"),
+    (r"outsourced SDRs?|SDR-as-a-service", "outsourced-sdr"),
+    (r"\bSDRs?\b|\bBDRs?\b", "guides/sdr-vs-bdr"),
+    (r"appointment setting", "appointment-setting-agency"),
+    (r"account-based", "account-based-outreach"),
+    (r"LinkedIn outreach", "linkedin-outreach-agency"),
+    (r"cold email templates?", "guides/b2b-cold-email-templates"),
+    (r"cold emails?", "cold-email-agency"),
+    (r"outbound lead generation", "guides/what-is-outbound-lead-generation"),
+    (r"lead generation agenc(?:y|ies)", "b2b-lead-generation-agency"),
+    (r"fractional", "guides/fractional-vs-full-time-gtm-manager"),
+    (r"AI search|AI assistants|generative engine optimization", "ai-search-optimization"),
+    (r"warm introductions?|network-led", "network-led-outreach"),
+    (r"\bgo-to-market\b", "go-to-market"),
+    (r"\bthe UK\b|United Kingdom", "uk-market-entry"),
+    (r"\bthe US\b|United States", "us-market-entry"),
+    (r"\bGermany\b|\bDACH\b", "germany-market-entry"),
+    (r"\bJapan\b", "japan-market-entry"),
+    (r"Middle East|\bUAE\b|Saudi Arabia", "middle-east-market-entry"),
+    (r"\bFrance\b", "france-market-entry"),
+    (r"\bNordics\b", "nordics-market-entry"),
+]
+AUTO_MAX = 8
+for _p in PAGES:
+    s = _p["slug"]
+    if s in H1_FIX:
+        _p["h1"] = H1_FIX[s]
+    if s in ANSWER_FIX:
+        old, new = ANSWER_FIX[s]
+        assert old in _p["answer"], s
+        _p["answer"] = _p["answer"].replace(old, new, 1)
+R16_CHANGED = set(H1_FIX) | set(ANSWER_FIX)
+
 # Pages whose content changed in the latest round (dateModified / sitemap lastmod)
 CHANGED = {"guides/go-to-market-strategy", "guides/what-is-gtm", "resources", "glossary", "gtm-manager", "guides/how-to-get-more-b2b-leads", "b2b-lead-generation-agency", "guides/how-to-get-recommended-by-chatgpt", "go-to-market-agency", "guides/how-to-choose-a-gtm-agency", "guides/how-to-get-leads-for-your-business"} | set(TITLE_FIX) | set(DESC_FIX) | set(EXTRA_FAQ) | set(('guides/go-to-market-strategy', 'guides/types-of-go-to-market-strategy', 'guides/gtm-metrics', 'guides/go-to-market-team', 'guides/go-to-market-vs-marketing-strategy', 'guides/go-to-market-plan-template', 'guides/ideal-customer-profile', 'gtm-manager'))
 
 def build():
+    CHANGED.update(p["slug"] for p in PAGES)
     for p in PAGES:
         if p["slug"] in CHANGED:
             p["modified"] = TODAY
